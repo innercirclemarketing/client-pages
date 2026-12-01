@@ -4,13 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Lead magnet content: The First Conversation Planner - Simply Human Resources</title>
+<title>Performance Management: lead magnet content, The First Conversation Planner - Simply Human Resources</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
-<style>:root { --accent:#00AEC7; --dark:#004172; --ink:#333333; --tint:#EDF9FB; --line:#E1E4E8; --on-accent:#FFFFFF; --font-heading:'Poppins'; --font-body:'Poppins'; --w-body:400; --w-head:700; }
+<style>:root { --accent:#00AEC7; --dark:#004172; --ink:#333333; --tint:#EDF9FB; --line:#E1E4E8; --on-accent:#333333; --accent-fill:#00AEC7; --on-accent-fill:#333333; --muted:#444444; --font-heading:'Poppins'; --font-body:'Poppins'; --w-body:400; --w-head:700; }
 /* Review cards: the look of a client approval page that shows a set of pieces in order, one card per piece
-   (My Marketing Broker, Adam, 17/11/2026). Shared by every such page (the lead magnet's client page first; ad approvals
-   later). Holds no client facts. The page builder writes the brand's colours and fonts into :root before this file. */
+   (Adam, 17/11/2026). Shared by every such page (the lead magnet's client page first; ad approvals
+   later). Holds no client facts. The page builder writes the brand's colours and fonts into :root before this file,
+   and the brand's own styling for each approved design detail after it (Adam, 27/11/2026), so the brand wins.
+   The colours that carry a meaning are the page's working signals, never the brand, and stay the same on every
+   client's page: the approved green (#1e6b3a), the change-asked amber (#d9822b), the error red (#b3261e), the DRAFT
+   badge, the preview tag and its note, and the neutral "not looked at yet" grey. Quiet text uses the brand's own
+   secondary text colour (--muted). */
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body { margin:0; font-family:var(--font-body),system-ui,sans-serif; font-weight:var(--w-body); color:var(--ink); background:#fff; line-height:1.6; font-size:15px; padding-bottom:84px; }
@@ -18,21 +23,21 @@ h1, h2, h3 { font-family:var(--font-heading),system-ui,sans-serif; font-weight:v
 .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
 header.top { padding:28px 0 18px; border-bottom:1px solid var(--line); }
 header.top img { height:64px; width:auto; max-width:70%; }
-.draft { display:inline-block; margin-top:14px; font-size:12px; font-weight:600; letter-spacing:.06em; color:#b3261e; border:1px solid #b3261e; padding:3px 10px; border-radius:3px; }
+.draft { display:inline-block; margin-top:14px; font-size:12px; font-weight:600; letter-spacing:.06em; color:#b3261e; border:1px solid #b3261e; padding:3px 10px; border-radius:6px; }
 h1 { font-size:30px; line-height:1.25; margin:26px 0 6px; }
 .sub { font-size:19px; font-weight:600; color:var(--dark); margin:0 0 14px; }
-.intro p { margin:0 0 10px; max-width:760px; }
+.intro p { margin:0 0 10px; }
 /* The preview notice: a strong band in the client's own brand colour (Adam, 18/11/2026), so it is never missed */
-.pvband { background:var(--accent); color:var(--on-accent); border-radius:10px; padding:16px 20px; margin:18px 0 6px; font-size:16px; line-height:1.5; }
+.pvband { background:var(--accent-fill, var(--accent)); color:var(--on-accent-fill, var(--on-accent)); border-radius:12px; padding:16px 20px; margin:18px 0 6px; font-size:16px; line-height:1.5; }
 .pvband b { display:block; font-size:18px; margin-bottom:4px; }
-.btn { display:inline-block; background:var(--dark); color:#fff; font-weight:600; font-size:16px; border:0; border-radius:8px; padding:13px 28px; cursor:pointer; font-family:inherit; text-decoration:none; }
+.btn { display:inline-block; background:var(--dark); color:#fff; font-weight:600; font-size:16px; border:0; border-radius:6px; padding:13px 28px; cursor:pointer; font-family:inherit; text-decoration:none; }
 .btn:disabled { opacity:.55; cursor:default; }
 .btn.alt { background:#fff; color:var(--dark); border:2px solid var(--dark); }
 .btn.small { font-size:14px; padding:8px 16px; }
 
 /* How to give feedback: three short steps */
 .how { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:22px 0 6px; padding:0; list-style:none; }
-.how li { background:var(--tint); border-radius:10px; padding:14px 16px; font-size:14px; }
+.how li { background:var(--tint); border-radius:12px; padding:14px 16px; font-size:14px; }
 .how b { display:block; color:var(--dark); font-size:15px; margin-bottom:2px; }
 
 /* The journey at a glance (the short visual at the top) */
@@ -47,9 +52,9 @@ h1 { font-size:30px; line-height:1.25; margin:26px 0 6px; }
 .jstage a:hover, .jstage a:focus { box-shadow:0 4px 14px rgba(0,0,0,.10); transform:translateY(-2px); outline:none; }
 .jicon { width:46px; height:46px; border-radius:50%; background:var(--dark); color:#fff; display:flex; align-items:center; justify-content:center; position:relative; }
 .jicon svg { width:24px; height:24px; }
-.jnum { position:absolute; top:-6px; left:-6px; width:20px; height:20px; border-radius:50%; background:var(--accent); color:var(--on-accent); font-size:11px; font-weight:700; line-height:20px; }
+.jnum { position:absolute; top:-6px; left:-6px; width:20px; height:20px; border-radius:50%; background:var(--accent-fill, var(--accent)); color:var(--on-accent-fill, var(--on-accent)); font-size:11px; font-weight:700; line-height:20px; box-shadow:0 0 0 2px #fff; }
 .jlabel { font-weight:700; color:var(--dark); font-size:14px; line-height:1.25; }
-.jline { font-size:12px; line-height:1.35; color:#444; }
+.jline { font-size:12px; line-height:1.35; color:var(--muted,#444); }
 .jstat { margin-top:auto; font-size:11px; font-weight:700; border-radius:99px; padding:1px 9px; background:#eef0f2; color:#555; }
 .jstat.ok { background:#1e6b3a; color:#fff; }
 .jstat.fb { background:#d9822b; color:#fff; }
@@ -60,13 +65,21 @@ h1 { font-size:30px; line-height:1.25; margin:26px 0 6px; }
 .rcard .wrap { position:relative; }
 .rstep { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:var(--dark); background:var(--tint); border-radius:99px; padding:3px 12px; margin:0 0 10px; }
 .rcard h2 { font-size:23px; line-height:1.3; margin:0 0 8px; padding-left:14px; border-left:5px solid var(--accent); }
-.rcheck { max-width:760px; box-sizing:border-box; background:var(--tint); border:1px solid var(--accent); border-left:6px solid var(--accent); border-radius:8px; padding:14px 18px; margin:0 0 16px; }
-.rcheck .lab { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:var(--on-accent); background:var(--dark); border-radius:99px; padding:3px 12px; margin:0 0 8px; }
+.rcard h2[class*="bd-"] { border-left:0; padding-left:0; }   /* the brand's own heading look replaces the side bar */
+.rwhat { margin:0 0 14px; }
+/* A check note: one thing the client must confirm or advise on, on the card where they first meet it (Adam, 20/11/2026) */
+.rcheck { box-sizing:border-box; background:var(--tint); border:1px solid var(--line); border-left:6px solid var(--dark); border-radius:12px; padding:14px 18px; margin:0 0 16px; }
+.rcheck .lab { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:#fff; background:var(--dark); border-radius:99px; padding:3px 12px; margin:0 0 8px; }
 .rcheck h3 { margin:0 0 6px; font-size:17px; color:var(--dark); }
 .rcheck p { margin:0 0 8px; font-size:15px; line-height:1.55; }
 .rcheck p:last-child { margin-bottom:0; }
-.rwhat { margin:0 0 14px; max-width:760px; }
-.rfacts { width:100%; max-width:760px; border-collapse:collapse; border:1px solid var(--line); font-size:14px; margin:0 0 14px; background:#fff; }
+/* a check note's own answer box: straight under the ask, always open (Adam, 01/12/2026) */
+.rcheck .rans { margin-top:12px; }
+.rcheck .rans .ql { font-size:14px; font-weight:600; margin:0 0 6px; }
+.rcheck textarea { box-sizing:border-box; width:100%; min-height:76px; border:1px solid #6B7280; border-radius:6px; padding:10px 12px; font:inherit; font-size:16px; color:var(--ink); background:#fff; resize:vertical; }
+.rcheck textarea:focus { outline:2px solid var(--accent); border-color:var(--accent); }
+body.done .rcheck textarea { pointer-events:none; }
+.rfacts { width:100%; border-collapse:collapse; border:1px solid var(--line); font-size:14px; margin:0 0 14px; background:#fff; }
 .rfacts th { text-align:left; font-weight:600; color:var(--dark); background:var(--tint); padding:8px 12px; width:170px; vertical-align:top; }
 .rfacts td { padding:8px 12px; border-top:1px solid var(--line); }
 .rfacts tr:first-child td { border-top:0; }
@@ -74,9 +87,9 @@ h1 { font-size:30px; line-height:1.25; margin:26px 0 6px; }
 /* The piece itself, shown in a frame */
 .rframe { border:1px solid var(--line); border-radius:12px; background:#f4f5f7; overflow:hidden; }
 .rbarx { display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:8px 12px; background:#fff; border-bottom:1px solid var(--line); font-size:13px; }
-.rbarx .tag { font-weight:700; font-size:11px; letter-spacing:.3px; color:#555; border:1px solid #ccc; border-radius:4px; padding:1px 8px; }
+.rbarx .tag { font-weight:700; font-size:11px; letter-spacing:.3px; color:#555; border:1px solid #ccc; border-radius:6px; padding:1px 8px; }
 .rbarx .views { display:flex; gap:4px; }
-.rbarx .views button { font:inherit; font-size:13px; border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:6px; padding:3px 10px; cursor:pointer; }
+.rbarx .views button { font:inherit; font-size:13px; border:1px solid #767676; background:#fff; color:var(--ink); border-radius:6px; padding:3px 10px; cursor:pointer; }
 .rbarx .views button.on { background:var(--dark); color:#fff; border-color:var(--dark); }
 .rbarx .open { margin-left:auto; display:flex; gap:14px; flex-wrap:wrap; }
 .rbarx .open a { color:var(--dark); font-weight:600; }
@@ -84,20 +97,20 @@ h1 { font-size:30px; line-height:1.25; margin:26px 0 6px; }
 .rview iframe { display:block; border:0; transform-origin:0 0; background:#fff; overflow:hidden; }
 .rnote { display:none; font-size:13px; color:var(--dark); background:#fff8e1; border:1px solid #f0d78c; border-radius:6px; padding:8px 12px; margin:8px 0 0; }
 .rnote.show { display:block; }
-.rcap { font-size:12px; color:#555; margin:8px 0 0; }
+.rcap { font-size:12px; color:var(--muted,#555); margin:8px 0 0; }
 
 /* Feedback on the card */
-.fb { margin-top:16px; border:1px solid var(--line); border-left:5px solid var(--accent); border-radius:8px; padding:16px 18px; background:#fff; max-width:760px; }
+.fb { margin-top:16px; border:1px solid var(--line); border-left:5px solid var(--dark); border-radius:12px; padding:16px 18px; background:#fff; }
 .fb .q { font-weight:600; color:var(--dark); margin:0 0 10px; }
 .fb .tickbox { position:absolute; opacity:0; pointer-events:none; width:1px; height:1px; }
 .choices { display:flex; gap:10px; flex-wrap:wrap; }
-.choice { font:inherit; font-size:15px; font-weight:600; border-radius:8px; padding:10px 18px; cursor:pointer; background:#fff; color:var(--dark); border:2px solid var(--dark); display:inline-flex; align-items:center; gap:8px; }
+.choice { font:inherit; font-size:15px; font-weight:600; border-radius:6px; padding:10px 18px; cursor:pointer; background:#fff; color:var(--dark); border:2px solid var(--dark); display:inline-flex; align-items:center; gap:8px; }
 .choice svg { width:18px; height:18px; flex:none; }
 .choice.yes.on { background:#1e6b3a; border-color:#1e6b3a; color:#fff; }
 .choice.change.on { background:#d9822b; border-color:#d9822b; color:#fff; }
 .choice:disabled { cursor:default; opacity:.6; }
 .fb .more { display:none; margin-top:12px; }
-.fb.is-change .more, .fb.has-thread .more { display:block; }
+.fb.is-change .more, .fb.has-thread .more, .fb.has-note .more, .fb.all .more { display:block; }
 .fb .more .ql { font-size:14px; margin:0 0 6px; }
 .fb textarea { width:100%; min-height:92px; border:1px solid var(--line); border-radius:6px; padding:10px 12px; font:inherit; font-size:14px; color:var(--ink); resize:vertical; }
 .fb textarea:focus { outline:2px solid var(--accent); border-color:var(--accent); }
@@ -109,30 +122,38 @@ h1 { font-size:30px; line-height:1.25; margin:26px 0 6px; }
 .fb.locked .q, .fb.locked .choices { display:none; }
 .fb.updated { border:2px solid #d9822b; border-left-width:5px; }
 .fb.miss { border-color:#b3261e; }
-.rnext { max-width:760px; margin:18px 0 0; padding:10px 0 0 30px; position:relative; font-size:14px; color:#444; }
+.rnext { margin:18px 0 0; padding:10px 0 0 30px; position:relative; font-size:14px; color:var(--muted,#444); }
 .rnext::before { content:""; position:absolute; left:8px; top:8px; width:10px; height:10px; border-right:3px solid var(--accent); border-bottom:3px solid var(--accent); transform:rotate(45deg); }
 .rnext b { color:var(--dark); }
 .answered { display:none; }
+/* A step with more than one piece has its own tick and box for the step as a whole (Adam, 27/11/2026, agency rule
+   FEEDBACK AT EVERY PART): pressing it approves every piece in the step, pressing it again takes back only those. */
+.rstage { padding:8px 0 38px; scroll-margin-top:10px; }
+.rstage h2 { font-size:23px; line-height:1.3; margin:0 0 8px; }
+.rstage .rwhat { margin:0 0 4px; }
+.fb.all .q { margin-bottom:10px; }
+body.radam .fb.all .choices, body.rlocked .fb.all .choices { display:none; }
 
 /* The end: where everything stands, and the two buttons */
 .endband { background:var(--tint); margin-top:44px; padding:34px 0 10px; }
 .endband h2 { font-size:23px; margin:0 0 6px; }
-.tally { list-style:none; margin:16px 0 22px; padding:0; background:#fff; border:1px solid var(--line); border-radius:10px; max-width:760px; }
+.tally { list-style:none; margin:16px 0 22px; padding:0; background:#fff; border:1px solid var(--line); border-radius:12px; }
 .tally li { display:flex; align-items:center; gap:12px; padding:9px 14px; border-top:1px solid var(--line); font-size:14px; }
 .tally li:first-child { border-top:0; }
-.tally a { color:var(--ink); text-decoration:none; flex:1; }
-.tally a:hover { text-decoration:underline; }
+/* each row goes to its piece, so it looks like a link (Adam, 27/11/2026) */
+.tally a { color:var(--dark); font-weight:600; text-decoration:underline; text-underline-offset:3px; flex:1; }
+.tally a:hover { text-decoration-thickness:2px; }
 .tally .st { font-size:12px; font-weight:700; border-radius:99px; padding:1px 10px; background:#eef0f2; color:#555; white-space:nowrap; }
 .tally .st.ok { background:#1e6b3a; color:#fff; }
 .tally .st.fb { background:#d9822b; color:#fff; }
-.submit { max-width:760px; padding:0 0 30px; }
-.signoff { border:1px solid var(--line); border-left:5px solid var(--accent); border-radius:8px; padding:18px 20px 20px; background:#fff; margin-bottom:16px; }
+.submit { padding:0 0 30px; }
+.signoff { border:1px solid var(--line); border-left:5px solid var(--dark); border-radius:12px; padding:18px 20px 20px; background:#fff; margin-bottom:16px; }
 .signoff.ask { border-left-color:var(--dark); }
 .signoff h3 { margin:0 0 6px; font-size:17px; color:var(--dark); }
-.signoff .next { font-size:14px; color:#555; margin:0 0 14px; }
+.signoff .next { font-size:14px; color:var(--muted,#555); margin:0 0 14px; }
 .signoff textarea { width:100%; min-height:72px; margin:4px 0 14px; border:1px solid var(--line); border-radius:6px; padding:10px 12px; font:inherit; font-size:14px; resize:vertical; }
 .err { color:#b3261e; font-size:14px; margin-top:10px; display:none; }
-.thanks { display:none; background:#fff; border:1px solid var(--line); border-radius:8px; padding:26px 28px; margin:0 0 30px; max-width:760px; }
+.thanks { display:none; background:#fff; border:1px solid var(--line); border-radius:12px; padding:26px 28px; margin:0 0 30px; }
 .thanks h2 { margin-top:0; }
 .thanks .t-approved { display:none; }
 body.approved .thanks .t-feedback { display:none; }
@@ -147,7 +168,7 @@ body.done .choice, body.done .fb textarea { pointer-events:none; }
 .savebar .prog b { color:var(--dark); }
 .savebar .meter { height:6px; border-radius:99px; background:#eef0f2; overflow:hidden; margin-top:4px; max-width:340px; }
 .savebar .meter i { display:block; height:100%; width:0; background:#1e6b3a; transition:width .2s; }
-.savebar .saved { font-size:12px; color:#555; }
+.savebar .saved { font-size:12px; color:var(--muted,#555); }
 .savepanel { display:none; border-top:1px solid var(--line); background:var(--tint); }
 .savepanel.show { display:block; }
 .savepanel .in { display:block; padding:14px 24px 16px; }
@@ -158,7 +179,7 @@ body.radam .savebar, body.rlocked .savebar { display:none; }
 body.radam .fb .q, body.radam .choices { display:none; }
 body.radam .fb .more { display:block; }
 
-footer.foot { border-top:1px solid var(--line); padding:18px 0; font-size:12px; color:#555; }
+footer.foot { border-top:1px solid var(--line); padding:18px 0; font-size:12px; color:var(--muted,#555); }
 footer.foot .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
 footer.foot img { height:22px; width:auto; }
 .copy { background:var(--dark); color:#fff; font-size:12px; padding:10px 0; text-align:center; }
@@ -179,7 +200,91 @@ footer.foot img { height:22px; width:auto; }
   .savebar .btn { width:100%; }
 }
 @media (min-width:761px) { .jstage a .jtxt { display:contents; } }
+/* On a phone, or a short or zoomed screen, the bar at the foot stays small: how far through, and the save button
+   (Adam, 27/11/2026). On a very short screen it sits at the end of the page instead of over it. */
+@media (max-width:600px) {
+  .savebar .meter, .savebar .saved { display:none; }
+  .savebar .in { flex-wrap:nowrap; gap:10px; padding:6px 12px; }
+  .savebar .prog { flex:1 1 auto; font-size:14px; line-height:1.35; }
+  .savebar .btn, .savebar .btn.small { width:auto; flex:none; padding:8px 12px; font-size:14px; min-height:44px; }
+}
+@media (max-height:520px) {
+  .savebar { position:static; box-shadow:none; }
+  .savebar .meter, .savebar .saved { display:none; }
+}
 @media print { .savebar, .submit, .rbarx .views, .choices { display:none !important; } .rcard { break-inside:avoid; } }
+
+/* Design floors for every client page (Adam, 25/11/2026). From the Design Brain's check of the page templates
+   (Skills\Previews\design-check). Each page builder adds this file last, so it wins over the page's own styling.
+   It holds only what a reader would be hurt by: line breaks, text too small to read, targets too small to tap,
+   field edges too faint to see, states shown by fading. Nothing here is a matter of taste, and no client facts. */
+
+/* Headings and short labels never leave one word alone on the last line */
+h1, h2, h3, .sub, .quote, .btn, .choice, .jlabel, .tally a, .plopt .pltext, td.lead { text-wrap:balance; }
+.parts a, .qa label.fl { text-wrap:balance; }
+p, li, td { text-wrap:pretty; }
+/* A headline of two sentences breaks between them, never inside the second one */
+.sent { display:inline-block; text-wrap:balance; }
+
+/* Text a reader must read: 16px body, nothing under 14px (a tag that only repeats something may be 12px) */
+body { font-size:16px; }
+.note, .cap, .rcap, .fb .q.all, .ib, .label, .rwho, .ians, footer, footer.foot, .copy, .plopt .plwhy, .exnote, .rnote,
+.fb .chip, .jline, .rstep, .tally .st, .savebar .saved, .jstat, .new, .draft, .rcheck .lab, .rbarx, .rbarx .views button,
+table.stack td[data-label]::before { font-size:14px; }
+.extag, .rbarx .tag, .jnum { font-size:12px; }
+.jnum { width:22px; height:22px; line-height:22px; }
+/* Every box the client types in is 16px, so a phone does not zoom in when it is tapped (27/11/2026) */
+.fb textarea, .ib textarea, .qa textarea, .pl textarea, .signoff textarea, .rbar textarea, .savepanel input { font-size:16px; }
+table, .rfacts, .how li, .tally li, .signoff .next, .journey .lead, .fb .q, .fb .more .ql { font-size:15px; }
+
+/* Text runs the full width of its part of the page on every client page (Adam, 27/11/2026; replaces the 68ch cap).
+   The page's own width is the limit; nothing narrower is set on a paragraph. */
+.wrap > p, section p, .intro p, .rwhat, .signoff .next, .card p, .how { max-width:none; }
+
+/* The edge of every box the client types in can be seen (3:1 or more on white and on the tint) */
+.fb textarea, .ib textarea, .qa textarea, .pl textarea, .signoff textarea, .rbar textarea, .savepanel input { border-color:#767676; }
+
+/* Everything the client taps is at least 44px tall */
+.fb label, .ib label, .qa .yn label { min-height:48px; align-items:center; }
+.fb input[type=checkbox], .fb input[type=radio], .ib input[type=checkbox], .qa input[type=radio], .plopt input { width:24px; height:24px; margin-top:0; flex:none; }
+.ib { align-items:center; }
+.ib textarea { min-height:48px; line-height:1.5; padding:11px 12px; overflow:auto; }
+.rbarx .views button { min-height:44px; padding:8px 14px; }
+.btn.small, .savebar .btn { min-height:48px; font-size:16px; }
+.choice { min-height:48px; }
+
+/* The two sign-off buttons are the same width, and the same height (27/11/2026): both carry a 2px edge */
+.submit .btn { display:block; width:100%; max-width:440px; min-height:52px; }
+.submit .btn:not(.alt) { border:2px solid transparent; }
+.submit .btn { line-height:1.2; }
+
+/* Headings set close, where the page has not set them itself (27/11/2026) */
+:where(h1, h2, h3, .sub) { line-height:1.2; }
+
+/* A quiet button that also carries one of the brand's classes keeps its words readable when pointed at (27/11/2026):
+   a tint fill and dark words, never dark on dark */
+.btn.alt[class*="bd-"]:hover, .btn.alt[class*="bd-"]:focus-visible { background:var(--tint, #F3F7F9); color:var(--dark, #1F3442); border-color:var(--dark, #1F3442); }
+
+/* A state is shown by its words and colour, never by fading the text */
+.btn:disabled, .choice:disabled { opacity:1; cursor:progress; }
+.choice.change.on, .jstat.fb, .tally .st.fb { background:#A85A0F; border-color:#A85A0F; color:#fff; }
+.fb.updated { border-color:#A85A0F; }
+.fb .missmsg { display:none; color:#B3261E; font-size:14px; font-weight:600; margin:10px 0 0; }
+.fb.miss .missmsg { display:block; }
+
+/* Where the keyboard is, is always plain to see; nothing moves when it is pointed at */
+a:focus-visible, button:focus-visible, textarea:focus-visible, input:focus-visible { outline:3px solid var(--dark, #1F3442); outline-offset:2px; }
+.jstage a:hover, .jstage a:focus { transform:none; }
+
+@media (max-width:760px) { .submit .btn { max-width:none; } }
+@media (max-width:600px) { .submit .btn { min-height:68px; } }
+/* On the narrowest phones a page title in a wide brand font keeps its last word company (30/11/2026) */
+@media (max-width:360px) { h1 { font-size:22px; } }
+@media print { body { font-size:12.5px; } }
+/* A headline or hook broken where it is spoken (Adam, 27/11/2026): each listed line sits on its own line. */
+.sent.line { display:block; }
+
+.wrap > p, section p, .intro p, .rwhat, .signoff .next, .card p { max-width:none; }
 </style>
 </head>
 <body>
@@ -190,20 +295,20 @@ footer.foot img { height:22px; width:auto; }
   </header>
   <h1>Your First Conversation Planner, ready for your feedback</h1>
   <p class="sub">The First Conversation Planner, for Performance Management</p>
-  <div class="intro"><p>Everything for this lead magnet is now built, and this page shows it to you in the order your lead will meet it, from the first thing they see on your website to the last email.</p><p>There is a fair bit here, so please take it one piece at a time. Each piece has its own two buttons: you can approve it, or tell me what you&#x27;d like changed. You don&#x27;t need to finish in one sitting.</p><p>This is your sign-off of the content only. Nothing goes live from this page. Once the content is approved, I&#x27;ll build it into your website and email tool and test it all, before anything goes live.</p></div>
+  <div class="intro"><p>Everything for this lead magnet is now built, and this page shows it to you in the order your lead will meet it, from the first thing they see on your website to the last email.</p><p>There is a fair bit here, so please take it one piece at a time. Each piece has its own two buttons: you can approve it, or tell me what you’d like changed. You don’t need to finish in one sitting.</p><p>This is your sign-off of the content only. Nothing goes live from this page. Once the content is approved, I’ll build it into your website and email tool and test it all, before anything goes live.</p></div>
   <div class="pvband" role="note"><b>Please note: this is a preview page</b><span>Every piece below is shown for you to read and approve. The buttons, links and forms inside the pieces are switched off, so they will not take you to the live piece. Everything is connected once it goes live.</span></div>
   <ol class="how"><li><b>1. Look at each piece</b>They are in the order your lead will meet them.</li><li><b>2. Approve it, or tell me what to change</b>Each piece has its own two buttons and a box for your thoughts.</li><li><b>3. Stop whenever you need to</b>Your answers save as you go, and you can come back later.</li></ol>
 </div>
 
 <div class="journey">
   <div class="wrap">
-    <h2>Your lead&#x27;s journey at a glance</h2>
+    <h2>Your lead’s journey at a glance</h2>
     <p class="lead">This is the path one lead takes, from first seeing you to hearing from you by email. Click a step to look at it, or keep scrolling.</p>
     <ol class="jrow">
       <li class="jstage"><a href="#hook"><span class="jicon"><span class="jnum">1</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v11H3z"/><path d="M3 9h18"/><path d="M12 13l5 6 1-3 3-1z"/></svg></span><span class="jtxt"><span class="jlabel">Your website</span><span class="jline">A visitor sees the hook and clicks through</span></span><span class="jstat" data-stage="hook"></span></a></li>
       <li class="jstage"><a href="#social-post"><span class="jicon"><span class="jnum">2</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l6 4V6l-6 4z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a8 8 0 0 1 0 11"/></svg></span><span class="jtxt"><span class="jlabel">Your socials</span><span class="jline">Or a follower sees the post and clicks its link</span></span><span class="jstat" data-stage="post"></span></a></li>
-      <li class="jstage"><a href="#landing-page"><span class="jicon"><span class="jnum">3</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18"/><path d="M7 12h6M7 15h10"/></svg></span><span class="jtxt"><span class="jlabel">The landing page</span><span class="jline">They read what they&#x27;ll get and sign up</span></span><span class="jstat" data-stage="page"></span></a></li>
-      <li class="jstage"><a href="#thank-you"><span class="jicon"><span class="jnum">4</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></span><span class="jtxt"><span class="jlabel">The thank you page</span><span class="jline">They&#x27;re told what happens next</span></span><span class="jstat" data-stage="thanks"></span></a></li>
+      <li class="jstage"><a href="#landing-page"><span class="jicon"><span class="jnum">3</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18"/><path d="M7 12h6M7 15h10"/></svg></span><span class="jtxt"><span class="jlabel">The landing page</span><span class="jline">They read what they’ll get and sign up</span></span><span class="jstat" data-stage="page"></span></a></li>
+      <li class="jstage"><a href="#thank-you"><span class="jicon"><span class="jnum">4</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></span><span class="jtxt"><span class="jlabel">The thank you page</span><span class="jline">They’re told what happens next</span></span><span class="jstat" data-stage="thanks"></span></a></li>
       <li class="jstage"><a href="#piece-main"><span class="jicon"><span class="jnum">5</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 15h5M10 18h3"/></svg></span><span class="jtxt"><span class="jlabel">The free pieces</span><span class="jline">The planner, a real example and a notes page arrive by email</span></span><span class="jstat" data-stage="piece"></span></a></li>
       <li class="jstage"><a href="#email-1"><span class="jicon"><span class="jnum">6</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="jtxt"><span class="jlabel">The emails</span><span class="jline">6 emails over 3 weeks build trust, then invite a conversation</span></span><span class="jstat" data-stage="emails"></span></a></li>
     </ol>
@@ -224,8 +329,8 @@ footer.foot img { height:22px; width:auto; }
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The hook on your website"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The hook on your website"></textarea></div>
     </div>
   </div>
 </section>
@@ -235,16 +340,16 @@ footer.foot img { height:22px; width:auto; }
     <h2>The post on your socials</h2>
     <p class="rwhat">This is the post for your socials, so the people who follow you can find the lead magnet too. It says the same thing as the hook. Its picture is 1080 by 1350 pixels, a size that fits Facebook, Instagram and LinkedIn. It is shown here as it would look on your Instagram.</p>
     <div class="rframe" data-w="620" data-h="400" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/social-post/social-post.html" title="The post on your socials" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="The social post" data-name="The post on your socials" data-rev="0353f654" data-note="">
+    <div class="fb" data-title="The social post" data-name="The post on your socials" data-rev="077b2bad" data-note="I&#x27;ve changed the opening line so the post speaks for Simply Human Resources as a business, like the rest of your pieces. Nothing else has changed.">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The post on your socials"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The post on your socials"></textarea></div>
     </div>
   </div>
 </section>
@@ -252,18 +357,18 @@ footer.foot img { height:22px; width:auto; }
   <div class="wrap">
     <p class="rstep">Step 3 of 6</p>
     <h2>The landing page</h2>
-    <p class="rwhat">This is the page they arrive on. It says what they will get, shows your HR Daily feature and Dean&#x27;s words, and asks only for their email address.</p>
+    <p class="rwhat">This is the page they arrive on. It says what they will get, shows your HR Daily feature and Dean’s words, and asks only for their email address.</p>
     <div class="rframe" data-w="1280" data-h="720" data-view="desktop">
       <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/landing-page/landing-page.html" title="The landing page" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="The landing page" data-name="The landing page" data-rev="5e7ff533" data-note="">
+    <div class="fb" data-title="The landing page" data-name="The landing page" data-rev="063c7a76" data-note="I&#x27;ve changed one line so it says the planner follows your REACT method, with the five steps named.">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The landing page"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The landing page"></textarea></div>
     </div>
   </div>
 </section>
@@ -281,8 +386,8 @@ footer.foot img { height:22px; width:auto; }
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The thank you page"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The thank you page"></textarea></div>
     </div>
   </div>
 </section>
@@ -291,17 +396,24 @@ footer.foot img { height:22px; width:auto; }
     <p class="rstep">Step 5 of 6, part 1 of 3</p>
     <h2>The free piece: The First Conversation Planner</h2>
     <p class="rwhat">This is the planner itself, one A4 page, exactly as your lead receives it. It is made to be printed and filled in before the conversation.</p>
+    <div class="rcheck" role="note">
+      <p class="lab">One thing to check, please</p>
+      <h3>How your REACT steps sit in the planner</h3>
+      <p>I’ve matched the planner’s parts to your five steps: Recognise (Start Early, Your Examples), Examine (Say It Plainly, Three Short Lines), Address (Your Opening Line, Three Open Questions), Check (What Comes Next) and Take the next step (When to Get Advice).</p>
+      <p>It’s your method, so would you please check each part sits under the right step? I’m least sure about When to Get Advice under Take the next step, as it asks about getting advice before the conversation. If you’d like anything moved or worded differently, please tell me in the box below.</p>
+      <div class="rans"><p class="ql">Your answer:</p><textarea class="checkans" data-title="The free piece: one thing to check" placeholder="Your answer, in your own words" aria-label="Your answer: How your REACT steps sit in the planner"></textarea></div>
+    </div>
     <div class="rframe" data-w="900" data-h="600" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/lead-magnet/lead-magnet.html" title="The free piece: The First Conversation Planner" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="The free piece" data-name="The free piece: The First Conversation Planner" data-rev="108204de" data-note="">
+    <div class="fb" data-title="The free piece" data-name="The free piece: The First Conversation Planner" data-rev="7cb8f71b" data-note="I&#x27;ve laid the planner out around your REACT method: the big letters down the side are now R, E, A, C and T, each with its step word, and the opening line names the five steps. Nothing else has changed.">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The free piece: The First Conversation Planner"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on The free piece: The First Conversation Planner"></textarea></div>
     </div>
   </div>
 </section>
@@ -311,16 +423,16 @@ footer.foot img { height:22px; width:auto; }
     <h2>Also included: A Real Example: A Four-Week Job Action Plan</h2>
     <p class="rwhat">This is your Job Action Plan story, kept anonymous and in your words, with a little space for their own notes.</p>
     <div class="rframe" data-w="900" data-h="600" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/lead-magnet/job-action-plan-example/job-action-plan-example.html" title="Also included: A Real Example: A Four-Week Job Action Plan" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="Free piece: job action plan example" data-name="Also included: A Real Example: A Four-Week Job Action Plan" data-rev="4d7b5aa3" data-note="">
+    <div class="fb" data-title="Free piece: job action plan example" data-name="Also included: A Real Example: A Four-Week Job Action Plan" data-rev="c2f74165" data-note="I&#x27;ve added one line at the top saying the weekly check-ins are the Check step in your REACT method. Your example itself is unchanged.">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Also included: A Real Example: A Four-Week Job Action Plan"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Also included: A Real Example: A Four-Week Job Action Plan"></textarea></div>
     </div>
   </div>
 </section>
@@ -328,18 +440,31 @@ footer.foot img { height:22px; width:auto; }
   <div class="wrap">
     <p class="rstep">Step 5 of 6, part 3 of 3</p>
     <h2>Also included: After the Conversation: What to Note Down</h2>
-    <p class="rwhat">This is a page for straight after the conversation, drawn from your Manager&#x27;s Guide, so what was agreed is written down while it is fresh.</p>
+    <p class="rwhat">This is a page for straight after the conversation, drawn from your Manager’s Guide, so what was agreed is written down while it is fresh.</p>
     <div class="rframe" data-w="900" data-h="600" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/lead-magnet/after-conversation-notes/after-conversation-notes.html" title="Also included: After the Conversation: What to Note Down" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="Free piece: after conversation notes" data-name="Also included: After the Conversation: What to Note Down" data-rev="d7fc216e" data-note="">
+    <div class="fb" data-title="Free piece: after conversation notes" data-name="Also included: After the Conversation: What to Note Down" data-rev="4bbe6d5e" data-note="I&#x27;ve added one line at the top linking this page to Check and Take the next step in your REACT method.">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Also included: After the Conversation: What to Note Down"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Also included: After the Conversation: What to Note Down"></textarea></div>
+    </div>
+  </div>
+</section>
+<section class="rstage" id="step-piece" data-stage="piece">
+  <div class="wrap">
+    <p class="rstep">Step 5 of 6</p>
+    <h2>The free pieces: all 3 parts</h2>
+    <p class="rwhat">You can approve each part on its own above, or all 3 at once here, now you have read them. Pressing it again takes back the ones it approved.</p>
+    <div class="fb all" data-stage="piece" data-title="The free pieces, as a whole">
+      <p class="chip" role="status"></p>
+      <p class="q">Are you happy with all 3 parts of this step?</p>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> These all look good</button></div>
+      <div class="more"><p class="ql">Anything about this step as a whole? You can leave this empty.</p><textarea placeholder="Your thoughts, in your own words" aria-label="Anything about The free pieces as a whole"></textarea></div>
     </div>
   </div>
 </section>
@@ -348,25 +473,18 @@ footer.foot img { height:22px; width:auto; }
     <p class="rstep">Step 6 of 6, part 1 of 6</p>
     <h2>Email 1: Your HR Planner is here</h2>
     <p class="rwhat">Sent straight away. It gives the planner, the real example and the notes page, and says how to use each one.</p>
-    <div class="rcheck" role="note">
-      <p class="lab">One thing to check, please</p>
-      <h3>The sender name on every email: &quot;Simply HR, Karen&quot;</h3>
-      <p>Before you read the emails, there is one thing I&#x27;d like your approval on. Every email in this sequence shows the sender as &quot;Simply HR, Karen&quot;, in place of your full business name.</p>
-      <p>Here&#x27;s why. An inbox shows only the first part of a sender&#x27;s name, especially on a phone, so a long name is cut off part way. The shorter name shows in full, so your lead can see at a glance that the email is from your business and from you personally, which helps them recognise it and open it. Your full name, Simply Human Resources, still appears inside every email.</p>
-      <p>Would you be happy with that? If so, there is nothing more to do: approving this piece approves the sender name too. If you&#x27;d prefer a different name, please tell me in the box below.</p>
-    </div>
-    <table class="rfacts"><tr><th>When it&#x27;s sent</th><td>Straight away, when they sign up</td></tr><tr><th>Who it&#x27;s from</th><td>Simply HR, Karen</td></tr><tr><th>Subject line</th><td>Your HR Planner is here</td></tr><tr><th>Preview line</th><td>Plus a real example, and a page for your notes afterwards.</td></tr></table>
+    <table class="rfacts"><tr><th>When it’s sent</th><td>Straight away, when they sign up</td></tr><tr><th>Subject line</th><td>Your HR Planner is here</td></tr><tr><th>Preview line</th><td>Plus a real example, and a page for your notes afterwards.</td></tr></table>
     <div class="rframe" data-w="660" data-h="300" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/emails/email-1.html" title="Email 1: Your HR Planner is here" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="Email 1" data-name="Email 1: Your HR Planner is here" data-rev="7d477dd7" data-note="">
+    <div class="fb" data-title="Email 1" data-name="Email 1: Your HR Planner is here" data-rev="117b5ce4" data-note="I&#x27;ve added one sentence saying the planner follows your REACT method, with the five steps named.">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 1: Your HR Planner is here"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 1: Your HR Planner is here"></textarea></div>
     </div>
   </div>
 </section>
@@ -375,50 +493,38 @@ footer.foot img { height:22px; width:auto; }
     <p class="rstep">Step 6 of 6, part 2 of 6</p>
     <h2>Email 2: Your HR Planner: after the talk, what next?</h2>
     <p class="rwhat">What to do after the conversation: be specific, check in, and use a four-week Job Action Plan if more structure would help.</p>
-    <div class="rcheck" role="note">
-      <p class="lab">One thing to check, please</p>
-      <h3>The Job Action Plan guidance in this email</h3>
-      <p>This email explains how a four-week Job Action Plan works: weekly check-ins, writing it together in the meeting, and three questions to ask at each check-in.</p>
-      <p>It is your method and it goes out in your name, so would you please check it reads the way you would guide a manager? If you&#x27;d like anything said differently, please tell me in the box below.</p>
-    </div>
-    <table class="rfacts"><tr><th>When it&#x27;s sent</th><td>3 days after email 1</td></tr><tr><th>Who it&#x27;s from</th><td>Simply HR, Karen</td></tr><tr><th>Subject line</th><td>Your HR Planner: after the talk, what next?</td></tr><tr><th>Preview line</th><td>The part that is easy to miss, and a simple way to keep things on track.</td></tr></table>
+    <table class="rfacts"><tr><th>When it’s sent</th><td>3 days after email 1</td></tr><tr><th>Subject line</th><td>Your HR Planner: after the talk, what next?</td></tr><tr><th>Preview line</th><td>The part that is easy to miss, and a simple way to keep things on track.</td></tr></table>
     <div class="rframe" data-w="660" data-h="300" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/emails/email-2.html" title="Email 2: Your HR Planner: after the talk, what next?" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="Email 2" data-name="Email 2: Your HR Planner: after the talk, what next?" data-rev="3f4dbb0c" data-note="">
+    <div class="fb" data-title="Email 2" data-name="Email 2: Your HR Planner: after the talk, what next?" data-rev="3408f07e" data-note="I&#x27;ve added one line: this is where Check and Take the next step come in.">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 2: Your HR Planner: after the talk, what next?"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 2: Your HR Planner: after the talk, what next?"></textarea></div>
     </div>
   </div>
 </section>
 <section class="rcard" id="email-3" data-stage="emails">
   <div class="wrap">
     <p class="rstep">Step 6 of 6, part 3 of 6</p>
-    <h2>Email 3: Your HR Planner: if it doesn&#x27;t go to plan</h2>
-    <p class="rwhat">What to do when the conversation doesn&#x27;t go to plan (they disagree, get upset, raise something personal or say they feel unsafe), with a soft offer of support by reply.</p>
-    <div class="rcheck" role="note">
-      <p class="lab">One thing to check, please</p>
-      <h3>The sensitive wording in this email</h3>
-      <p>This email covers what to do when the conversation doesn&#x27;t go to plan, including when someone says they feel unsafe, health and safety, and when to pause a meeting.</p>
-      <p>That is sensitive wording and you are the expert, so would you please advise if you&#x27;d like any of it said differently? The box below is the place for it.</p>
-    </div>
-    <table class="rfacts"><tr><th>When it&#x27;s sent</th><td>4 days after email 2</td></tr><tr><th>Who it&#x27;s from</th><td>Simply HR, Karen</td></tr><tr><th>Subject line</th><td>Your HR Planner: if it doesn&#x27;t go to plan</td></tr><tr><th>Preview line</th><td>What to do if they disagree, get upset or raise something personal.</td></tr></table>
+    <h2>Email 3: Your HR Planner: if it doesn’t go to plan</h2>
+    <p class="rwhat">What to do when the conversation doesn’t go to plan (they disagree, get upset, raise something personal or say they feel unsafe), with a soft offer of support by reply.</p>
+    <table class="rfacts"><tr><th>When it’s sent</th><td>4 days after email 2</td></tr><tr><th>Subject line</th><td>Your HR Planner: if it doesn’t go to plan</td></tr><tr><th>Preview line</th><td>What to do if they disagree, get upset or raise something personal.</td></tr></table>
     <div class="rframe" data-w="660" data-h="300" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/emails/email-3.html" title="Email 3: Your HR Planner: if it doesn&#x27;t go to plan" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="Email 3" data-name="Email 3: Your HR Planner: if it doesn&#x27;t go to plan" data-rev="b21d6de2" data-note="">
+    <div class="fb" data-title="Email 3" data-name="Email 3: Your HR Planner: if it doesn&#x27;t go to plan" data-rev="60cdc5ad" data-note="I&#x27;ve added one line: this email is about the Address step.">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 3: Your HR Planner: if it doesn&#x27;t go to plan"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 3: Your HR Planner: if it doesn&#x27;t go to plan"></textarea></div>
     </div>
   </div>
 </section>
@@ -426,19 +532,19 @@ footer.foot img { height:22px; width:auto; }
   <div class="wrap">
     <p class="rstep">Step 6 of 6, part 4 of 6</p>
     <h2>Email 4: Your HR Planner: one path for every manager</h2>
-    <p class="rwhat">What changes when every manager follows the same simple steps, in a client&#x27;s own words, with a soft offer of training by reply.</p>
-    <table class="rfacts"><tr><th>When it&#x27;s sent</th><td>4 days after email 3</td></tr><tr><th>Who it&#x27;s from</th><td>Simply HR, Karen</td></tr><tr><th>Subject line</th><td>Your HR Planner: one path for every manager</td></tr><tr><th>Preview line</th><td>One simple path for every manager, and what a client said about it.</td></tr></table>
+    <p class="rwhat">What changes when every manager follows the same simple path, your REACT method, in a client’s own words, with a soft offer of training by reply.</p>
+    <table class="rfacts"><tr><th>When it’s sent</th><td>4 days after email 3</td></tr><tr><th>Subject line</th><td>Your HR Planner: one path for every manager</td></tr><tr><th>Preview line</th><td>One simple path for every manager, and what a client said about it.</td></tr></table>
     <div class="rframe" data-w="660" data-h="300" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/emails/email-4.html" title="Email 4: Your HR Planner: one path for every manager" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="Email 4" data-name="Email 4: Your HR Planner: one path for every manager" data-rev="8685aef4" data-note="">
+    <div class="fb" data-title="Email 4" data-name="Email 4: Your HR Planner: one path for every manager" data-rev="29018222" data-note="As you asked, the path is now your REACT method: Recognise, Examine, Address, Check and Take the next step.">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 4: Your HR Planner: one path for every manager"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 4: Your HR Planner: one path for every manager"></textarea></div>
     </div>
   </div>
 </section>
@@ -447,18 +553,18 @@ footer.foot img { height:22px; width:auto; }
     <p class="rstep">Step 6 of 6, part 5 of 6</p>
     <h2>Email 5: Your HR Planner: want to talk it through?</h2>
     <p class="rwhat">Invites them to a first conversation with Karen at no cost.</p>
-    <table class="rfacts"><tr><th>When it&#x27;s sent</th><td>4 days after email 4</td></tr><tr><th>Who it&#x27;s from</th><td>Simply HR, Karen</td></tr><tr><th>Subject line</th><td>Your HR Planner: want to talk it through?</td></tr><tr><th>Preview line</th><td>Your first conversation is at no cost, and Karen replies within 1 day.</td></tr></table>
+    <table class="rfacts"><tr><th>When it’s sent</th><td>4 days after email 4</td></tr><tr><th>Subject line</th><td>Your HR Planner: want to talk it through?</td></tr><tr><th>Preview line</th><td>Your first conversation is at no cost, and Karen replies within 1 day.</td></tr></table>
     <div class="rframe" data-w="660" data-h="300" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/emails/email-5.html" title="Email 5: Your HR Planner: want to talk it through?" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="Email 5" data-name="Email 5: Your HR Planner: want to talk it through?" data-rev="43ed2eb7" data-note="">
+    <div class="fb" data-title="Email 5" data-name="Email 5: Your HR Planner: want to talk it through?" data-rev="f7cda79a" data-note="">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 5: Your HR Planner: want to talk it through?"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 5: Your HR Planner: want to talk it through?"></textarea></div>
     </div>
   </div>
 </section>
@@ -467,18 +573,31 @@ footer.foot img { height:22px; width:auto; }
     <p class="rstep">Step 6 of 6, part 6 of 6</p>
     <h2>Email 6: Your HR Planner: one last note, and more help</h2>
     <p class="rwhat">A clean close: reply with a question, more on the website, more useful information to come.</p>
-    <table class="rfacts"><tr><th>When it&#x27;s sent</th><td>6 days after email 5</td></tr><tr><th>Who it&#x27;s from</th><td>Simply HR, Karen</td></tr><tr><th>Subject line</th><td>Your HR Planner: one last note, and more help</td></tr><tr><th>Preview line</th><td>Where to find more help when you need it.</td></tr></table>
+    <table class="rfacts"><tr><th>When it’s sent</th><td>6 days after email 5</td></tr><tr><th>Subject line</th><td>Your HR Planner: one last note, and more help</td></tr><tr><th>Preview line</th><td>Where to find more help when you need it.</td></tr></table>
     <div class="rframe" data-w="660" data-h="300" data-view="desktop">
-      <div class="rbarx"><span class="tag">Preview only</span><div class="open"></div></div>
+      <div class="rbarx"><span class="tag">Preview only</span><div class="views" role="group" aria-label="How to view it"><button type="button" data-v="desktop" class="on">Computer</button><button type="button" data-v="phone">Phone</button></div><div class="open"></div></div>
       <div class="rview"><iframe src="pieces/emails/email-6.html" title="Email 6: Your HR Planner: one last note, and more help" scrolling="no"></iframe></div>
     </div>
     <p class="rnote" role="status">This is a preview of the piece. Its buttons, links and form are switched off until it goes live.</p>
-    <div class="fb" data-title="Email 6" data-name="Email 6: Your HR Planner: one last note, and more help" data-rev="c80cfbc4" data-note="">
+    <div class="fb" data-title="Email 6" data-name="Email 6: Your HR Planner: one last note, and more help" data-rev="88068004" data-note="">
       <p class="chip" role="status"></p>
       <p class="q">Are you happy with this piece?</p>
       <input type="checkbox" class="tickbox" tabindex="-1" aria-hidden="true">
-      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I'd like something changed</button></div>
-      <div class="more"><p class="ql">Please tell me what you'd like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 6: Your HR Planner: one last note, and more help"></textarea></div>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> I approve this piece</button><button type="button" class="choice change" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg> I’d like something changed</button></div>
+      <div class="more"><p class="ql">Please tell me what you’d like changed:</p><textarea placeholder="Your thoughts, in your own words" aria-label="What you'd like changed on Email 6: Your HR Planner: one last note, and more help"></textarea></div>
+    </div>
+  </div>
+</section>
+<section class="rstage" id="step-emails" data-stage="emails">
+  <div class="wrap">
+    <p class="rstep">Step 6 of 6</p>
+    <h2>The emails: all 6 parts</h2>
+    <p class="rwhat">You can approve each part on its own above, or all 6 at once here, now you have read them. Pressing it again takes back the ones it approved.</p>
+    <div class="fb all" data-stage="emails" data-title="The emails, as a whole">
+      <p class="chip" role="status"></p>
+      <p class="q">Are you happy with all 6 parts of this step?</p>
+      <div class="choices"><button type="button" class="choice yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> These all look good</button></div>
+      <div class="more"><p class="ql">Anything about this step as a whole? You can leave this empty.</p><textarea placeholder="Your thoughts, in your own words" aria-label="Anything about The emails as a whole"></textarea></div>
     </div>
   </div>
 </section>
@@ -486,15 +605,15 @@ footer.foot img { height:22px; width:auto; }
   <div class="wrap">
     <h2>Where everything stands</h2>
     <p>This is every piece and where it stands. You can go back to any of them.</p>
-    <ul class="tally"><li><a href="#hook">The hook on your website</a><span class="st" data-for="hook"></span></li><li><a href="#social-post">The post on your socials</a><span class="st" data-for="social-post"></span></li><li><a href="#landing-page">The landing page</a><span class="st" data-for="landing-page"></span></li><li><a href="#thank-you">The thank you page</a><span class="st" data-for="thank-you"></span></li><li><a href="#piece-main">The free piece: The First Conversation Planner</a><span class="st" data-for="piece-main"></span></li><li><a href="#piece-job-action-plan-example">Also included: A Real Example: A Four-Week Job Action Plan</a><span class="st" data-for="piece-job-action-plan-example"></span></li><li><a href="#piece-after-conversation-notes">Also included: After the Conversation: What to Note Down</a><span class="st" data-for="piece-after-conversation-notes"></span></li><li><a href="#email-1">Email 1: Your HR Planner is here</a><span class="st" data-for="email-1"></span></li><li><a href="#email-2">Email 2: Your HR Planner: after the talk, what next?</a><span class="st" data-for="email-2"></span></li><li><a href="#email-3">Email 3: Your HR Planner: if it doesn&#x27;t go to plan</a><span class="st" data-for="email-3"></span></li><li><a href="#email-4">Email 4: Your HR Planner: one path for every manager</a><span class="st" data-for="email-4"></span></li><li><a href="#email-5">Email 5: Your HR Planner: want to talk it through?</a><span class="st" data-for="email-5"></span></li><li><a href="#email-6">Email 6: Your HR Planner: one last note, and more help</a><span class="st" data-for="email-6"></span></li></ul>
+    <ul class="tally"><li><a href="#hook">The hook on your website</a><span class="st" data-for="hook"></span></li><li><a href="#social-post">The post on your socials</a><span class="st" data-for="social-post"></span></li><li><a href="#landing-page">The landing page</a><span class="st" data-for="landing-page"></span></li><li><a href="#thank-you">The thank you page</a><span class="st" data-for="thank-you"></span></li><li><a href="#piece-main">The free piece: The First Conversation Planner</a><span class="st" data-for="piece-main"></span></li><li><a href="#piece-job-action-plan-example">Also included: A Real Example: A Four-Week Job Action Plan</a><span class="st" data-for="piece-job-action-plan-example"></span></li><li><a href="#piece-after-conversation-notes">Also included: After the Conversation: What to Note Down</a><span class="st" data-for="piece-after-conversation-notes"></span></li><li><a href="#email-1">Email 1: Your HR Planner is here</a><span class="st" data-for="email-1"></span></li><li><a href="#email-2">Email 2: Your HR Planner: after the talk, what next?</a><span class="st" data-for="email-2"></span></li><li><a href="#email-3">Email 3: Your HR Planner: if it doesn’t go to plan</a><span class="st" data-for="email-3"></span></li><li><a href="#email-4">Email 4: Your HR Planner: one path for every manager</a><span class="st" data-for="email-4"></span></li><li><a href="#email-5">Email 5: Your HR Planner: want to talk it through?</a><span class="st" data-for="email-5"></span></li><li><a href="#email-6">Email 6: Your HR Planner: one last note, and more help</a><span class="st" data-for="email-6"></span></li></ul>
     <div class="submit">
       <div class="signoff">
-        <h3>When you're ready to send it to me</h3>
+        <h3>When you’re ready to send it to me</h3>
         <p class="next" id="send-note"></p>
         <button class="btn" id="send-approve">Send my approvals and feedback</button>
       </div>
       <div class="signoff ask">
-        <h3>If you'd like to ask me something first</h3>
+        <h3>If you’d like to ask me something first</h3>
         <textarea id="ask" placeholder="Your question, in your own words"></textarea>
         <button class="btn alt" id="send-question">I have a question before I approve</button>
       </div>
@@ -502,14 +621,14 @@ footer.foot img { height:22px; width:auto; }
     </div>
     <div class="thanks" id="thanks">
       <h2>Thank you, Karen</h2>
-      <p>Thank you for your feedback. Adam will now read through it and come back with any questions, or mark it approved.</p>
-      <p class="t-feedback">The pieces you approved stay approved. Adam will update the others and send this page back to you, with each update marked.</p>
+      <p>Thank you for your feedback. I’ll now read through it and come back with any questions, or mark it approved.</p>
+      <p class="t-feedback">The pieces you approved stay approved. I’ll update the others and send this page back to you, with each update marked.</p>
     </div>
   </div>
 </div>
 <div class="wrap">
   <footer class="foot">
-    <div class="row"><span>Prepared by Adam Norris, Inner Circle Marketing</span><span style="margin-left:auto">Version 20/11/2026</span></div>
+    <div class="row"><span>Prepared by Adam Norris, Inner Circle Marketing</span></div>
   </footer>
 </div>
 <div class="copy">Simply Human Resources - simplyhumanresources.com.au</div>
@@ -519,7 +638,7 @@ footer.foot img { height:22px; width:auto; }
 </div>
 <script>var ENDPOINT = "https://script.google.com/macros/s/AKfycbzPT5Iw3xRfQ5NuGGL5Svc3h6IMMxIoYfvtFlZpdKM3ddMQr9JJW0_CLeRb3vQjvJnz/exec", CLIENT = "Simply Human Resources", CLIENT_CODE = "shr", SERVICE = "Performance Management", CONTACT = "Karen", DOC_TYPE = "Lead magnet content", DOC_NAME = "The First Conversation Planner", TAB = "LMC first-conversation-planner", APPROVE_LABEL = "I approve this, with my answers and changes above", PARTIAL_LABEL = "Send my approvals and feedback";
 // Review cards: a client approval page that shows a set of pieces in order, one card per piece
-// (My Marketing Broker, Adam, 17/11/2026). Shared by every such page: the lead magnet's client page first, ad approvals
+// (Adam, 17/11/2026). Shared by every such page: the lead magnet's client page first, ad approvals
 // later. It holds no client facts.
 //
 // Each card has two choices, "I approve this piece" or "I'd like something changed" (with a box for what). The client can
@@ -542,12 +661,21 @@ function each(list, fn) { Array.prototype.forEach.call(list, fn); }
 function store(k, v) { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
 function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 
-each(document.querySelectorAll('.fb'), function (fb) {
+each(document.querySelectorAll('.rcard .fb'), function (fb) {
   var card = fb.closest('.rcard');
   RC.cards.push({ fb: fb, card: card, id: card.id, stage: card.getAttribute('data-stage'), title: fb.getAttribute('data-title'),
     name: fb.getAttribute('data-name'), rev: fb.getAttribute('data-rev'), note: fb.getAttribute('data-note') || '',
     tick: fb.querySelector('.tickbox'), area: fb.querySelector('textarea'), yes: fb.querySelector('.choice.yes'),
-    change: fb.querySelector('.choice.change'), chip: fb.querySelector('.chip'), choice: '', locked: false, was: '' });
+    change: fb.querySelector('.choice.change'), chip: fb.querySelector('.chip'), choice: '', locked: false, was: '',
+    // a check note's own answer box, straight under the note and always open (Adam, 01/12/2026)
+    check: card.querySelector('.rcheck textarea.checkans') });
+});
+// A step with more than one piece has its own tick and box for the step as a whole (Adam, 27/11/2026): pressing it
+// approves every piece in the step; pressing it again takes back only the ones it approved.
+RC.stages = [];
+each(document.querySelectorAll('.fb.all'), function (fb) {
+  RC.stages.push({ fb: fb, stage: fb.getAttribute('data-stage'), title: fb.getAttribute('data-title'), on: false, mine: [],
+    btn: fb.querySelector('.choice.yes'), area: fb.querySelector('textarea'), chip: fb.querySelector('.chip') });
 });
 
 function setChoice(c, choice) {
@@ -559,6 +687,15 @@ function setChoice(c, choice) {
   c.change.setAttribute('aria-pressed', choice === 'change');
   c.fb.classList.toggle('is-change', choice === 'change');
   c.fb.classList.remove('miss');
+  noteLook(c);
+}
+// A piece approved with words already in its box keeps the box open, labelled as sent with the approval
+// (Adam, 27/11/2026): nothing is sent that the client cannot see.
+function noteLook(c) {
+  var ql = c.fb.querySelector('.more .ql'), note = c.choice === 'yes' && !!c.area.value.trim();
+  if (ql && !ql._was) ql._was = ql.textContent;
+  c.fb.classList.toggle('has-note', note);
+  if (ql) ql.textContent = note ? 'Your note (sent with your approval):' : ql._was;
 }
 function chip(c, text, kind) {
   c.chip.textContent = text;
@@ -575,6 +712,7 @@ function refresh() {
   var ok = 0, fb = 0, n = RC.cards.length, stages = {};
   RC.cards.forEach(function (c) {
     var s = statusOf(c);
+    noteLook(c);
     if (s === 'ok') ok++; else if (s === 'fb') fb++;
     var g = stages[c.stage] || (stages[c.stage] = { n: 0, ok: 0, fb: 0 });
     g.n++; if (s === 'ok') g.ok++; else if (s === 'fb') g.fb++;
@@ -591,6 +729,15 @@ function refresh() {
     else text = 'Click to look at';
     el.textContent = text; el.className = 'jstat' + (kind ? ' ' + kind : '');
   });
+  RC.stages.forEach(function (st) {
+    var mine = RC.cards.filter(function (c) { return c.stage === st.stage; });
+    var all = mine.length && mine.every(function (c) { return c.choice === 'yes'; });
+    if (!all) st.mine = st.mine.filter(function (c) { return c.choice === 'yes'; });
+    st.on = !!all;
+    st.btn.classList.toggle('on', st.on);
+    st.btn.setAttribute('aria-pressed', st.on);
+    chip(st, st.on ? 'You approved all ' + mine.length + ' parts of this step.' : '', 'ok');
+  });
   var prog = document.getElementById('prog');
   if (prog) prog.innerHTML = '<b>' + ok + ' of ' + n + '</b> approved' + (fb ? ', <b>' + fb + '</b> with feedback' : '') +
     (n - ok - fb ? ', ' + (n - ok - fb) + ' still to look at' : '');
@@ -600,8 +747,8 @@ function refresh() {
   if (main && !main.disabled) main.textContent = all ? APPROVE_LABEL : PARTIAL_LABEL;
   var note = document.getElementById('send-note');
   if (note) note.textContent = all
-    ? "Your approval includes any notes you've written above, exactly as you've written them. I'll read through it, and once it's approved I'll send you the final version for your records."
-    : "You don't need to finish everything in one go. The pieces you approve stay approved. I'll update the ones with feedback and send this page back to you, with each update marked.";
+    ? "Your approval includes any notes you’ve written above, exactly as you’ve written them. I’ll read through it and come back to you if I have any questions."
+    : "You don’t need to finish everything in one go. The pieces you approve stay approved. I’ll update the ones with feedback and send this page back to you, with each update marked.";
   return { ok: ok, fb: fb, n: n };
 }
 
@@ -609,6 +756,10 @@ function refresh() {
 function draftData() {
   var d = { cards: {}, ask: document.getElementById('ask').value, at: new Date().toISOString() };
   RC.cards.forEach(function (c) { if (!c.locked) d.cards[c.title] = { choice: c.choice, comment: c.area.value, rev: c.rev }; });
+  d.checks = {};
+  RC.cards.forEach(function (c) { if (c.check && c.check.value) d.checks[c.check.getAttribute('data-title')] = c.check.value; });
+  d.stages = {};
+  RC.stages.forEach(function (st) { if (st.area.value) d.stages[st.title] = st.area.value; });
   return d;
 }
 function applyDraft(d) {
@@ -621,6 +772,11 @@ function applyDraft(d) {
     c.area.value = e.comment || '';
   });
   if (d.ask) document.getElementById('ask').value = d.ask;
+  RC.cards.forEach(function (c) {
+    var t = c.check && c.check.getAttribute('data-title');
+    if (t && d.checks && d.checks[t] && !c.check.disabled) c.check.value = d.checks[t];
+  });
+  RC.stages.forEach(function (st) { if (d.stages && d.stages[st.title] && !st.area.disabled) st.area.value = d.stages[st.title]; });
   refresh();
 }
 function savedLine(text) { var el = document.getElementById('saved'); if (el) el.textContent = text; }
@@ -657,7 +813,7 @@ function showLink() {
         'Nothing is sent to me until you press the button at the end of the page.</p>' +
         '<div class="linkrow"><input id="mylink" readonly value="' + escH(link) + '">' +
         '<button type="button" class="btn small" id="copylink">Copy the link</button>' +
-        '<a class="btn small alt" href="mailto:?subject=' + encodeURIComponent('My link to carry on: ' + DOC_NAME) + '&body=' + encodeURIComponent(link) + '">Email it to myself</a></div>');
+        '<a class="btn small alt" href="mailto:?subject=' + encodeURIComponent((SERVICE ? SERVICE + ': my link to carry on, ' : 'My link to carry on: ') + DOC_NAME) + '&body=' + encodeURIComponent(link) + '">Email it to myself</a></div>');
   document.getElementById('copylink').addEventListener('click', function () {
     var box = document.getElementById('mylink'), btn = this;
     box.select();
@@ -668,14 +824,14 @@ function showLink() {
 }
 function saveForLater(btn) {
   store(RC.lkey, JSON.stringify(draftData()));
-  if (!ENDPOINT) { panel("<p>This is Adam's draft: the link is switched off on this copy. Your answers are still saved on this device.</p>"); return; }
+  if (!ENDPOINT) { panel("<p>This is Adam’s draft: the link is switched off on this copy. Your answers are still saved on this device.</p>"); return; }
   if (!RC.dkey) { RC.dkey = newKey(); store(RC.lkey + ':key', RC.dkey); }
   var label = btn.textContent, tries = 0;
-  btn.disabled = true; btn.textContent = 'Saving...';
+  btn.disabled = true; btn.textContent = 'Saving…';
   function finish(ok) {
     btn.disabled = false; btn.textContent = label;
     if (ok) showLink();
-    else panel("<p>Your answers are saved on this device and in this browser. I couldn't make your link just now, so please try again in a moment.</p>");
+    else panel("<p>Your answers are saved on this device and in this browser. I couldn’t make your link just now, so please try again in a moment.</p>");
   }
   function check() {
     getDraft().then(function (s) {
@@ -710,7 +866,22 @@ RC.cards.forEach(function (c) {
     if (c.choice === 'change') c.area.focus();
     refresh(); saveLocal();
   });
-  c.area.addEventListener('input', function () { c.fb.classList.remove('miss'); refresh(); saveLocal(); });
+  if (c.check) c.check.addEventListener('input', saveLocal);
+  c.area.addEventListener('input', function () { c.fb.classList.remove('miss'); if (c.choice === 'yes' && !c.area.value.trim()) noteLook(c); refresh(); saveLocal(); });
+});
+RC.stages.forEach(function (st) {
+  st.btn.addEventListener('click', function () {
+    var open = RC.cards.filter(function (c) { return c.stage === st.stage && !c.locked; });
+    if (!st.on) {
+      st.mine = open.filter(function (c) { return c.choice !== 'yes'; });
+      st.mine.forEach(function (c) { setChoice(c, 'yes'); });
+    } else {
+      st.mine.forEach(function (c) { if (c.choice === 'yes') setChoice(c, ''); });
+      st.mine = [];
+    }
+    refresh(); saveLocal();
+  });
+  st.area.addEventListener('input', saveLocal);
 });
 document.getElementById('ask').addEventListener('input', saveLocal);
 document.getElementById('savelater').addEventListener('click', function () { saveForLater(this); });
@@ -720,21 +891,32 @@ function collect() {
   return RC.cards.map(function (c) {
     return { title: c.title, looks_great: c.tick.checked, comment: c.area.value.trim(), rev: c.rev, choice: c.tick.checked ? 'yes' : c.choice,
              standing: !c.tick.checked && !c.area.value.trim() && c.was === 'fb' };   // earlier feedback still stands
-  });
+  }).concat(RC.stages.map(function (st) {
+    return { title: st.title, looks_great: st.on, comment: st.area.value.trim() };   // the step as a whole
+  })).concat(RC.cards.filter(function (c) { return c.check; }).map(function (c) {
+    return { kind: 'question', title: c.check.getAttribute('data-title'), yes_no: false, answer: '', comment: c.check.value.trim() };   // the answer to a check note
+  }));
 }
 function say(msg) { var e = document.getElementById('err'); e.textContent = msg; e.style.display = 'block'; }
 function submitPage(kind, btn) {
   var ask = document.getElementById('ask').value.trim();
   document.getElementById('err').style.display = 'none';
-  if (!ENDPOINT) { say("This is Adam's draft: nothing is sent from this copy."); return; }
-  if (kind === 'question' && !ask) { say("Please write your question in the box just above, so I know what you'd like to ask."); return; }
+  if (!ENDPOINT) { say("This is Adam’s draft: nothing is sent from this copy."); return; }
+  if (kind === 'question' && !ask) { say("Please write your question in the box just above, so I know what you’d like to ask."); return; }
   var t = refresh();
   if (kind === 'main') {
     var empty = RC.cards.filter(function (c) { return !c.locked && c.choice === 'change' && !c.area.value.trim(); })[0];
     if (empty) {
       empty.fb.classList.add('miss');
+      if (!empty.fb.querySelector('.missmsg')) {
+        var mm = document.createElement('p');
+        mm.className = 'missmsg'; mm.setAttribute('role', 'alert');
+        mm.textContent = "Please tell me what you’d like changed here, or approve it.";
+        empty.fb.appendChild(mm);
+      }
+      try { empty.area.focus({ preventScroll: true }); } catch (err) {}
       empty.card.scrollIntoView({ behavior: 'smooth' });
-      say('Please tell me what you\'d like changed on "' + empty.name + '", or approve it.');
+      say('Please tell me what you’d like changed on “' + empty.name + '”, or approve it.');
       return;
     }
     if (!t.ok && !t.fb) { say("Please approve or give feedback on at least one piece first."); return; }
@@ -742,7 +924,7 @@ function submitPage(kind, btn) {
   var status = kind === 'question' ? 'Question before approving' : (t.ok === t.n ? 'Approved' : 'Feedback');
   var buttons = document.querySelectorAll('.submit .btn'), label = btn.textContent;
   each(buttons, function (b) { b.disabled = true; });
-  btn.textContent = 'Sending...';
+  btn.textContent = 'Sending…';
   var items = collect();
   items.push({ kind: 'question', title: 'Question before approving', yes_no: false, answer: '', comment: ask });
   items.push({ kind: 'question', title: 'Status', yes_no: false, answer: '', comment: status });
@@ -761,7 +943,7 @@ function submitPage(kind, btn) {
       document.body.classList.remove('done'); document.body.classList.remove('approved');
       each(buttons, function (b) { b.disabled = false; }); btn.textContent = label;
       refresh();
-      say("Sorry, that didn't go through. Please try again, or reply to my email with your thoughts.");
+      say("Sorry, that didn’t go through. Please try again, or reply to my email with your thoughts.");
     });
 }
 document.getElementById('send-approve').addEventListener('click', function () { submitPage('main', this); });
@@ -770,6 +952,8 @@ document.getElementById('send-question').addEventListener('click', function () {
 // ---- Review rounds (feedback-rounds.js calls these) ---------------------------------------------------------------
 function roundsParts() {
   var out = RC.cards.map(function (c) { return { title: c.title, area: c.area, tick: c.tick, yn: null }; });
+  RC.stages.forEach(function (st) { out.push({ title: st.title, area: st.area, tick: null, yn: null }); });
+  RC.cards.forEach(function (c) { if (c.check) out.push({ title: c.check.getAttribute('data-title'), area: c.check, tick: null, yn: null }); });
   out.push({ title: 'Question before approving', area: document.getElementById('ask'), tick: null, yn: null });
   return out;
 }
@@ -807,8 +991,8 @@ function roundsRestore(last, locked) {
       c.fb.classList.toggle('has-thread', any);
       if (changed) {
         c.fb.classList.add('updated');
-        chip(c, wasOk ? "I've updated this piece since you approved it. Would you please take another look?"
-                      : "I've updated this piece from your feedback. Would you please take another look?", 'new');
+        chip(c, wasOk ? "I’ve updated this piece since you approved it. Would you please take another look?"
+                      : "I’ve updated this piece from your feedback. Would you please take another look?", 'new');
       } else if (wasFb && locked) chip(c, 'Your feedback on this piece is with Adam.', 'new');
     }
     if (locked) { c.locked = true; c.yes.disabled = true; c.change.disabled = true; }
@@ -874,6 +1058,11 @@ window.addEventListener('message', function (e) {
   });
 });
 each(document.querySelectorAll('.rframe'), function (fr) {
+  // On a phone a page shown at computer width is far too small to read (Adam, 25/11/2026): start it in phone view.
+  if (window.innerWidth < 600 && fr.querySelector('.views button[data-v="phone"]')) {
+    fr.setAttribute('data-view', 'phone');
+    each(fr.querySelectorAll('.views button'), function (x) { x.classList.toggle('on', x.getAttribute('data-v') === 'phone'); });
+  }
   each(fr.querySelectorAll('.views button'), function (b) {
     b.addEventListener('click', function () {
       fr.setAttribute('data-view', b.getAttribute('data-v'));
@@ -892,10 +1081,21 @@ each(document.querySelectorAll('.rframe'), function (fr) {
   });
 })();
 
+// The bar at the foot of the screen never covers the end of the page (Adam, 25/11/2026): the page keeps room for it.
+(function () {
+  var bar = document.querySelector('.savebar');
+  function room() {
+    if (!bar) return;
+    var fixed = window.getComputedStyle && getComputedStyle(bar).position === 'fixed';
+    document.body.style.paddingBottom = fixed && bar.offsetHeight ? (bar.offsetHeight + 16) + 'px' : '16px';
+  }
+  window.addEventListener('load', room); window.addEventListener('resize', room); room();
+})();
+
 refresh();
 if (!/[?&](k|review)=/.test(location.search)) restoreSaved();
 
-// Review rounds for every client approval page (My Marketing Broker, Adam, 16/11/2026).
+// Review rounds for every client approval page (Adam, 16/11/2026).
 // Shared by the page builders (service-enrichment build_feedback_page.py, lead-magnet-planning build_concept_page.py, and
 // any new approval page). It holds no client facts.
 //
@@ -928,24 +1128,45 @@ var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), stat
     '.rbanner a{color:#fff;text-decoration:underline;margin:0 6px;white-space:nowrap}' +
     '.rbanner.ok{background:#1e6b3a}.rbanner.bad{background:#b3261e}' +
     '.rthread{margin:0 0 12px}' +
-    '.rmsg{border:1px solid var(--line,#dde3e8);border-radius:8px;padding:10px 12px;margin:0 0 8px;font-size:14px;background:#fff;text-align:left}' +
+    '.rmsg{border:1px solid var(--line,#dde3e8);border-radius:var(--r-box,8px);padding:10px 12px;margin:0 0 8px;font-size:14px;background:#fff;text-align:left}' +
     '.rmsg.adam{background:var(--tint,#f3f7f9);margin-left:26px}' +
-    '.rmsg.fresh{border:2px solid #d9822b;background:#fff7ec}' +
-    '.rwho{display:block;font-size:12px;font-weight:700;color:var(--dark,var(--navy,#223));margin-bottom:2px}' +
-    '.rtag{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;color:#fff;background:#d9822b;border-radius:99px;padding:0 8px}' +
-    '.rnone{font-size:13px;color:#666;font-style:italic;margin:0 0 10px}' +
-    '.rbar{border:2px solid var(--dark,var(--navy,#223));border-radius:10px;padding:20px 22px;margin:10px 0 36px;background:#fff;text-align:left}' +
+    '.rmsg.fresh{border:2px solid #a85a0f;background:#fff7ec}' +
+    '.rwho{display:block;font-size:14px;font-weight:700;color:var(--dark,var(--navy,#223));margin-bottom:2px}' +
+    '.rtag{display:inline-block;margin-left:8px;font-size:14px;font-weight:700;color:#fff;background:#a85a0f;border-radius:99px;padding:0 8px}' +
+    '.rnone{font-size:14px;color:#666;font-style:italic;margin:0 0 10px}' +
+    '.rbar{border:2px solid var(--dark,var(--navy,#223));border-radius:var(--r-box,10px);padding:20px 22px;margin:10px 0 36px;background:#fff;text-align:left}' +
     '.rbar h3{margin:0 0 6px}.rbar p{margin:0 0 12px;font-size:14px}' +
-    '.rbar textarea{width:100%;min-height:72px;margin:0 0 14px;border:1px solid var(--line,#dde3e8);border-radius:6px;padding:10px 12px;font:inherit;font-size:14px;resize:vertical}' +
+    '.rbar textarea{width:100%;min-height:72px;margin:0 0 14px;border:1px solid #767676;border-radius:var(--r-ctl,6px);padding:10px 12px;font:inherit;font-size:16px;resize:vertical}' +
     '.rbar .rbtns{display:flex;gap:12px;flex-wrap:wrap}' +
     '.rbar .rmsgline{font-size:14px;margin-top:12px;display:none}' +
     'body.rlocked .submit, body.radam .submit{display:none}' +
-    'body.rlocked textarea.rhide{display:none}';
+    'body.rlocked textarea.rhide{display:none}' +
+    // a tick or a choice that can no longer be changed is drawn at full strength, never faded (27/11/2026)
+    '.rro{cursor:default}label:has(> .rro){cursor:default}' +
+    // on a phone, or a short or zoomed screen, the banner sits at the top of the page instead of over it
+    '@media (max-width:600px),(max-height:520px){.rbanner{position:static}}';
   var st = document.createElement('style');
   st.textContent = css;
   document.head.appendChild(st);
 
   function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  // A stored time ("2026-11-20 14:03", or ISO) shown the Australian way: 20/11/2026, with "at 14:03" when asked for.
+  function day(when, withTime) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?/.exec(String(when || ''));
+    if (!m) return String(when || '').substring(0, 16);
+    return m[3] + '/' + m[2] + '/' + m[1] + (withTime && m[4] ? ' at ' + m[4] + ':' + m[5] : '');
+  }
+  // Read only, without fading (27/11/2026): the tick keeps its full colour, a click or a key changes nothing, and a
+  // screen reader is told it is read only. A tick that is open again is given back.
+  function stop(e) { e.preventDefault(); }
+  function readOnly(el, on) {
+    if (!el) return;
+    el.disabled = false;
+    el.classList.toggle('rro', !!on);
+    if (on) { el.setAttribute('aria-readonly', 'true'); if (!el._rro) { el.addEventListener('click', stop); el._rro = true; } }
+    else { el.removeAttribute('aria-readonly'); if (el._rro) { el.removeEventListener('click', stop); el._rro = false; } }
+  }
+  ROUNDS.readOnly = readOnly;
   function escBr(t) { return esc(t).replace(/\n/g, '<br>'); }
   function find(list, title) { for (var i = 0; i < (list || []).length; i++) { if (list[i].title === title) return list[i]; } return null; }
   function banner(html, kind) {
@@ -972,6 +1193,12 @@ var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), stat
         lastTick = !!s.looks_great;
         if (s.answer) bits.push('<b>' + esc(s.answer) + '.</b>');
         if (s.comment) bits.push(escBr(s.comment));
+        // Photos uploaded under this part (photo-upload.js, 30/11/2026): named for both; on Adam's page each opens the file.
+        if (s.photos && s.photos.length) {
+          bits.push('<br><b>' + (s.photos.length === 1 ? '1 photo sent:' : s.photos.length + ' photos sent:') + '</b> ' + s.photos.map(function (f) {
+            return ROUNDS.role === 'adam' && f.id ? '<a href="https://drive.google.com/file/d/' + encodeURIComponent(f.id) + '/view" target="_blank" rel="noopener">' + esc(f.name) + '</a>' : esc(f.name);
+          }).join(', '));
+        }
         if (bits.length) list.push({ who: 'client', when: r.when, html: bits.join(' '), at: i });
       } else if (r.who === 'adam' && r.kind === 'questions') {
         var q = find(r.data.questions, title);
@@ -989,7 +1216,7 @@ var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), stat
     return list.map(function (e) {
       var fresh = e.at === freshAt;
       return '<div class="rmsg ' + e.who + (fresh ? ' fresh' : '') + '"><span class="rwho">' + esc(e.who === 'adam' ? 'Adam' : contact) + ', ' +
-             esc(e.when.substring(0, 10)) + (fresh ? '<span class="rtag">New</span>' : '') + '</span>' + e.html + '</div>';
+             esc(day(e.when)) + (fresh ? '<span class="rtag">New</span>' : '') + '</span>' + e.html + '</div>';
     }).join('');
   }
 
@@ -1007,10 +1234,10 @@ var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), stat
     roundsParts().forEach(function (p, n) {
       var list = entries(state, p.title, p.tickText);
       var s = find(last, p.title);
-      if (p.tick) { p.tick.checked = !!(s && s.looks_great); p.tick.disabled = adam || !open; }
+      if (p.tick) { p.tick.checked = !!(s && s.looks_great); readOnly(p.tick, adam || !open); }
       if (p.yn) {
         Array.prototype.forEach.call(document.querySelectorAll('input[name="' + p.yn + '"]'), function (r) {
-          r.checked = !!(s && s.answer === r.value); r.disabled = adam || !open;
+          r.checked = !!(s && s.answer === r.value); readOnly(r, adam || !open);
         });
       }
       var waiting = list.length && list[list.length - 1].who === 'adam';
@@ -1027,11 +1254,11 @@ var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), stat
       if (adam) {
         area.placeholder = 'Your question or note for ' + contact + ' on this part (leave empty if there is none)';
       } else if (waiting) {
-        area.placeholder = "Your answer to Adam's question";
-        area.style.borderColor = '#d9822b';
-        asked.push('<a href="#rpart-' + n + '">' + esc(p.title.length > 44 ? p.title.substring(0, 42) + '...' : p.title) + '</a>');
+        area.placeholder = "Your answer to Adam’s question";
+        area.style.borderColor = '#a85a0f';
+        asked.push('<a href="#rpart-' + n + '">' + esc(p.title.length > 44 ? p.title.substring(0, 42) + '…' : p.title) + '</a>');
       } else {
-        area.placeholder = "Anything else you'd like to add here (you can leave this empty)";
+        area.placeholder = "Anything else you’d like to add here (you can leave this empty)";
       }
       ROUNDS.boxes.push({ title: p.title, area: area });
     });
@@ -1039,10 +1266,10 @@ var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), stat
 
     if (state.status === 'Approved') {
       var done = state.rounds[state.rounds.length - 1];
-      banner('Approved ' + esc(done.when.substring(0, 10)) + '. This page is now closed.', 'ok');
+      banner('Approved ' + esc(day(done.when)) + '. This page is now closed.', 'ok');
     } else if (adam && open) {
       var status = find(last, 'Status');
-      banner('Your review: ' + esc(contact) + "'s feedback, sent " + esc(state.rounds[lastClient].when) + '. ' +
+      banner('Your review: ' + esc(contact) + "’s feedback, sent " + esc(day(state.rounds[lastClient].when, true)) + '. ' +
              (typeof roundsStatusLine === 'function' ? esc(roundsStatusLine(status ? status.comment : '', contact, last))
                : (status && status.comment === 'Approved' ? esc(contact) + ' pressed approve.' : esc(contact) + ' has a question before approving.')) +
              ' Your two buttons are at the bottom of the page.');
@@ -1069,7 +1296,7 @@ var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), stat
     bar.className = 'rbar';
     var h = '';
     if (ROUNDS.askList && ROUNDS.askList.length) {
-      h += '<h3>' + esc(contact) + "'s question before approving</h3>" + threadHtml(ROUNDS.askList, freshAt, contact, '') +
+      h += '<h3>' + esc(contact) + "’s question before approving</h3>" + threadHtml(ROUNDS.askList, freshAt, contact, '') +
            '<textarea id="rask" placeholder="Your reply to ' + esc(contact) + ' (leave empty if there is none)"></textarea>';
     }
     h += '<h3>Your decision</h3><p>Questions go back to ' + esc(contact) + ' under the part each one belongs to, and a draft email is put in your Gmail to check and send. ' +
@@ -1091,7 +1318,7 @@ var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), stat
     if (action === 'review_approve' && questions.length) { tell('You have written a question on this page. Please send it, or clear the box before marking this approved.', true); return; }
     var buttons = document.querySelectorAll('.rbar .btn'), want = action === 'review_approve' ? 'Approved' : 'With client';
     Array.prototype.forEach.call(buttons, function (b) { b.disabled = true; });
-    tell('Saving...');
+    tell('Saving…');
     var body = { action: action, client_code: CLIENT_CODE, thread: ROUNDS_THREAD, review_key: ROUNDS.key, test: ROUNDS.test, questions: questions };
     if (typeof roundsDecide === 'function') roundsDecide(body, action);
     var tries = 0;
@@ -1110,7 +1337,7 @@ var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), stat
       .then(function () { setTimeout(check, 3000); }).catch(fail);
   }
 
-  banner('Loading...');
+  banner('Loading…');
   load().then(function (s) {
     if (!s || !s.ok) { banner('Sorry, this link could not be opened. Please reply to my email and I will send a new one.', 'bad'); return; }
     render(s);
