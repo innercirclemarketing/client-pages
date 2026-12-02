@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="light only">
 <title>Simply Human Resources: Google review guide</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
 <style>
   /* The agency's own look (Inner Circle Marketing brand master, approved 26/11/2026). This guide is Adam's page,
      so it carries his brand, not the client's. Colours and details are copied from that brand master. */
@@ -144,6 +144,63 @@
     body.printcard .cardlayer .btns{display:none}
     body.printcard .qcard{border:1px solid #999;border-radius:12px;margin:20mm auto;max-width:105mm}
   }
+
+  /* Simply Human Resources' own look (brand master: Assets/brand-style), written over the page for this client only */
+  :root{--accent:#00AEC7; --accent-2:#00AEC7; --navy:#004172; --ink:#444444; --slate:#444444;
+    --cream:#FFFFFF; --sand:#EDF9FB; --card:#FFFFFF; --border:#E1E4E8; --soft-ember:#EDF9FB;
+    --text-primary:#333333; --text-secondary:#444444; --bg-alt:#EDF9FB;
+    --font:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --shadow:2px 5px 10px rgba(0,0,0,.08);}
+  body{background:#FFFFFF;font-weight:300;font-size:16px;line-height:1.55}
+  h1,h2,h3{color:#333333;letter-spacing:-.8px;line-height:1.3}
+  h1{line-height:1.2}
+  h1 em{color:var(--accent)}
+  h2{padding-top:0}
+  h2::before{position:relative;top:-.1em;left:auto;display:inline-block;vertical-align:middle;width:0;height:calc(4px + .8em);margin-right:calc(5px + .2em);border-left:calc(2px + .16em) solid var(--accent);border-radius:0;background:none}
+  h3{letter-spacing:-.5px}
+  .card h3,.sand h3{color:var(--navy)}
+  b,strong{color:#333333;font-weight:600}
+  a{color:var(--accent)}
+  .pill{border-radius:4px;background:#EDF9FB;color:var(--navy)}
+  .draft{border-radius:4px}
+  header.top{padding:18px 0 14px;border-bottom:1px solid var(--border)}
+  header.top .theirs{background:none;border:0;border-radius:0;padding:0}
+  header.top .theirs img{height:auto;max-height:84px;max-width:260px}
+  .lead{border-left:3px solid var(--accent);font-size:17px}
+  .parts a{background:#FFFFFF;border-radius:0;font-weight:600}
+  .card{background:#FFFFFF;border:0;border-radius:0;box-shadow:var(--shadow)}
+  .lifted{border-radius:0;box-shadow:var(--shadow);border:1px solid var(--border)}
+  .sand{border-radius:0}
+  ul.ticks li::before{background:var(--accent) center/12px 12px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.3l2.6 2.6L10 3.3' fill='none' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+  ol.nums li::before{background:var(--navy);color:#FFFFFF;border-radius:4px;font-weight:600}
+  .btn{border-radius:4px;font-weight:500;font-size:16px}
+  .btn.main{background:var(--accent);color:#FEFEFE;box-shadow:none}
+  .btn.main:hover{background:#00A1B8}
+  .btn.second{background:#FFFFFF;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+  input[type=text],textarea{border:1px solid #686E77;border-radius:3px;color:#112337}
+  label.fl{color:#333333;font-weight:500}
+  .qr img{border-radius:0}
+  .words{background:#F7F6F5;border-radius:0;color:#333333;font-weight:400}
+  .words .gap,.nudge{background:#D6F1F5}
+  .nudge{border-radius:4px;font-weight:600}
+  .tally div{background:#FFFFFF;border-radius:0;box-shadow:var(--shadow);border-top:4px solid var(--accent);color:#444444}
+  .tally b{color:var(--navy);letter-spacing:-.8px}
+  .row{border-radius:0}
+  .steps label{border:1px solid #686E77;border-radius:4px;font-weight:500}
+  .empty{border-radius:0}
+  .band{background:#EDF9FB;color:#444444;border-radius:0}
+  .band h2{color:#333333}
+  .band h2::before{background:none}
+  .band p{color:#444444}
+  .band .btn.second{color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+  footer{border-top:1px solid var(--border);color:#444444}
+  .copybar{background:#004172;color:rgba(254,254,254,.85);font-size:14px;font-weight:300;text-align:center;padding:16px 20px}
+  [hidden]{display:none !important}
+  .cardlayer{background:rgba(0,0,0,.72)}
+  .qcard{border-radius:4px;color:#333333}
+  .qcard img.logo{max-height:84px;max-width:260px}
+  .qcard p{color:#444444}
+  .qcard h3{color:#333333}
 </style>
 <style>
 /* The shared design floors (_shared/page-floors.css), added last so they win. */
@@ -222,7 +279,6 @@ a:focus-visible, button:focus-visible, textarea:focus-visible, input:focus-visib
 <body>
 <div class="wrap">
   <header class="top">
-    <img src="assets/agency-logo.svg" alt="Inner Circle Marketing">
     <span class="theirs"><img src="assets/client-logo.png" alt="Simply Human Resources"></span>
   </header>
 
@@ -366,6 +422,7 @@ a:focus-visible, button:focus-visible, textarea:focus-visible, input:focus-visib
 <footer>
   <div class="wrap">Prepared by Adam Norris, Inner Circle Marketing &middot; <a href="tel:+61452692335">0452 692 335</a> &middot; <a href="mailto:adam@innercirclemarketing.com.au">adam@innercirclemarketing.com.au</a></div>
 </footer>
+<div class="copybar">Simply Human Resources &middot; simplyhumanresources.com.au</div>
 
 <div class="cardlayer" id="cardlayer" role="dialog" aria-label="QR code for a Google review">
   <div>
