@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your Brand Brief - Zest Quest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Outfit:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+  :root { --accent:#055346; --dark:#055346; --ink:#353535; --tint:#EDF2F2; --line:#F3C395; --r-box:14px; --r-ctl:12px; --pad:20px; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Outfit',system-ui,sans-serif; font-weight:400; color:var(--ink); background:#fff; line-height:1.6; font-size:16px; }
+  h1, h2, h3 { font-family:'EB Garamond',system-ui,sans-serif; font-weight:500; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 24px; }
+  header { padding:28px 0 18px; border-bottom:1px solid var(--line); }
+  header img { height:64px; width:auto; max-width:70%; }
+  .wordmark { font-size:22px; font-weight:600; color:var(--dark); }
+  .draft { display:inline-block; margin-top:14px; font-size:14px; font-weight:600; letter-spacing:.04em; color:#b3261e; border:1px solid #b3261e; padding:3px 10px; border-radius:var(--r-ctl); }
+  h1 { font-size:30px; line-height:1.25; margin:26px 0 10px; }
+  h2 { font-size:21px; margin:0 0 14px; }
+  /* the page's own heading bar, only where the brand gives none; its words start on the same edge as the cards' words */
+  h2:not([class*="bd-"]) { padding-left:17px; border-left:4px solid var(--accent); }
+  h3 { font-size:16px; margin:0 0 6px; color:var(--dark); }
+  section { padding:30px 0; }
+  .band { background:var(--tint); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:var(--r-box); padding:18px var(--pad); margin:0 0 14px; }
+  .card p { margin:0 0 8px; } .card p:last-child { margin-bottom:0; }
+  .wording { font-size:18px; font-weight:600; color:var(--dark); }
+  .label { font-size:14px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:#555; margin:0 0 4px; }
+  .rec { border-color:var(--dark); }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:0 0 14px; } .two .card { margin:0; }
+  .two .now { background:#fafafa; } .two .now .wording { font-weight:400; color:var(--ink); font-size:16px; }
+  .tablewrap { overflow-x:auto; margin:0 0 14px; }
+  .tablewrap table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); font-size:16px; }
+  th { text-align:left; font-weight:600; color:var(--dark); background:var(--tint); padding:10px var(--pad); }
+  td { padding:10px var(--pad); border-top:1px solid var(--line); vertical-align:top; }
+  ul.points { margin:0 0 14px; } ul.points:not([class*="bd-"]) { padding-left:20px; } ul.points li { margin:0 0 6px; }
+  .note { font-size:14px; color:#555; margin:0 0 12px; }
+  .example { position:relative; cursor:not-allowed; padding-top:36px; } .example * { cursor:not-allowed; }
+  .example .extag { position:absolute; top:10px; right:12px; background:rgba(255,255,255,.92); color:#555; border:1px solid #ccc; border-radius:var(--r-ctl); font-size:12px; font-weight:600; padding:2px 8px; }
+  .exnote { display:none; font-size:14px; color:var(--dark); background:#fff8e1; border:1px solid #f0d78c; border-radius:var(--r-ctl); padding:8px 12px; margin:0 0 10px; }
+  .exnote.show { display:block; }
+  .fb { margin-top:18px; border:1px solid var(--line); border-radius:var(--r-box); padding:16px var(--pad); background:#fff; }
+  .fb label { display:flex; align-items:flex-start; gap:10px; font-weight:600; color:var(--dark); cursor:pointer; margin-bottom:10px; }
+  .fb input[type=checkbox] { width:20px; height:20px; flex:none; margin-top:2px; accent-color:var(--accent); }
+  .fb textarea, .signoff textarea { width:100%; min-height:84px; border:1px solid var(--line); border-radius:var(--r-ctl); padding:10px 12px; font:inherit; font-size:16px; color:var(--ink); resize:vertical; }
+  .fb textarea:focus { outline:2px solid var(--accent); border-color:var(--accent); }
+  /* one size for the two lines in the box (they sat 1px apart) */
+  .fb p.q, .fb p.q.all { font-size:16px; }
+  .fb .q { margin:0 0 6px; }
+  .fb .q.all { color:#555; margin:-4px 0 10px; }
+  tr.ibrow td { border-top:0; padding:0 10px 10px; }
+  ul.points .ib { margin:4px 0 10px; }
+  .ib { display:flex; align-items:flex-start; gap:14px; background:var(--tint); border-radius:var(--r-ctl); padding:8px 10px; font-size:14px; }
+  .band ul.points .ib { background:#fff; }
+  .ib > label { display:flex; align-items:center; gap:6px; min-height:30px; font-weight:600; color:var(--dark); cursor:pointer; white-space:nowrap; }
+  .ib input[type=checkbox] { width:16px; height:16px; accent-color:var(--accent); }
+  .ib .ibc { flex:1; min-width:0; }
+  .ib .ibc label.ibl { display:block; min-height:0; font-size:14px; font-weight:400; color:#555; margin:0 0 4px; cursor:text; white-space:normal; }
+  .ib .ibc textarea { display:block; width:100%; min-height:72px; border:1px solid #767676; border-radius:var(--r-ctl); padding:11px 12px; font:inherit; font-size:16px; line-height:1.5; color:var(--ink); background:#fff; resize:vertical; overflow:auto; }
+  .ib textarea:focus { outline:2px solid var(--accent); border-color:var(--accent); }
+  .ib .rthread { margin:0 0 6px; }
+  .ians { display:none; font-size:14px; padding:4px 0; }
+  .ians b { color:var(--dark); }
+  body.done .ib > label, body.done .ib .ibl, body.done .ib textarea { display:none; }
+  body.done .ians:not(:empty) { display:block; }
+  body.done:not(.rclient):not(.radam) tr.ibrow:has(.ians:empty), body.done:not(.rclient):not(.radam) ul.points .ib:has(.ians:empty) { display:none; }
+  .submit { text-align:center; padding:10px 0 36px; }
+  .signoff { border:1px solid var(--line); border-radius:var(--r-box); padding:18px var(--pad) 20px; background:#fff; text-align:left; margin-bottom:16px; }
+  .signoff.ask { border-color:var(--dark); }
+  .signoff p.next { font-size:16px; color:#555; margin:0 0 14px; }
+  .signoff textarea { min-height:72px; margin:4px 0 14px; }
+  .btn { display:inline-block; background:var(--dark); color:#fff; font-weight:600; font-size:16px; border:0; border-radius:var(--r-ctl); padding:14px 34px; cursor:pointer; font-family:inherit; }
+  .btn:disabled { opacity:.6; cursor:default; }
+  .btn.alt { background:#fff; color:var(--dark); border:2px solid var(--dark); }
+  /* room for the approve words on one line on a computer, so the pair stays the same height */
+  .submit .signoff .btn { max-width:480px; padding-left:24px; padding-right:24px; }
+  .thanks { display:none; background:var(--tint); border:1px solid transparent; border-radius:var(--r-box); padding:24px var(--pad); margin:10px 0 30px; }
+  .thanks h2:not([class*="bd-"]) { border:0; padding:0; }
+  .answered { display:none; }
+  body.done .fb, body.done .submit { display:none; } body.done .thanks { display:block; }
+  body.done .answered { display:block; margin-top:14px; background:var(--tint); border:1px solid transparent; border-radius:var(--r-box); padding:12px var(--pad); font-size:14px; }
+  .err { color:#b3261e; font-size:14px; margin-top:10px; display:none; }
+  /* the foot of the page runs the full width, outside the column; its words sit on the column's edges */
+  footer.foot { padding:18px 0; font-size:14px; }
+  footer.foot:not([class*="bd-"]) { border-top:1px solid var(--line); color:#555; }
+  footer.foot[class*="bd-"] { padding-left:0; padding-right:0; }
+  footer.foot > .wrap { flex:1; width:100%; }
+  footer .row { display:flex; justify-content:space-between; align-items:center; gap:4px 20px; flex-wrap:wrap; }
+  footer .row span { text-wrap:balance; }
+  footer img { height:22px; width:auto; }
+  @media (max-width:600px) { h1 { font-size:24px; } .wrap { padding:0 16px; } .two { grid-template-columns:1fr; }
+    table.stack tr.hd { display:none; } table.stack tr.rc { display:block; padding:10px 0; border-top:1px solid var(--line); } table.stack tr.hd + tr.rc { border-top:0; }
+    table.stack td { display:block; border-top:0; padding:3px var(--pad); } table.stack td.lead { font-weight:600; color:var(--dark); }
+    table.stack td[data-label]::before { content:attr(data-label); display:block; font-size:14px; color:#555; margin-top:6px; }
+    table.stack tr.ibrow { display:block; } table.stack tr.ibrow td { padding:0 10px 10px; } .ib { flex-wrap:wrap; gap:2px 14px; } .ib .ibc { flex-basis:100%; } }
+  @media print { .fb, .submit, .thanks, .ib > label, .ib .ibl, .ib textarea { display:none !important; } .ians:not(:empty) { display:block !important; } .answered { display:block !important; } .card, table { break-inside:avoid; } }
+
+/* --- Generated from tokens.yml. Do NOT hand-edit. Run /brand-style regen instead. --- */
+:root {
+  --accent:     #055346;
+  --accent-alt: #F3C395;
+  --accent-2:     #055346;  /* optional second brand colour, solid: buttons, fills, rules */
+  --on-accent-2: #FFFFFF;
+  --accent-bg:  rgba(5, 83, 70, 0.06);
+  --bg-base:    #FFFFFF;
+  --bg-alt:     #F8F2ED;
+  --bg-card:    #FFFFFF;
+  --border:     #F3C395;
+  --border-med: #ECA35E;
+  --text-primary:   #353535;
+  --text-secondary: #353535;
+  --text-muted:     #353535;
+  --green:    #0E9F6E;
+  --green-bg: #F8F2ED;
+  --amber:    #F59E0B;
+  --amber-bg: #F8F2ED;
+  --red:      #DC2626;
+  --red-bg:   rgba(220, 38, 38, 0.07);
+  --accent-border: rgba(5, 83, 70, 0.25);
+  --blue:     #055346;
+  --blue-bg:  #F8F2ED;
+  --purple:   #055346;
+  --purple-bg: #F8F2ED;
+  --meta-blue:    #055346;
+  --meta-bg:      #F8F2ED;
+  --google-color: #055346;
+  --google-bg:    #F8F2ED;
+  --r-sm:    6px;
+  --r-md:   10px;
+  --r-lg:   25px;
+  --r-xl:   20px;
+  --r-full: 999px;
+  --card-radius: 25px;
+  --shadow:  none;
+  --space:   8px;
+  --sidebar-w:    320px;
+  --app-header-h:  60px;
+  --wrap-max:    1200px;
+  --font-heading: 'EB Garamond', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --font-body:    'Outfit', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --weight-heading: 500;
+  --weight-body:    400;
+  --brand:        #055346;
+  --text-heading: #055346;
+  --font-nav:     var(--font-body);
+}
+
+/* serif-italic-headings: Serif headings, often italic (approved 01/12/2026) */
+.bd-serif-italic-headings { font-family: var(--font-heading); font-weight: 500; color: var(--text-heading); line-height: 1.3; }
+.bd-serif-italic-headings em { font-style: italic; }
+/* peach-pill-button: Peach pill buttons (approved 01/12/2026) */
+.bd-peach-pill-button { display: inline-block; background: #F3C395; color: var(--brand); font-family: var(--font-body); font-size: 16px; border-radius: 50px; padding: 15px 35px; border: 0; text-decoration: none; }
+/* leaf-card: Leaf corner cards (approved 01/12/2026) */
+.bd-leaf-card { background: #FFFFFF; border: 1px solid #F3C395; border-radius: 0 50px 0 50px; padding: 28px; text-align: center; }
+/* testimonial-green-leaf: Green leaf testimonial cards (approved 01/12/2026) */
+.bd-testimonial-green-leaf { background: var(--brand); color: #FFFFFF; border-radius: 0 50px 0 50px; padding: 40px 32px; text-align: center; }
+.bd-testimonial-green-leaf::before { content: "\201C"; display: block; font-family: Georgia, serif; font-size: 96px; line-height: 0.8; color: #F3C395; }
+.bd-testimonial-green-leaf p { font-style: italic; line-height: 1.8; }
+.bd-testimonial-green-leaf cite { font-style: normal; font-weight: 700; }
+/* peach-band-quote: Peach band with a white quote box (approved 01/12/2026) */
+.bd-peach-band-quote { background: #F3C395; padding: 40px 24px; text-align: center; }
+.bd-peach-band-quote .box { background: #FFFFFF; border-radius: 25px; padding: 24px 32px; max-width: 1100px; margin: 0 auto; font-style: italic; }
+/* cream-band: Cream section bands (approved 01/12/2026) */
+.bd-cream-band { background: #F8F2ED; padding: 48px 24px; }
+/* newsletter-band: Green newsletter band (approved 01/12/2026) */
+.bd-newsletter-band { background: var(--brand); color: #FFFFFF; max-width: 960px; margin: 0 auto; padding: 48px 40px; display: flex; gap: 32px; align-items: center; justify-content: space-between; }
+.bd-newsletter-band h2 { color: #FFFFFF; font-family: var(--font-heading); }
+/* leaf-photo-frame: Photos with rounded opposite corners (approved 01/12/2026) */
+.bd-leaf-photo-frame { border-radius: 0 50px 0 50px; overflow: hidden; display: block; }
+/* peach-dot-list: Bold lead-in lists with peach dots (approved 01/12/2026) */
+.bd-peach-dot-list { list-style: none; padding: 0; }
+.bd-peach-dot-list li { position: relative; padding-left: 26px; margin: 10px 0; }
+.bd-peach-dot-list li::before { content: ""; position: absolute; left: 0; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: #F3C395; }
+/* cta-small-print: Small reassurance line under a button (approved 01/12/2026) */
+.bd-cta-small-print { font-size: 13px; font-weight: 700; font-style: italic; color: var(--text-primary); margin-top: 8px; }
+/* menu-dm-sans: Menu in DM Sans with Book Now (approved 01/12/2026) */
+.bd-menu-dm-sans { font-family: var(--font-nav); color: var(--brand); display: flex; gap: 40px; align-items: center; justify-content: flex-end; padding: 12px 24px; }
+/* footer-serif-links: White footer with serif capital links (approved 01/12/2026) */
+.bd-footer-serif-links { background: #FFFFFF; font-family: var(--font-heading); text-transform: uppercase; font-size: 14px; padding: 32px 24px; }
+/* contact-strip-charcoal: Charcoal contact strip (approved 01/12/2026) */
+.bd-contact-strip-charcoal { background: #38414A; color: #FFFFFF; display: flex; justify-content: space-around; padding: 24px; font-size: 13px; }
+/* Design floors for every client page (Adam, 25/11/2026). From the Design Brain's check of the page templates
+   (Skills\Previews\design-check). Each page builder adds this file last, so it wins over the page's own styling.
+   It holds only what a reader would be hurt by: line breaks, text too small to read, targets too small to tap,
+   field edges too faint to see, states shown by fading. Nothing here is a matter of taste, and no client facts. */
+
+/* Headings and short labels never leave one word alone on the last line */
+h1, h2, h3, .sub, .quote, .btn, .choice, .jlabel, .tally a, .plopt .pltext, td.lead { text-wrap:balance; }
+.parts a, .qa label.fl { text-wrap:balance; }
+p, li, td { text-wrap:pretty; }
+/* A headline of two sentences breaks between them, never inside the second one */
+.sent { display:inline-block; text-wrap:balance; }
+
+/* Text a reader must read: 16px body, nothing under 14px (a tag that only repeats something may be 12px) */
+body { font-size:16px; }
+.note, .cap, .rcap, .fb .q.all, .ib, .label, .rwho, .ians, footer, footer.foot, .copy, .plopt .plwhy, .exnote, .rnote,
+.fb .chip, .jline, .rstep, .tally .st, .savebar .saved, .jstat, .new, .draft, .rcheck .lab, .rbarx, .rbarx .views button,
+table.stack td[data-label]::before { font-size:14px; }
+.extag, .rbarx .tag, .jnum { font-size:12px; }
+.jnum { width:22px; height:22px; line-height:22px; }
+/* Every box the client types in is 16px, so a phone does not zoom in when it is tapped (27/11/2026) */
+.fb textarea, .ib textarea, .qa textarea, .pl textarea, .signoff textarea, .rbar textarea, .savepanel input { font-size:16px; }
+table, .rfacts, .how li, .tally li, .signoff .next, .journey .lead, .fb .q, .fb .more .ql { font-size:15px; }
+
+/* Text runs the full width of its part of the page on every client page (Adam, 27/11/2026; replaces the 68ch cap).
+   The page's own width is the limit; nothing narrower is set on a paragraph. */
+.wrap > p, section p, .intro p, .rwhat, .signoff .next, .card p, .how { max-width:none; }
+
+/* The edge of every box the client types in can be seen (3:1 or more on white and on the tint) */
+.fb textarea, .ib textarea, .qa textarea, .pl textarea, .signoff textarea, .rbar textarea, .savepanel input { border-color:#767676; }
+
+/* Everything the client taps is at least 44px tall */
+.fb label, .ib label, .qa .yn label { min-height:48px; align-items:center; }
+.fb input[type=checkbox], .fb input[type=radio], .ib input[type=checkbox], .qa input[type=radio], .plopt input { width:24px; height:24px; margin-top:0; flex:none; }
+.ib { align-items:center; }
+.ib textarea { min-height:48px; line-height:1.5; padding:11px 12px; overflow:auto; }
+.rbarx .views button { min-height:44px; padding:8px 14px; }
+.btn.small, .savebar .btn { min-height:48px; font-size:16px; }
+.choice { min-height:48px; }
+
+/* The two sign-off buttons are the same width, and the same height (27/11/2026): both carry a 2px edge */
+.submit .btn { display:block; width:100%; max-width:440px; min-height:52px; }
+.submit .btn:not(.alt) { border:2px solid transparent; }
+.submit .btn { line-height:1.2; }
+
+/* Headings set close, where the page has not set them itself (27/11/2026) */
+:where(h1, h2, h3, .sub) { line-height:1.2; }
+
+/* A quiet button that also carries one of the brand's classes keeps its words readable when pointed at (27/11/2026):
+   a tint fill and dark words, never dark on dark */
+.btn.alt[class*="bd-"]:hover, .btn.alt[class*="bd-"]:focus-visible { background:var(--tint, #F3F7F9); color:var(--dark, #1F3442); border-color:var(--dark, #1F3442); }
+
+/* A state is shown by its words and colour, never by fading the text */
+.btn:disabled, .choice:disabled { opacity:1; cursor:progress; }
+.choice.change.on, .jstat.fb, .tally .st.fb { background:#A85A0F; border-color:#A85A0F; color:#fff; }
+.fb.updated { border-color:#A85A0F; }
+.fb .missmsg { display:none; color:#B3261E; font-size:14px; font-weight:600; margin:10px 0 0; }
+.fb.miss .missmsg { display:block; }
+
+/* Where the keyboard is, is always plain to see; nothing moves when it is pointed at */
+a:focus-visible, button:focus-visible, textarea:focus-visible, input:focus-visible { outline:3px solid var(--dark, #1F3442); outline-offset:2px; }
+.jstage a:hover, .jstage a:focus { transform:none; }
+
+@media (max-width:760px) { .submit .btn { max-width:none; } }
+@media (max-width:600px) { .submit .btn { min-height:68px; } }
+/* On the narrowest phones a page title in a wide brand font keeps its last word company (30/11/2026) */
+@media (max-width:360px) { h1 { font-size:22px; } }
+@media print { body { font-size:12.5px; } }
+/* A headline or hook broken where it is spoken (Adam, 27/11/2026): each listed line sits on its own line. */
+.sent.line { display:block; }
+
+#send-approve, #send-approve:hover { background:#055346 !important; border-color:#055346 !important; color:#FFFFFF !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAk8AAAGKCAYAAAAVCqX0AAAACXBIWXMAAA9hAAAPYQGoP6dpAAAgAElEQVR42u29X2wlV57f9z092rGmZ70kd8e7s+vR9hU72bUVG80xJ8FO3EiXDDZgG9j01UNLj337pRXkRey8kIhX0FW0CJqAg2E/xEAzAXSJBIm3+0GkH/zSTHS5li3YaEKXSNz2TiLqctfOZjGz4uXsrFbzT8cP9atmdXVV3ao6p6pO1f1+gIv+Q957q079OZ/6nd/5HaW1BiGEEEIIycY5NgEhhBBCCOWJEEIIIYTyRAghhBBCeSKEEEIIoTwRQgghhFCeCCGEEEIoT2wCQgghhBDKEyGEEEII5YkQQgghhPJECCGEEEJ5IoQQQgihPBFCCCGEUJ7YBIQQQgghlCdCCCGEEMoTIYQQQgjliRBCCCGE8kQIIYQQQnkihBBCCKE8sQkIIYQQQihPhBBCCCGUJ0IIIYQQyhMhhBBCCOWJkOpRSnlsBUIIIZQnQqZLU0cptQNgwtYghBBSNs+xCUiDpWkeQB9AD4CntR6xVQghhFCeCIkXpx6ATfknxYkQQgjliZAEaVoSaboi//UyxYkQQgjliZBnpWkewCqAt0L/fVNrPWTrEEIIoTwR8rQ4eQAGAC5ExGnA1iGEEEJ5IuRMmuZFmq5FfrRNcSKEEFJb/6S1ZisQF8WpK+I0F/nRrta6yxYihBBCeSIEqdEmADiEP7OO9ZwIIYRQnghJiTYBwCmAJa31mC1FCCGkTlhhnLggTfNKqQGA9xLECQC6FCdCCCEuwITxaiVhCYAHYAlAJ+ZXJgBGAIazMgU/YSZdlNssSUAIIcSZvovDdqXLQQd+faLuFEGIcgpgB8BmW4tAKqX6eLpuUxxMECeEEEJ5mhFpmodfCfuGhY/bB9Bry7CVCOUOgEtTfpUJ4oQQQpyDOU/lyEEPwNiSOAH+UiSfSKSm6W3ThT80eSnDr/coToQQQihP7RenAYB3kZz4bMJbSqkdiWo1sW02kZ4UHuY216wjhBDiZH/GYTvr4nSjgq9q1HBWjmG6AOY5EUIIoTxRnGZToGQ23Q6yR+JOAXQ4XEcIIcRVOGxnRxD6FYsT4EdxNhvQLu8j3xBml+JECCHE6f6NkSdjQVgC8FGNm/CK1nrHsTZJW2Iljbta61WeVYQQQihP7ZanIfzZcHVxDH/Zkokj7dFBvvymgEOt9RLPKEIIIa7DYTszUejVLE6AX3hz1ZH28JC9DEGUHs8oQgghlKf20+N2PCWSefObAt5mWQJCCCFNgcN2xWWhA+AThzapttwnw5mGHK4jhBDSKBh5Kk531rdHKTWvlNqB2UzDHk8lQgghTeI5NkFr5MmrWpwADFEsvyngLofrCCGENA0O2xWXhwnKWYKlMFprVdG+L8GfUXfB4GOcmiVICCGEZIXDdsWZc22DZLZbFeI0NBQngIv+EkIIoTyRtqOU6oo4mYrjrtZ6yBYlhBBCeSJtFqcegPcsiNMpHKlLRQghhFCeSJni9K6lj+trrcdsVUIIIZQn4gLWc4gsi9Oh1nqTh4kQQgjlaTY5dm2DbE/7V0ptWhQngMN1hBBCKE8zjWv1iQ4ti9MAwBsWP5JJ4oQQQihPM86wrdtjuNxKHEwSJ4QQQnki2HFse6zIUwniBACbTBInhBDSFlhh3Ew0hgCuOLApx1rrjqPixErihBBCWgUjT2b027IdJYkT4JcmoDgRQghpDYw8mUvHEPVGn4yjTkqpVQDfKWHbDrXWSzxLMh+HHoAOWwIAMOBQLyGE8tTeDm8JwEc1bsLLJrPYLNdxsrptM3guObfYdFPPa0Is3+M9AMGfY621x5aZbZ5jE5ihtR4ppW6jnMjNNO46LE777PxyHYsOxYkQJ67DpZAoxY0qjNlS5DlHTtZe6L+GACa2Cz6WLFCb8nRyo8Kv3ddarxq0e5niBLA0QV44vElI9f2Ph7Oo0hKAC2wV0gh50lqPJW9oICfuW3JSA37hx7EI1cjlSIbWuifbXIVAHQLoGtwwlkoWp+0myS/liZCZFKd+0N8QkhcnZtuJFC0B2I786BKAa/CHxN5XSmml1FAp1ZcnBucECsDdkr9mW2tdeOq/iFPZEtrnpUV5IsRxPDYBabQ8iXhMRD5egV+ROokr8rQQyNSOUqonw38u7Mdqhn0owimA29JGRZ+0OiJOZebWbHOWFOWJEEIoT9XKxw786dr7Gd9yDf4Q1CdKqZFSarVukQrtw9uWJGobfqHJTQNxmodfFb3spOQ+L6tCx4a5FoQQQnkyko+JTAW9nfOtl+AP8dUuUrIPfZGo2/ArbefhGP4Q4Ita656FaM6OtE+ZMOpUDEadCCGkSQ+9rtd5khydHcMn8334Cek7dVa7FpHzRKi8mF8ZQRLkbSZcl1g9PMqLlKdCx6esIqVNhnWeSNnX3RDFChzvs84Tcb7Ok9RRWhL5uVbwY67Ia1MptQN/odpRDfsylv2oumOuQpwYdSoOI0+EENIgGrG2nQyBdeHnEJkwJyLxkQzr9STfpK1PVl1UF9Ho83KiPFmE6yESQihPliSqD3sz2S7BTzQfK6U2XZmtZ1GcgmhdFTDqZH4ukjP2WSeMEOJ0H9vEte1CYmC709mFP6Q3bLg4zcPPn6pqBhdznczO5Y8c38xDTI8EzVu6Hg8BdHk+kQquvSGY80QK0si17SQPyoOfSH7F4kdfA3BNKXUoEjVo6HE1TbDPA6NOZoSH7E7l2I3kNW5S2xp0Rk/OJQCrdU7qIISQLJxr6oaHyhlsl/DxlwC8q5QayxpwTXqa6lsWymn0eRkZ0ZFz+GWt9byUpdjUWg+bIk5KqXml1MjwvLst+05xIoS4f99r4rBdzM277KnepwA24UejJg63QxfAexV+5bZJxXOCNlx7wXI/cwbXVpdlCUgN5+4QHLYjBTnXhp2Qyts3S/yKOfhLwoxlXb15B28EHVRcBkGEksxu59ODn69VVJwO4VfOpzgRQpp1/2tD5Cl0M/dQzRIkzkWiZNikyllbfPqabXEawKx+WKPym+ThJPwKWIKfLA/4BW7HoZ+N4Cfaj9owHBlqg3lkL68xkXaAa5LMyBOhPD19QZgOI+SVqL7JmnOW9nkTwBsVfy0rQM+mNM3L9WUi6m9L2RGX7yGeCMKSpYeSU5GIYfCn4ykAZbTBE/kIiebQllzKuZmnZtpmwf06BLBaQrOPmPNHeZolgQL8dej6dczOqyHPCQCOtdYdXj4zJ0428pt6snC2a0LYlZdX4X3jUNpzUHddqxrbIHwPHYVkalhgHzwA7zf4EuMDKeXJmRt9lVP2gxtAr6oLQG544xpudDcbXMaBFDvXevCLypqIQs+l4pfS2fZQzfJFWe4dwdJR4wrboAN/xmy3hvvINPZDQjU1Ukd5IpQnu3IxRPUVnPfh53OMSt6/IaotSwAw6jSL4jQwFIxdESdX8gN7IgwXHG3ybfiR7HGJbRBI042GnIaHWuslyhNxhXNt3jm5WXvy1FslV+Cvnzcoa9kXKc9wpYZmHfCymRlpCuo3mXSwb2utuy6Ik1LKk/1512FxgrT3J7Js1HwJ7dCHH9G50aDT8VKb1yEllCcK1LM3wZHt8gYyJPmdmpqU5QlmQ5yW4A8JF43angJ4xYXEcJHATYlKNGkdwTcADOVY2GqHIfyyK3MNPC25gDahPNUkUKc1fH1QI2okyd02GNTUlNucDTIT4tSDef0mz4XEcBGPEaqfjWqLSyJQXcN2CFIYrvAMJ4Ty1BSBAvxhgveUUkZPkhJyr+vpmVGn9ovTAGaJ4bsiTiMH9qUrwnCh4YdlTu4dPUNxusQznBA7PDdLOxtaUHiI+sLWQT7UXfhJoZkjOSJdb9W03fsuzZQi1kWjVfWbLMwOTOIY/nDmk+KPEYJaQ/MlyMqmUmpU4Dqs84GLkHbeM9s8226KhNQpUAGn8GflDTJu9xD1hd1ZnqC914MHs8r8TtVvsixOh9I2Q4PaQ0H9JBsRsGP4S9pMMn5/B8AnFu9XQ5HGoHr6OG1WoOx/WCo78ipyH0udjSb72svxeb2Cx+QY5aRODJqyGDiZUXmSC62O4pJJ7Evnk3YTKnvx49SbBcsTtPY6MD2vnKrfZOnBKFh+yWpnJvccG7NkM0f4LJSZCOpPWS/kKbLjiVR5mB4de8WmoHN5FkJ5cuMJ1QaxN8Uai2HmvlmTxpz78yIIJh3rPoCuQ/Wb5iUiUjTCU8malSJRA5hF+jpZtlEpNTH4nkrrc4WqnHuIL9pp9T5EeSImnJvlnZdhqLcd2qS3lFLjUKg7YBP1DjEOeKm0Spw68KMzJuJ0V2vtOTb7cmAgTrsiJP2y90miJ0soXj5lDhmGpyQKN2dwfCsVY631RGs90Fr3tNbzAF6BXzD0lFctoTy5J1B9uUBd4QKA94MCeSJSdRaz2+U4fKvEyYMfnTGp33RTa73q4H5dK/j2mzWIwhhm9eeylC4oWlvu0IXjq7Xe0Vr34OdI3UR8gj4hlKcaL9Ie6imimcYb8Ifq6i4PMOAZ0hpxWoVfKLJoNOIYfhkCF8+JottU20QIkbVewbeXWTDSqYWbQxGpHV7FhPLkHp50Di4xh3qnGB/zhtUKaZqXxGGTxPB9+LO8Rg7uXw/Fhutqn0Eq7XlY8N5QFj1eNYRQnvI8BXbB8XUbT/PEHbHooJ35Taad/a5DEbSRY597QWSbEEJ5yvwUuMqWoDy1RJw8tDC/KUYOi8yYcmmfOiU+EBZNR7ghk1dWy1rcnBDKU7sEagDgLluCieINF6c25zeF6Tb53DaQv6wRcpOcyQvwh3o/UUoFC5x7vLoIoTwlCdQq/ByPWYa5Ts2UplbnN1mSp45Sqid1hZp6nQ1zPAzayOW8BH9pqPeVUlqiUkMRqlWllGeyZichjbvXznKRzGmdEOotTFknp1JnhTTrnO1IZ2wyyWBbZp82ZZ9NbmCn0l47VU+MsLCW4M0cyzotAfiowt0L1v8LXsFSLiOX8uZYJJNQnsq7uDz4Qx+zRqM6UGJlfbpcHbJDsmh73bYh/HXsRiVt8zz8fKtVg2OVe7kkx1ZT2A+J1bAuqaI8EcpTuRdYH364epb4ZkOGbAisrE93Cj+/adSw/S7z4eYUfsRkKH9OCi4M3IGfEO7Br810zcK2FZJcC8vClMmxtHVlUUDKE6E8uXuRNREuAtyc89LG+nSHIk6TBu5/mfI0rc2mtZfJ0ihp7GqtuwZt1pFz5prDhzYYTt0sU+gpT8SE59gEmejJ0+cs5D9t8nA3Qhw6mLH8Joeoq3DtIQwLWMosw66I56qjEjUnDwQ3lFL7APpFon6ElAln22W/4cxKJ8NZdu6LUxdm9ZsAf+hnVsVpF/6C4McN22ZrEUKt9VAiWC8CuA33lqcKuAJ/ht+OI7MjCaE85bzZ7MgNrM3ss7aT8+LUB/AeikdBT+HntA1muBmHWuu+DE+/DLcWBo87XrfLWrhYaz3WWm9qrZdEpG7Cr3PnWqmWawDGLIdAXIHDdvnoyRP/hZbu34CH2FlpmpfjYzLM0tj8JsssheRhCGAoSfdd+ENZlxzYxlP4Q+ibVR0veXAaRM67Ds4S3iF/ztfURnNyrDxOaCG135OZMJ67E/PQ3vIFC+xYnTznlqRTY37Ts0J5UkRM0uqYiTB0RRQ8VJvruAt/xtmgIe2/JDK1JJLVQXnJ8gHH8Iu4Tgy3fwgmjBPKU6U3jU0Ab7Rst4xm8ZDSzjUb08tvtnWYTik1RrFIcN4ik15IEGzNvD3EWRHJYduSouVBMxCrJcsi+rbWuk95IpSn5j3xjtGu2Xc3ZzwPxsXzrA+zGmOnALptnqkkS9EUKdVgXJIjtM5bIAhpjOUFAONZzS2UNuvBj+zNGZ7bHZPoE+WJUJ7qiwi815LdMb4REetyPoB5flO37Z20YeXs21prluao7xzvAuijeA6p0QOfgXhDa614FGcbzrYrSMtm3+1QnJzpVJbgV1o2Eadt+Inh44a3RUeGyFPPXYOv+A5nb9V2/5yI+CyheJkEz3AzxobXKaE8kYKswo/aNF6eeCidkIUuzBaLBfxoSq+pMizCtKqUGsFft+6NaZ0wzEoNDNvYETZln+T49Qu+vVPjpnsglCdS+MIfG1z4rnBa9YryJLaz68O8ftPLTRuGElnqKaUGkvz9Cfx1+vIIpMk1+GT6e4ParJfh1zaVUuOG7FcTRX+Vdy3KEzETqE24W503CxSnejvCeaXUDswXn/ZcTgwXSfJElPpKqaFSaiKy9C783JO43JfDDNfgGGbRpzn4VaxXHT9XPBHMrDleF2S/xhmFqy6aWDn8guvnCyn5emTCuJ2bGppb++kVRp7qEwr4w3Q2iq5mWay2jk7RtJhipplN0pY21p/cB7DqUhFGub/0EZoZNi1hOWEm2Sn8iQgDV/ZPEseHBc8T00WSV+FHOU34pq22FMEdsQBoM2CFcQtorYdKqW2YrW5fF0Mewdrow161+kszfg2OZejTtDO8AuAjuZ77dSbdS2fag726UnPwc8jeUEodw48679QVsZS8rB2Da8BUMmxIylAp1TcZLpfjHNwLXuZtsSEPv4w8WY0i2HjyrRIWxqz3nJmgXbXCyiBXTR2D2j1JbMOP1AwrOie68Kfwp9ZBKhh5Sm1neZAqvVhnqEzBpuH5bxz1UUrZ6gD34Uf1Ms1cFnHsSTuE5fHlNtdlozyRpAuiD/PclSphYcx6zxdefJYF33AYKI1j+dwdEYyJpXPAw1n1bS+rTJQgT1HC1c9HACYmnbrIwhLOlr0xHl61UahS8g2vWT5X9vF0UdSAcLX1pP2nPFGeZrIznEezFg7mWnaUJ9fJvQxHRVHgY+kcg44urrOM6zgBC4vrViBP0+QgYDhlXzsl3Q+tSIZhkVW4ul+kfJjzZBGt9USiT+82YHN3KU6kpdfhOJRPU1Yu2AV5XZnBJr6S8Pcq711DS+fKQO7ZF3jlEMpTnfzWPx7j43/0MX72o4v4agf40lfOfnb+haf/Heb5XwO+9Hz6Z//sc+Dz/y/+Zz/6U+DHfxr69/eBH31P3vfnwOn/HX0Hn25I2wXKE4G6whZpDYfwc4Vs0pQHXkJ5aibq278XhKM78lqCH6LuPPXkcvG/LmcDvvQ88NXF+J8l/X+UH58APzkBvvJX/77szwRBTsOHr3GKLGmTQE0AeA3MRSTJ4uTZjphL9KkL+7lPpM0+wJynVEnyQqI0K0+vQS7HKPTnSH/4Gof4bJ9nzHnKgq3cliX4s6HaUNLhUGu9NGV/y0iErpNdAKUtO1TiRINazndCeapClDo4mwHhIX0mxCxzKiI1DAnVmM1CeWpSZyIJwpsNvcZP4Q9Dbk6boi+y2G+BQJ3Cr7e1WcH16IJAUZ4oT87KUliSPDBR0JZQDcEIFeWpAZ2JdJI9+OuTNeH634VfP2hQcF+DulFeg6QxqIber3pii1JqE1MWpC6RF+sszEooT2FZ6shNo2k3j6ZyGJKpIWWK8uTyk7jkuvTgXoRmF2cVwCcW9zdcU8rF++GxSNNmnbOB45bEqYDbTVvYm/LUPmEKqrd6mPFlKxwgqFy8w4T03PIU5J8FSf2QP8Odyiipk5GoQzg3piMv4GyyA+BuPt+21rpX0bGYDz1geag+IrWPUBS3KnGQmljhtIVODfsePHANXFvXTWRzFVMqvhvu+0Akecy7IuWpTmHqgkNxrnIcEqmZX4w4JE/hisRDAOM6bqTSUczj2YKOqKhTDQRiJAIxrvHYRKXCxiLHwT4GMjyGowvBSuQlOrvYxjkQPddHTak3J9dHN3Re5G2LcGHVUZWSTChPUWHqiDD1KEyNI0h+nVmRUkp1mva0GYlmBWIVjXBNI4ieBZ3ouEntIGIRJvrvcKQQ8Jc2GbXs3PVi/tuLHN/W7n9COwSCCTxdR2/MqBLlyRVpcjVPgZiJ1EB/+NqQzUEIIYTyZEeYmjZDhhQjSBgdsBQCIYQQylNxaVqVF2fKzRa7ADYZjSKEEEJ5ojSRfBwD6OsPXxuwKQghhFCe4sWpC78KMIfnCCWKEEII5SlFmjrw8124CjqhRBFCCKE8TRGnVfgVXTlER7KyD2CVxTcJIYTMlDxJbtMOGG0ixXkbfmI5C84RQghptzxJVfAhGG0i5hwD6DIKRQghpGzO1ShOPQAfUZyIJS4A+Eh9+/f6bApCCCGlOkwdkScRp3fZ/KQk9uFHoTiMRwghxDqVR54oTqQCrgAYybAwIYQQ0lx5ojiRCrkAYKi+/Xsem4IQQohVn6lq2E4KX743w229/8z/fP7H/wl+9hdfy/Tun1sAvrzAM7YYN1kTSq5DpeYBLAEI/gwI/i/MBEA4AX8sr4nWmon5hBDKU8ni1PRZdYfSkUA6k0mkM3nS2eSZ7aWU6qFoJO6rHeAv/crZ37/0FeBL54Hz3/D/7/lfA770PM/wGRYopVRHpMiTP5csX4PHcj2M5Poeaa2ZZ0YIoTxZkqcRgEuOtkEQERpG5GisP3xtXEEHNylRKvfxW/+4B6ATijSE/7w0Y+f7y21fZFgptQSgJ8JUx/E9hF+3bYfRKULIlHuVF3rA62mtG3N/Ll2eZOr4WzXv56FI0TiQI1c6UaXUAMCNkj7+rtZ6dcrxiUpVR162oxQucArAa1stKIkwrQLowq31II/hL7c00FqPQQiZVVGaj4jSldiHW8rTk465A+CTivdpH2dDCSPXO0qx749K+vhXtNY7hsfQixGrJleDPwaw1IYyBjLs22vI8dgWiRqCENJ2WQqL0lLGhzrKU6jjHaC8qErQEQb5FsOmRhSUUuOSIgYLZeWgiBh35OJomlTt6g9f6zZcmvpwK8qU5+FmlUN6hLRWnIr2+5SnUOdqO+p0KqK0I7I0bsnJtgngDcsfe6i1rrzOkUwO6ESeOlwc/ntFf/jaTsPOEw/AJtqRq7YtEsUEc0LaI04mIymUJ+lEbQnBWQJqS9ctK2nobmq+U4VCFZUpFyJUjRm+k3yBfgmCXTen8JNEd0AIaUNf5gF4fxbk6bkSP7tnKEwDEaZx2084rfVIKXUMu8MwzpyEcgzHIsGBUAUyFbyqjk5dgJ9k3W/AzWiAZg7RTWMOwHtKqV2RKEahCCHNEMUyIk8FC2KezcyZAWGK6SRtD9292KQZTjXJ1CmAjqvRJ6XUKoDvzMglcAygy1woQhrdj3lg5MkIL8fv7gLYbHv9nQwMLMrTcdOmhsuQ7Ah+Tk8g4B7KnX4/J58/cPAmNEC5ky1cw19OR6lVrfUAhBAyg/KUJVF5G0B/FqNMsfJgd+iu8U/vksy9A2BVolK9kkRq1TV5mkFxCsvsu0opUKAIIS5T1rCdpjQV6jRtDd3d1lpvtrKNvv17Hr72y/8zJicX8dOf2PrYBVeG7moQp2DpoTGeXmoowAs9EFWZl3aTAkVI4/owDxy2K+UmvcrhuVR2LMlTa/NG1MpvLwHwxen7fwL98R8Af/GZ6cd6CCWzt1icTmU/h/DXoRsV2EYPZzMnr5W4rYxAEUJmR56kInWUu/rD11bZ3OlorYdKqVPTJ/y2VnE+9+ZnPQQJ1M/9HPD1b0B9/RvA5E+hj74LfPr9oh+9VLc8SXJ4GeIUCNOmjWRsObeGADalhEIX5VU531RKjZhETghxrj+q4DtuUpxyYdqJ77dYnN6N/eH8L0H9rW9Dfes/B36hkHd2ahYnD/Zn1Z0CeBtAR2vdK0NAtNYTrfVAa+0BeBH+kLxN5gDsiKQRQsjMyNNN/eFrAzZzLoaG72/dU/q5Nz/rJ4pTVKL+s/8C6q/9DT8y1QB5EjGwfY0E0tSvqnaS1nqste4B+KZlgb8AB2dDEkIoT7YJOu/bFKdCmEaehq06Qd/8bADgrVxv+saLUL91pWgUqmr6sDeD8BDAN6uUphiJGkkk6rbFj72mlOry1kCI84xnZUfLmm031B++5jWpIT7/o2tLAObltRSKSESjEp0CnV0woymT+Cz9nf/zv/qD//eHv1JwV15sWo2nBGnqiEgWX8ftpz+B/n8eA//+D6f9Zi0LBVtelse5teJk/3YsyeGx1rrDvokQx6VCqaJSwdl28JNIXZWjQOqCP6tYZy2rAFwBgNe638B/9w//be4v+cWFL//k3x/+3d7nf3QNImtBFHD0/Au7jVn64tybnwWFK81CR8/9HNRfvwQNTBOouoY6bZWT2JYhM6eQ2mVL8lBgupjxBaVUX2vdZ/fUqo42/LAa/nviwyWASdsmEUjeY5Y2GOMsujN27UF5lvITS1sYuEZJ6sjJF7w6aNgq9AeHE1z+7d/Pb6x/71fxv9/7T1Of3uXCC8Qq+HP8/Au7tV+E5978LMj/sTsF/qc/gf6Xv59W0uAVKcpZ9c3yfQsf5aQ4xdxQbQiUv5wO18BrsiB4Fu/Lp3L/Cl5D16Pu8jARbgMbD+9BOwRiNYRfimTSsOv8dhkPsmVFsxotT5//0bXA0sMX5VwbbjRf+fV/kvs9v/Pf/ObxP1j9TZObR3DiTkSoBhWKU7BIbznHb/Kn0I/+ReyNR3/4WuVPS5ZqOh1qrZeacD4rpTpyfpke39zFM+W7P7GwG/uSz1V1h3Ri4aMqH/aUdu/K60pFX3ssHfiO1tqF2m3zoTbwKu6fjiNiOSy4D8MKj591tNZq5uVJZMkLvS6hPQRRIQAYXf7t3+8eHE7y5oq84sINI6c0efCHr0o/lvqf/x9x0ae39Yev9WvoVEw788ZFYSxF2woJo1JqYqHjeruOYUOl1BjmeWN3tdarFW1vD+XV/sp7jVircVbgXF9FuYVkC10/IpeZI3WUp3iec33HZRiu6qeXsk7a6HDZBAn5SAeHaoK8s8waVKZApKlf6TH9yvmoPB1XLU6CjZzA1aYNX0kR2Lswq6J/SSm1VKAzHFroyOq6voYwj1IOy95IkaY+ylvIOy9z0m43lFL7APplJySLNFV7X8t5/YQeVE+VUh6L0LZInkLC1EPzokuHOBt/HgKYPP/CbpGTc5hTnk6bMMuuFmlKfiqtawiZ548AACAASURBVGJDz/D9+w1etqQv+28SBeoWEJnRjMtTafcGKSOx6ZA0xXEFwPsiUT3b98pQvbZrDboW5+S4eVShhsvT5390rQc3wr2ZOzGEEhYLSlLaU3oTbuxZpan+Y/uD07A4efrD1ypvMxmyM30g6Df1hqO1nsgC2G8ZfEy3QBsMDb+zzoeTsYV2H5V0Lg/QrBGBKwBGSqlVWw8gEm3aQUvybUlD5EnymFalY3X5yeUUobHi51/YHVYkZ1lvTEPXGkxqNa1aiDSY8///O+CnPwH8yGCvDnESTJ/yjluwdqGpPF1SSs1XPGzZ5KGN4xLEqSfHsYnCMAd/4WnPdKaqtMO7IJSnGqRp1eELcF+kZMdmVCnnDftKjt91QZiC2SWrcGXI9Yc/gP7uv/4hgP+hphynMKaz4zbRcCT6tA2zoailnA8Mkwa3V94odJSxZXHahFnemivcUEqhqEBJxIniRHmqVJxcHSMPZmcEwlT3DXeY4yZVmzxJhMkTabrm3DH98Y9/V++/8g8d2R5TeWrUbMop57aJPHl55EkKdpo+yDQVa9tuqcRG0r13FNnmDvyikQFlDA8WEijJcWrLtUhcl6cPtl/yFn75L/+ji3/j63/dQWHaef6FXdcuhsw3varzMc69+dkSzmZBuprUvw1g9Yv/8dddijqYdACHbVh6JySBJk/tnYq3t8mFOa1su2VxOgw9qGYu6BiqSO5ZvPfcUEoNc+ZA2RyyDE8yGoWO11PtIjlmwXkfrkTuyb/Lug8PcjyodAzOkW00aG28SuTpg+2XOkqp/xXA3/7VzoIr+74PYFBlIci8aK3HSqnTDBfpftnbIrLkhV4u5zpsA+h/8c55py5EC0sXDNESZOjuGMWjzx2QKs/dTQvidCzSsVP0IUBkYiivvghF38K2bSqldrJInFzHpt+3G0hJVnGUNhtHHkCi2xZeXWMpw8NaJ8P3DnKcJ55B2wy4tt3T4tSVRpn72q/+As7//F+qc39P5YTddGE5koxkyXuyOqQgeUtNq9z+5Ni6Jk0hTIfsGvNUlmN/miJPTRZXo22XUgQmOU7H8GssWX9QFaHoKaX6MJv5Nwc/T7Of4XdNSpwcwq/RVsr5JLMqRzHHz5Ptjl5vF0DckycRp/eCf8//lZ+vaz+P5aLYadICuaEbX2nyJBGlTkiWOg27oHYB7HzxzvnBDFyvbStml+XcTuJCwfsAO4t84tQRKSn6QLNZRVV2kShPKbUK4DsFP6aXUZ48g37Iq7q4raw6sQNgVSJTPZQ3A3pmCm6WJk8fbL/0zEX3pefO1SJNLg/NWToZx1MEqRMSpGCJmzLHyCsRJpEmLhJLsjJusDxlGb4vg6K5PX5JkIqrV2utN2UpniL5dBcyVq/vFNy82lcFkH1bFZHqwXKhYBmOpzwZMohedD/76ReUpmI3/PSnw9/5c5x787MuzoaFAknqtORJO1iPafjFO+dneYbLGGRWyVO2xAqSv3Kt4PXq1SUKWuuBiEGR9vJQXvTEqaiMDKMOeGk5JE8fbL/kxZ24k+/9EPNf+2rZ+/Q2/Jym0i9ciegs4dlclmHOj5pHQj6M+p0/7+jfTWmzX/mbgPliq87KkggTo0uofkYlmXn6Bd5zWqc4hdgsKE/zJW6T13ZZkWFBypMBvbj//P4f/wC//MJ8WUnj+wB6VSaCS2LyGMCO5A4FQ2JBFMjO0Nhfuwb82934n/3q32r6ObiPsym6oy/eOT8ESbwxcRFPUmEnWEQ+uo4sWF3mfaRoFHBTKTVq+TU8PyvXSFny5CX9YPxv/gS/+c1v2Mx/OoU/RFdr5eUv3jk/SrpoQ7PXwm3TwdnYefqFOJ888qb8yJPrHIsgBa8hgLHDs+J4YyKzTq/Ig5BDU83LjIAMUWz24RyAodTL2mQkmfL0FB9svzSPlDybz/7sR/iDj/6dLYE6hB9tctrkZdhpmOWJ6Nybn4XF0xesn/yFlyhYv/QbnwE4X+PuhSsDBwXeAkmahKTSSeR87V6+8XjA20Hr4fBvdookEm82fPszobXeMahRNifi9YZS6kmh0BasV0l5qsL4A4H6j/7mr+HLzxfehG0Aqw0sPTBNtJ65iNTv/k/dJHnS/9t/+beTwsAREbPaCbkuRTlv+FU9AZp+j4cWFcqE2SLJhwXeM0Lx5YNmJkogQ3ZFxGBJKnVPHNj+onWpsl5ffZiva3dJXm/JDLVDEfxh6AF05MgwKKlAnjLx2Z/9CP/6Xx3jry7+En75G7lHI27XPUznyhNz2vg584fS+WD7pR78arj7VXyfVIw3+YiOY53sKoCO1nq1hv2pulbOeIYujaJS+5aIwJNSIlV3/DJDsOiM3NOsESDDGX1pMoXoZ8aIVSB5E+ZAtkueMt9kfvbTL/CH3/0eTr7353jhP/5a1kTymy0pQZD3idnW0zc5E6c6VkQ3KdTozEyW8DpnsqzFMOf7OzAro8FOozxMJf2avN4VkRrCH5oalXg+dmC+TEveB/Ku7FsV9fKiYvVWSKyC1IkxznJKGbEqGetVKy/feJz7Ce3PTj7D43/1hxj/mz/Bjz//KcXp2aeciamokqfEqV+TOJl2+pekk3BGnISdAuv2eYabMa54n70ZukRsSvo1+BW/P1JKTZRSQ6VUXynVNZnWrpSaV0p5SqlVpdQOgE8Mxek0rzzJfdlDRZHrFOZEqm6IVL0P4EQpNVZKDZRSPQvrapIIZQ3bHRax8e//8Q/w/T/+Aeb/ys/jV16Yx1+e/8rMi9OUNuXTdz5p6sAP6UfbsconNJO8m+Bpt7Yh6xhxCm7eQ6VUnvo+XQvtSJpF0MlfCZ1P4chJcC1Gj220Dl4ZxUILVf8OBErW1luFW2uAXpBr9QbOooADWa6FOCpPIxiEMiff+yEm3/shvvz8z+Hrvz6PuV/66n879xv/dDDjx2rCDqSwNM3Lje0tBzriYcp2ZLrJ1yVPCeIUcCmrQEn0zEQgwdlJrZSqgGsVf/9d00WLtdZ9pdQm/KHDHtxcSP0agGsyU7CUhZpnibIWm7NyY/vx5z/BH373e/i/Phz/9x9sv7QjeSqzyrCsdm6zNMkQ3XiKsIyr2iYLnf6FqoeQZIhkhOnDIoFATRsi6Btu0i7Pbid5G35OX5O4aTDhIXptT+SzOgBuwt2c1AvwI1HjGRuOboQ87cAPxdq25nc/2H5JByIlEYVZIdrBHzIhMFGaOhFpmvYUWHUEz7TzryzyJCI0RPZIcqpASdTphuFmzeKwg/PLXmit+1rrDoCXGyC4xwBeLiP6IhI10FovAVgQkbrroExdAPC+DDmSvPdGrXVZHdjAwk0yC/tyMx1evvG4tcNY0ul8Evqvu7aemFokTV34uTR5zrvjyzcedyo+lj2YJ6zf1lpvlrydecXpKblHzBpnSqkhzHNWFoo8OEgn8Zar7Z3j2s/Ly3kingbH6MVwSQc5f3ryuuTIbaL2IStJlO+IEHdCrzoXcbfSnxieqy83aTi+zDpP/Yrk6UkC4gfbL50itKBsm2RKagSFp7kPQPDB9ktLcnPuFrz51HGx7sCPHpnkRfSlIGEp57ihOAExOVBSF8pUnHZrirjWGeXuVvx9Rddu88L3JTlOm/DXdOvIfnjyqjIn6BRndadqj1rKNTtCTARVxCpIkA//eaXkzXpD7ic7hvtmWsuuOQGNsiJP0rENKhKotItmFBKq0eUbjxs71BV6ct7XWnszLEye3IiLCtNTTzuXbzwe1nAsbVwbsdGdEs43422UJ+uPLGxW4adTw/2p7ZpTSo0Nz/O8kaceikVGD2WoKmv0xQtFX2zKwXH4vt+WQpLyQBOOVgXtZ0tET+EXvZ0Ybqeu+tpuozzNw887cWnmwXEgUsGrKUIlF8+qPEHNzEw7KTHghZ5cbZ1PlQ/ZhY5lB2ZDMVUJlCdPyCZt/l0AXwfwC4abYyQwEvn6jsFTtarhPDHa5oLytGQguiZyGy5JEERcshCUN5jJitshEV218DD5tta6X5M8vdKkMgqlypN0fDYu/iqEahR6jducP9UgWQpeZeUC3KxzQWBL0acqBKqD+PpYVWP0ZCoi+L7J+VJlrozIhI2Hz5cLVIAfF7zujgEscTJLbfcUD37KTNFI3rEk/dchT8bi1ip5ks5wB9XX7rDBody8KFXlnRvB06YX+rOKSGVtUaeIlHxia38AdB3OgTLFeNjMgjxVOnRnKbm+qDxtovjiutta6x7vbrXeW0wezF40WcvRQJ52tdbdxrRxRfJU943XescbkqpgscYJxWrqeRCeZeKh3hkmteQ6xdxo+jDPKwo4hT+TaLOkba3rOj6VaMbYwvafGG5LJUMLFqOShZ7oLYh96wQqKL/RlKiaQfTQNMJbVCpOtdaNKT9UiTyFOs4h3Ky8avtGH16kMXi1Xq5kuK2DZ2eL1ClJcdy9fOOxM2UepAClTSE5hL/cxLCEba1DoKyVCVBKTQzvQVaSaisUp0LyJNsxhFnkqzEClUWMQvl/mwA2XZcog+NXlzwBFQ+NN0KeZkygssgVcBa5CgQLLkRDIscsuq6UJ39GkzubckyPASy5NElAEj7LuC724Ueihpa3t0qBsjpUJovImqYQlJJjJu26CfszlIvKkwezYc7gHOy6LBqhdem6addKpD1OXZcog4eyOuWpMTlzlcoTBSr3STSOSFYccQtpBnTklUbcrJallh6fUwCeixFAS4Uz0zr7AfxFQSeWtncewL8E8BslNot1SbE0ey24Pq3lmIlADxI6u0O5RotGbwsn4lqKgp3Cj4QOHLzm+qF2TY1wpsjkNhypIRU5nyqfMSnfbRrdtRaxlPuUV8axqVyeKFCkRl65fOOxs1NhLec/pQnJjgj3KE8ekXQeHZQ/C/KJ6NpOgLecpA/4y270iwqebE9/iqB8U6IcRYfQTOTJZrmZUiKhBfanG5GmTO2UIRLnRDFO09mxpiU5LE102AXQM7iugrI+q3Kf81ohTyJQRgeYkJzUWpag4if9IkKVdpOqOhJZijiF2riM2b/b8kC4k+WGr5TKupTQvtbaM+yQjKaAWxq+i0rUoOKyD0F7d1POZVN5itvPobxGZQ9FhYTB5AHMeMab4UzN6H0g19CoRNx68poLX0OtkScRqHn4oeomljEgFKeyboK2bj5NpFRxKkkGokRn44YltJPzgfGbWutRnfIkbVZGvb4gUpNZOnNsbzCj18vRv9iWp7iHlOC8GMJCUU+JMnmwV0DYOGFbRPW9Eh7whojkCOMsB9dLechrnzyFJKqP8ocrCMWpMZScA+UqPwaworX+ZxW0r4mMVMWTxVrrlifZhgHKjYqGixVHcznHkUWHw51hJ/RaQvHRjLLlaZpsA9PX2gxP1LF9/hoXyAy1lWnek01KkafnXNizyzce96WQ5g7cmtJOGh7BaGp5CK31QOq0mC6N0iS+DOB/UUp1K1hmoyeds6tteww/L8elc7Ini76WJVAX5HUtoUNu63l/IdTv1Sn0PYuftYmWB0TOubIh0sktwU/AJMToSQNAp+l1tSSxtgM/eXJWuABgKMMuZbbtGH5+iKvib3N6v2ex3XoAbvIW0zruWk7k35TzmPJUkUBNpHjhy/DHOAnJy9uXbzz2mrLYc4bOaiIJnK+0/WYUYq4igRo4+rC2GhN5M6m8PF9Cu70MPzpGms92MDxs874Fu5EsylNGiRpevvF4CcDtGeowiBmHAL55+cbjfht3TqY+dwC8TYGy2q6r8GfKuUJSwq7JrORLJbTbEP5IwXaLzrmJ4c+byO2yqsDLPau196tzLm/c5RuPN0MdBiWKxHEKP9q01PblbyQK1QfwonRabb8mqhKoHuofijqFX5zwGXGSGVVGlNGGcj724Eeh9ht+rt2dtgSQRAPbklZyCH8m52bJ11a/rQLlxGy7LEhZg6DoFYtrEohArLZliK5AhziPs5omLtdL+8LwQa308gUhwRjU0JapS5hYmnlZ+oLGMhutD/dnMQYc46zy/jjndReUBug2rD86hl+odFDxvaorbV1HW7W3VEEBieqJRHFm3uxKU//yjcdjNsVTHX9PbuYuXBdBDZ/gyXYI8wV5vQpm4cUt21FmR7Y6TWoslQiwUq4gx7m46qhYHMt5ObQlk5GaUp6jMnUIv9jkoK4NiFT9rqqNTuFXKm/H8iwWRcqTDuMGCKWJhCMA3RpEKihktxOduWNp8ePKBCokUT3Yj6TsSrRjJ+N22KiZY1w52iDiEERp6pD6Q5wVpRzmiTAZ7HMHfj5YIFV1rRUarGm5U8V+55So4NoqK8q7i7OlckoZmWi0PIUkqinDF6TYk+IAwOasDs9ZuFF5oZt5x9I1Eq2WPHX5iSYKVKgz7BpEFo5xtkzHThNWjC+xHaPnoi2hCpYYGsp5Oa5zDb2E6zDY50Cu5i2Kee7r0aFzohs6Ly4UvCeEBbmS494KeYqIVAdnIWMO6zWXXQADlxfybUFn5oX+6aX8aniZEaObsgiUaQRkUnaia4Ybfvj1zPZJm8GlDtzh8zAQCYSkIo0nbdqW9o20QdJ59cz5hUjl9ZY87C1laIMnVejrksTWyVNEpII8EA+MSDWBJ2FmDs0RQghxVvTaLE8RkergLDzIhYgpTIQQQgjlKadMhXMYGJWqjqdWUmceEyGEEMpTM0VqPiRSS2hOnZKmyNIweLW9kCUhhBDK0ywLVSBSwYvRqWyEpwaPKEuEEEIoTxSqjryCv8/qjL5geugIMkX28o3HQ54lhBBCKE8kq1RFp1jOox3RqnD9lGCK7Ii5SoQQQihPpCyxCqQKeLqGSfjvVYvWMfxoUcAw5u8UJEIIIYTy1Cjp6iC9SFhWJsw7IoQQQihPhBBCCCG1cI5NQAghhBBCeSKEEEIIoTwRQgghhFCeCCGEEEIoT4QQQgghlCdCCCGEEMoTm4AQQgghhPJECCGEEFIKz7EJCCGEELdRSi0DWARwpLU+YIvUCyNPhBBCiNvitAbgEYD7AB4ppR6JTJG6jgmXZyGEEEKcFadFAB/H/OiB1vpVtlA9MPJECCGEuMv1hP9fYNNQngghhBDyLEnDc0dsmvrgsB0hhBDiaietVFInfVVrvccWqgdGngghhBA3xWkl4UdHFCfKEyGEEEKeJUmeHrBpKE+EEEIIoTw1BuY8EUIIIa51zsklCk601r/IFqoXRp4IIYQQ92DUifJECCGEkBwklShgorgDcNiOEEIIca1zVupTPFsIk0N2jsDIEyGEEOKWOC0jvoI4h+woT4QQQgiJISnf6YBNQ3kihBBCSHZ5YuSJ8kQIIYSQMEqphQR52tNan7CFKE+EEEIIeZqkqBNn2TnEc2wCQgghxBmSShQchf8hRTQXI+854Jp31cBSBYQQQogrnbJSH4ekKMwJ/ITxhRTBCn5vC8AGh/koT4QQQkjbxekegFuWPu4EwFWtNWfoUZ4IIYSQ1sjSMvwcp+DPBctfcaS1vsiWpjwRQgghTZWlRQDXS5SlZ9BaK7a8fZgwTgghhJQrTGsiS4sVfz2TxylPhBBCSOPE6RHsRZiO4CeNH8jfT+APzR3J9wU1ooKo1gaPQknHlsN2hBBCSCnytALgoeHHnIgEPQgkiVCeCCGEkLbK0wKAj2EWeVrXWjOC5BisME4IIYSUgNRZShOfPfjlBBSS85OYt+QgzHkihBBCyhOoDaUUANzBWaHLPfhr1R1keD/rNDkIh+0IIYSQujtjpeI64z2t9VW2jntw2I4QQggxl581pdTHSimtlHok/17I+N6kEgaMOjkKh+0IIYQQM3GKLquyLK9FAK9n+IhMiwETd2DkiRBCCCkuTneQvB5dVvlZpDw17Lgz54kQQggpJE7L8ItgxnEC4KLMuJv2OffhL9vyFFxaxV04bEeIvZvoIvxqv8xTIGQ2uJPys9eziJMQlxvFqJPDcNiOEHNxWpOnz/sAHkmy6DJbhpBWX/eL8JdBiWNDa/0gx8etUJ4oT4TM2g00+vS5DH8hUEJIe0m6xqcVxozeQ5Jm5DGC7TActiPEjOsJ/7/ApiGkMQ9A1+WaXYAf8cmyjlzStb+RY7gueNhKkjBCeSKklXCKMSHNFac1xOct3VFKJa4pp5S6nvCAdFRgHTrWeKI8ETJzJD19PmDTEFKq+CyLwBxliBJF37sA4GHKw08gUEiQoaT3bRXYFUapm3j+sVQBIYVv3ityA457+rzIFiLE2rUWDK2Fi0+GOZEHlo0sIqWUejRFnMJcjH6mUupjxEeMLhYQuWiBTQAsU+A6jDwRUpykmTaMOhFiT5iuZxCdBRGQ60qpq2nlQqSoZZ7ZsGsIVQmX7YoTp7284iQs8mhTngihPFGeCDGRppVAhAq8fQF+DtPVhM++jvwzYRczXvd7BXeZNZ4aCEsVEFL8qTju6fWERTIJKXRN3ZLhsIcFxemJ3MTVWZM8p6SilhtJwhVDUtSq6HW/THlqHow8EVLwBp3w/4w6kbY8HBSZvl/0++4gW0RoC36EZ09rfZKUL4T4aM4txA+RHYk8JQlbdJ85O45Qngix+LQIFA/dE+KKOBWavl/SwwhwVnRyK6Z+0gMkL8oblcEkOdsQEbuVUYpitzVnbadgu1jqhPJEyEwR95R6knNJBkJckibT6fsmvC7fvZBRmgIWU4QrzBqS6zJtSZ7VctLPS2z2BcoT5YmQWelklhNuehQn0mSmiVNYoKwO4WmtD5RSF3E2VHgCf5hwWjQnSXgOIlKYNCS3HpKrJKnLel9Y0Voz8kx5IoQkkDTEwJwH0tQHAqPp+5YE6gQ5ikyKFN3K8BBzK+FhZ09r/UCiTnHX9IMEGdpL+P2HSqktPB01OkCBIp6E8kTILMkTI0+kqLwsR86rrSw5NNLxB1GTE3nfXs7vtjF9vw6ScpS2Mv7eRkgEoxylyOFWyj3gVkIbHwB4PWYm7jLPfsoTIbPQyS0k3Dj3iiSMEpIw02xNKXUx7ZySc/E+no6qXJf3HaXI1iJkSCzD9P09xFfRr7vNFhO2eyu87yKGSQUt9+Tncdfz60ltL9Gq9ZR2i2MZfmTqYsb7BO8ljsM6T4Tkw3aBPNJSyRYxmfZ7a4iPfCQNSUU75LjvuB73PUqpT0WE7oWEaNr0/aQIU93DUPdShC/L9bohxyfuc9anRe8kYf4i/JypdfhR570p0rOA7JEmDvM5DiNPhOQj09TiyBIOwXsOmFDafmmCHw1akX/vAXg1Ltogv5s2XHY9RgaynIvR8/B+zO8uy1Chren7VbZxUrRoPSbidj3hWj3As7P7AD8il2kmoXzXRsz23YdZkU/SABh5IiQfSTfFe0qph0qpR0opDSColPwQfnj/Dvyw/adKqTtZohKkceK0LMd9JRL5SBreSUpkDgvOvQKbchTanqQFcLdSvr/u6fvT5PRewj5vxRyPuP1bTGiXA6QkwSulrss1Pi0iuMWrgfJECDm7ed5D8jBGkAuVZQHTNQAfpxTIa0JbrCmlPlZKaRHGtTYKoVJqWTpMHYjvlE49qbOOI0uS9q2k70TKELKcW3GRlRMAr8Ifaip9+n4JJLVxXI5S2vW1GCNOV5PykUSYgojiNKFNrFTOyHN74LAdIemRhECIVqZECfISDO9cbKhE3op0UsvSIb3eouO/gqeTpRfgJ3LHRV7uIcfMKemM0wokhjv3NaXUXkzHu5jQQQfLlsSJ01WpqZRUNLLo9P0qjkfSYsEbCduU9XrNIk73Iu2YtI2LmD67j1CeCGmVLAXreZUhS1mefqvazzWcJQofwE92zTo1/k5K53DUonNhISXCsBz53etIz3GJa9e0DvZAxDoazcgkT9LZLyeJU4bvB/JP36/i2ryTsE0bKQ8opuIUNxMyrSTJ/YT/f1DXUCcpCa01X3zN7Es6oHvwc1V0xa+HNezvvYRtuZfhvcsp+/IpgAXHj/UdnM02W5jyu2sp+3on8rvTzp21mHMutQ1jfvZxxs8IPif6fyuh915POx9Tfr5S47F7lLBNyynveTjluNwpcK0knucp19ajlPfcSnjPLd6f3X4x8kRmPdL0yGKEKZjFcyB/P0GounCoRlQQ1dqoeH9No0ZpdW1ed7nOVUJJgNdzRjmeiSTJ506LIB5kjTqF2jBaxXoxR9Qyej5Hp96XMn2/xGOXNCS6HlN0Mut1+mrSe6es8beRMHMy6do6mXJtHBlEzQgjT3zxVcvT7IqF6NGn0ikvOr6vRlGjKZGOO47v+0JMNObTlN+/P+WYr6R87jOvmM9PilQtTImarGSMjIVf92O+P26bP5b9eZTlMyo8dreKRm1TIk+LU66Tj/NEZ1O28dO0yNiUe9Aa79GMPJFi+RbXQ2PlrDZbDgfyZGjylLdRwgrzZWAaNVpLicK4vv/XEZ88HXftrWB6jZ6jUARp2rmzF/n85YSoURnX+Uk0upZh+n7cLLTU6fvSDtZzemRbU4thhsoprITaO6indjQtcpgQnVxIuFes59jG1OgWI0+MPPFVToTg08jTyyLbprT2TnuCfxiKMiQ9xS43JK/LKGqUEmFZa8D+P8oRRZiWJ6MztGlavlPS+XY9Q3uv5IiOxebNpERJcuXqxH1WBdHC6LZ9POXaXct4TFamHPe0nKW443AfOfL/4Eg+JF+MPDWd6JPPgtyoWa6/nIeHDaVUEJk5kSfMPfhTtg8yvP+gIedU4aiRRBeSiik6HXWS/KXlLE/8MkttJWMkKetCutE8oZWE8+hBhsjDUY7IxEFCJKjy6fsFI+8Pp2zrtLIQaTXX7sh5cYSz2bVJbMHPrcqSs7SH5LIJ09p6OSYSSByG8uTWjX4BLOtfi0BlkIiVDB1jFSIQiMyC3LgfJC0CGyLpnNrIOFS0nNKxuM71jFKTWYim1PKZJtextZMin58kWEc55GE94f/rmL6flzvIUTMrhQXZrrhzIMvxW5/2cKC1XldKbRgOucbKk1JqMcO1TWqCFcbdYiXl4iJm4lG4IrZ05gXKAwAAETdJREFUlrUeF8nH+Fg6lqBO0x34lcrXUt5nI2qUJCAPGnDol7NITcZZc+HOPQt7WaQo5jyK+72THBKUtobiNCnZ0Fp/K0Wc7sWI00mKrOU9z+9kFdPQd28AuJpwPl4v8JBzJPKYdY0706hb0n3kFoizMPLk/o3+gAnjxjdk04rYmRYDLmnb06ZNP+nMlVJIuNkbRY0iCxw/JQYNeSqeGjHMsEBvtD3zDH1lORYHebY5w7I+RSKC1qfvFzjXb+U4DoE0PSnuKu1yPUZuroY+ezHl84Lh+qojqg8Qn3R+Sym1xegT5YlYuNETq0+yWW9Ki3XJUwZxCgvUg4yrygPZo0YrWaIqjh77pCrxcXWXsgpRnllQR1nkKRwlEgFYnrLNadtwUrDzv5rUScs23U+4DrZs5L3F5FBllqYMYgJpk62Eh4FaH1BlOZ2NGHEMam5d5Z2c8kTSIwzTbpokX5suIz1ZOmsnM7XTK1H88uR+rCEUSbMUNcoaLXGR5ZRjH26jtZK+/yiDhJ/EiNw02V2eJgs5tilpO4L2yT19v8B5fj2jOD2An4d0lEPoNyLX7BHcnHyzgadLLkx7cCM1w5wnd2jsE37GG2ThnCMDbFXEnjbz6ZmIh1Lqobzup+S6TOtQ8nbqiyWcU7Xne5UgTwcR4TQ5D19POReyDNsdRETulqHsTju2SZ9zK+4clmsoSZyumkZsptRyCm/zVa31q2ntIEOO69IGWwC+1ZDZsNBan2itr8r5dBCSxVfZNbp70PhyZ92tZ+qLtGTfCq+nVmdtoyJ1WJBcn2ZxSpXhWzhb12wByTVs7iC5KvHDjO2+YrjvuiHnXVKdoAVLFebvpdWGynseIbnW0K2Mx/VTw+siSAZ/NG2/YWkdQ2RYfw6Or5nI12y+GHlyO/LkTNSpaOTIUs5REaxUxE7Zx4OUaEfce64ntOmnOFus9mEoCrCY0F4byJ6D1eSoken5upgUUQpFS+7FtF+ec3LD5vWVcA84islhWiwaUZTIzUZK9GnaUPG61trmOoYrU6JN65wwQ1yE8uTGjd7pfCeZrXYndNNeln/fyRCSt5FzVATT2kbThn5Ocv7+Ux27UupRzJDI8pQ2C7b9VkYpWpkiDybnxIrjl9VyBqmPSsiryJ5jEp4FlfU9cdfzoohT0rWUp9BlpvuF1nodJU/fz8FWzPesa60v1rUQMSFZYMK4Gzib72QYObKVc5R3m21WxLYVvTkKCWVS9eQtJM/8OtJab4XW8soSobDBXsL5+VAptRU5Bw5kO1xIyF1MOT/WYgR1A/mqZG9k+a6YcyauknTSdXKUs/xE5vuFK9P3tdavy0yzRYfOHUIoTw3ByfpOJpEjGTZZSYmgPKi4PYFika68ycSJIpwiTsECrnvwc53iCGY1JR2P13Mc15UcT/VbKft0K+HzD0SO64ycruSQ+mAoN+vMxoNIJ3+UUaC2kK/w4asp195CjGjlam9Xpu87PAOOEMqT46xYiGyUgUnkyErOUUFsVsReTLjh7+X4/SOp5XIvQZyuaq0PJCISJ2t7WusHEnWKXd4jYXuMo0byvevIXlU7kNeHSqmLNT4A5CnxsCHHJ/OQXfT4xh13pdRCeP/lGGcVqDT5XMez+VqFSwZQXgihPDUOV/OdLESObOUcFdlumxWxFy38/pEMkSwniZP8O6lT3UgR0iMkR52sRI1k8eTwGmFBUnxate3g53s1nbt5IoYPQts8jZMYCT9IaOeVmN9dx1mF+zRx2kqRnS2l1F7oeOw1ZUo+Ia2BUw5rn059C/FTdBcdLS/wKaZMHZabetx7P66xPdcKft6jrPuB9GngcdPmVzK02cMpP1+Zsv1ryD8Ff+oxDn3+/ZTPWanp3M1TguB+zrZay/F9aeUsgrUKn/p9AMu8L/LFl/svRp7qJ+4J9MRG4qQ8gQfJ0wsSpXiQ8bNNIkc2c45sDdccWPy8owJRqmhUYz0y1JYY5ZPoZFwhwfVpuUsVRI22Us6VxChryTOp8gzZ5TknY/P8tNZ7CctrJFWmD4auN0JtwjUsCWkQlKf6KaW+U8r05ztKqfW0WWcWZqvZzDnKS521jbJ22g9i2vF6gqQdID7J/EGOVd9ja/sope5nFZ8Cx/ooRpDuBb+vlDoR+duq8BzIso1pJOb5aa3XZZ+CvLUTZMhDks/jlHxCGgbrPNVISn7OgcFnLoRqCCVxR+QqrwRsGezTXkXTkK3VNkpZvd5kP4KZddHvWUiQgEcxx+MAKbPrlFLXZWmYaYnJWxbO32l5WmEWIn+/J6Jel8RuxMh90nmyPi3PT2u9obX+Ra21kj+3QAihPJFqOnrDKMnDjJ3HnZTZRSaRozat0beQU56ytHtcxeS09y3GnBuJa4qJMN2X4zBtzbA8UaM47iedJwniENdud0o4blmOw0F0G0Xur4pUnoS2+dUSikMSQihPxOZNvmg+iBS0zJPvsZYQTTCJHNnOObJCRRWxp83WOkiQiqwzw7KIU1iYTlLaI2/UKPr+e0ieJfp6Dumsa9X49YRr70CWHwkiSBdLrklGCGkgzHmqF2v1nWT4Yy3n2xYzbhOQPXJU93pqdVbEniau6wWlK4s43Yk5/mmdft6oUfS74sTrBCVWjrfIBpf+IIRQnhqIzXwnmbFzJyWKsIezRWeLCkDW7SptPbWM2KyIvZzzu9Mk6CClw572PRuyHlnS8b8Xs2+JCcsFo0bBe28lSHq0ZlXmc6NCgQ6OwzrvQIQQEzhsVx82851uJYhYMMsqKRqUZxilEUX4ZIglb+cYVMTOOnx2EiMV0wSoSPLwEYBvJXX2ockBtxKEK247C0eNZB/vJWzn1QyFGpcTRMc26wnn9gP4OU2EEGIEI0/1YSU3SCJYaykRi5OUWVcHWaXONHKUcz01U4Equ7bRUcL7E2Wr4Myrq0lDiiIy9xNkdysuwdkwaoSE9z5AhqG6lPIXeyUc/wMAF+U7g/ZhFW5CCOWpBayk3PjzkLQe2pEs47CSIGpHJU2lrjPnKNyOZdY2yiPDgWDklbFAauJEZC3luB8gJvI2JWr0asbz7ihynPPkDq0k7F9p0/mZ6E0IoTy1iLQZbTk/ZyFFBNZTogXAlNyWmO/KGjmymXNUBpkrYlsWyiLydCssgCLCa0gf8k1KKi8cNQrJyLpSKvfahCkz+zZYVZsQQnkiplGKvBGYWwnRhz2t9QPpbOM62gcpImQUOZLvXUe++j1BztHFCjpT09pGSSTlip1kiIA8QHI1+EVp8+tIj25tIb6GVNy5lTdqFBaoE0ttfoRqlushhBDKU0vIk8A9TZ7i2EiJNhwhPepkHDmqIOeoEKa1jQoe06n7o7U+SlgbLe0Yh1mfVsSxaNTIQpsvJOzX64w6EUIoTyQPxjPtIsmwT3XWslDp9YTvSe20bEWOasg5ykLh2kYZWDA5piI3y8g3nf9Ijudexu+oQ1bioqOvs84SIaTJsFRBPdioLJ7UyQYrtd9LiFBkiYRsALgIP29qHf6w0h5SKlbjLHI0jVqGagrWNkra38WsxxQ5Imla66uyLWkRyBOc5SpdbICErMSIE4frCCGNhpGn6jvxxYQoRd4hu6Q8kgP4BTGj3/Egz/pcJUaOyso5SmvzorWNjlJEMe6zFmL2KVcSvIjFVsKkgoMGDnUdySvIszriXYAQQnkieTHOd5LhnYWEz36E+MVkX0/5vOsiF1mGrwrPVis55yjpO01rG2VlHc9G+wpXshbJaLxoaK1f5yVPCKE8EVNsFMdcziFneRaTXcH0YTWTyFGZOUdJkmlS2yhz5Elqau2F2odFGQkhhPJESibPcEzWZUTyiNPUbTCJHJmsp2aAUW0jmQWXWV6ThjoJIYS0CyaMV4+NNe2yyNM0cbqDZ6My0+oRFYocmaynZki0ttFVrfWrOb8v7rgs8jQmhBDKE6mfPB36tFltG1rrb6WI0z08G5U5QUqOTtHIUYU5R88gC+r+otZaaa2vFkxIj5UnicIRQgihPJEKWEzo6G1IxBGAb4k0xInMglLqEXIulVE0cjQl5+hqFTlBFqJaSdt4i6cyIYTMJkprzVaossGV0gmdvDL9DAAXk6aCi8jcT5C3raRZUTF5UWFxShWghLIGudZTc+B4LQD4NGH/v8Wp94QQMnsw8uQGeSqL30v5cVIEaA1+7afFhO9eTxEuk8iRjZyjWpFtjUsCTypESgghhPJEKiCTTKQMnwXcivz+ilLqIfylVhYSxOlqiswkzVb7VpYhN0s5Ry6wgfhK4cx7IoSQGYSlChpCSuJ1mDuSyHwEf7gsLbF8C/5yLWniFo0cbeQVoDYs/ir7cFWOwS1p1wdgWQJCCJnNPpk5T5VLUFyD78m6ZknvWcOzC/XuId8ismHWsy7VopRaaIMAEUIIIbbgsF315JphJjlOd2Lk5ypyLDorBLlKeda4ozgRQgghIThsVz1xMrKQIk7RHKeDQH601ldDw3mLKd+3Bz+6xdXsiVtPb29+1gHQCf3XPIClmF9dkp+lMQ/gUo6vPwUwyvB7Y3lFGQGYhP/ji3fOD3lUCWk/HLarusHjh+AAP7H6RH5nAf7suOUYEboYFw2SXKfFGNFi5IhUKUOB5IQlKPr3SzPSHFE5C8vWU3//4p3zE549hFCeSLI8XUf8MifrWusNiSTFzY4rvSI3IVPEyJO/BoLUkdcsCVFVshXI1ST4P0a1CKE8zbpAfYrsi/tSnEhVchTIUCBHwZ9X2DpOsS9/DsN/Uq4IoTy1XZ6Shu7iOADwKitZE4uS5OEsauSBkaM2EUSvxvIaAph88c75EZuGEMpTGwTqEdLrMJ3Ar6vEWkKkiCAFkaMlnEWTlgDMsXVmlkMRqhH8PKsdNgkhlKcmCtQani5meQQ/0sSZcSSPKIUFyZO/X2jwLiXNgpsg2+w4GyTN7mt624Y5BtBlVIoQyhMhsyBK4ZfL+UhhCRrjbLp/VILGX7xzftzwYzKfIF7R0guuHa/jL9453+GVRQjliRCKUvkchiRoEpYjJi5nPr6e/LWDs1pX4ZmMVUW4XmyyvBJCeSJkdjvSefhDbsHQW92idIyz/JgJOKOrzvMiiFx5kT9tnCOnX7xzfp4tTQjliZAmdIpLIVHyUE8eTTCsFhakMaMQjTuXPJwND3Zwlv82l+H495g4TgjliRCXO7iwLFU56y2IIg3lzzEjSDNxzsXNuAwYAdikKBNCeSLENVkKXlUOwe3jrM5PMCWdS38QQohFuDAwIXZkKRxVulbBVwZDbsNAljjlnBBCKE+EuCxLHRGlLqoZhtsPidKIwy2EEEJ5IqQJwtQNCVOZCd6HCEWVGFEihBDKEyFNkaUOziJLZQ7FBVGlQJaYo0QIIZQnQhojTJ4IU1nRpdOQKA0ZVSKEEMoTIU0Upm5ImGznLlGWCCGE8kRI42VpPiRLtofjKEuEEEJ5IoTCNIX9kCwN2dqEEEJ5IqTp4tQHsAp7Q3LHIks7IkxM8CaEEMoTIa0Rp00Ab1j4qP2QLHEojhBCKE+EtJai4nQayBKAHUaXCCGEUJ4IeZZjEaYd5i4RQgihPJFZ5S7So0+BMA04HEcIISQLSmvNViCt5tybn/XgJ4xfkv86hD8cR2EihBBCeSKEEEIIKfWhnE1ACCGEEEJ5IoQQQgihPBFCCCGEUJ4IIYQQQihPhBBCCCGUJ0IIIYQQyhObgBBCCCGE8kQIIYQQQnkihBBCCKE8EUIIIYRQngghhBBCKE+EEEIIIZQnNgEhhBBCCOWJEEIIIYTyRAghhBBCeSKEEEIIoTwRQgghhFCeCCGEEEIoT2wCQgghhBDKEyGEEEII5YkQQgghhPJECCGEEEJ5IoQQQgihPBFCCCGEUJ7YBIQQQgghlCdCCCGEEMoTIYQQQkjd/AeJ6bwA/N03DAAAAABJRU5ErkJggg==" alt="Zest Quest">
+    
+  </header>
+  <h1 class="bd-serif-italic-headings">Your Brand Brief</h1>
+  <p>Thank you for your Trent notes and the book. This page puts your own words in one place: who you help, the problem you solve and what makes your work different. Everything here comes from your notes, your email and the call on 02/11/2026. Does it sound like you?</p>
+  <p>Under each part you can tick that it looks great, or tell me what you’d like changed. Where a part holds a list, each item has its own small “Approve” tick and a “Changes” line just under it, and ticking the part approves them all at once. At the end you can approve it, with your changes, or ask me a question first. I’ll then read through your feedback and come back with any questions, or mark it approved.</p>
+</div>
+
+<section class="band bd-cream-band">
+  <div class="wrap">
+    <h2 class="bd-serif-italic-headings">Your Idea</h2>
+<p class="rc">Zest Quest keeps its name, its look and its services. What changes is who the message speaks to: one man, instead of everyone.</p>
+<div class="card bd-leaf-card"><p class="label">Your I Help statement</p><p class="wording rc">I help professional men who look successful on the outside, but feel empty on the inside to live with purpose and integrity.</p><p class="rc">From your email of 01/12/2026, word for word.</p></div>
+<div class="card rec bd-leaf-card"><p class="label">What I’d recommend, and why</p><p class="rc">I’d recommend keeping this as the heart of the brand. It already names the gap between how he looks and how he feels, which is exactly what Trent lives with. Your notes wonder whether Trent would call himself successful, so at the next step I’ll show one option in his own words beside it, and you choose.</p></div><div class="fb" data-title="Your Idea" data-ans="ans-0"><label><input type="checkbox"> This looks great</label><p class="q">Or, if you’d like something changed here, please tell me:</p><textarea placeholder="Your thoughts, in your own words"></textarea></div><div class="answered" id="ans-0"></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 class="bd-serif-italic-headings">Who You Help</h2>
+<p class="rc">You’ve already told me who you help: men 35 to 50, pictured as Trent. So rather than repeat it back to you, I put your Trent notes beside the men’s wording on your website. Here is where the two differ today.</p>
+<div class="tablewrap"><table class="stack"><tr class="hd"><th></th><th>On your website now</th><th>In your Trent notes</th></tr><tr class="rc"><td class="lead">What he struggles with</td><td data-label="On your website now">Challenged By Loneliness, Failure, Loss Of Purpose, Addiction And Suppressed Emotions</td><td data-label="In your Trent notes">I feel lost. I’m loving but I don’t feel loved. I do everything for everyone and it’s never enough.</td></tr><tr class="rc"><td class="lead">What he wants</td><td data-label="On your website now">Connection, Confidence, Clarity And Being A Man They are Proud Of Being</td><td data-label="In your Trent notes">To feel like himself again. To feel loved and appreciated, not just useful.</td></tr><tr class="rc"><td class="lead">How the numbing is named</td><td data-label="On your website now">Addiction</td><td data-label="In your Trent notes">Switching off, numbing out</td></tr></table></div>
+<div class="card rec bd-leaf-card"><p class="label">What I’d recommend, and why</p><p class="rc">I’d recommend that everything written for men uses the words from your Trent notes: his own words, and the experience rather than the word addiction, as your notes suggest. Both describe the same man. Your website describes him the way a practitioner would; your notes describe him the way he would describe himself, and that is the one he’ll recognise.</p></div>
+<p class="rc">One thing to check, please. Trent is divorced, and the moment he reaches out is a fight or distance with his new partner. You also help married and re-partnered men. Would that moment look different for a married man? A line or two in the box below is all I need.</p><div class="fb" data-title="Who You Help" data-ans="ans-1"><label><input type="checkbox"> This looks great</label><p class="q">Or, if you’d like something changed here, please tell me:</p><textarea placeholder="Your thoughts, in your own words"></textarea></div><div class="answered" id="ans-1"></div>
+  </div>
+</section>
+<section class="band bd-cream-band">
+  <div class="wrap">
+    <h2 class="bd-serif-italic-headings">The Problem You Solve</h2>
+<div class="card bd-leaf-card"><p class="label">The one problem, in Trent’s words</p><p class="wording rc">I do everything right, I give everything I’ve got, and I still don’t feel loved or appreciated.</p><p class="rc">From your Trent One Problem notes, where you marked it To Confirm.</p></div>
+<div class="card bd-leaf-card"><p class="label">The moment he reaches out</p><p class="wording rc">A fight or distance with his new partner that echoes his divorce, and the fear that he’s about to lose someone again.</p><p class="rc">Your tipping point, with the moment with his kids as the second theme.</p></div>
+<div class="card rec bd-leaf-card"><p class="label">What I’d recommend, and why</p><p class="rc">I’d recommend leading with this problem. As your notes say, it sits under everything else he struggles with, and it’s in his own words, so he’ll recognise himself straight away.</p></div><div class="fb" data-title="The Problem You Solve" data-ans="ans-2"><label><input type="checkbox"> This looks great</label><p class="q">Or, if you’d like something changed here, please tell me:</p><textarea placeholder="Your thoughts, in your own words"></textarea></div><div class="answered" id="ans-2"></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 class="bd-serif-italic-headings">What Makes Your Work Different</h2>
+<div class="tablewrap"><table class="stack"><tr class="hd"><th>The difference</th><th>In your words (your notes and your website)</th></tr><tr class="rc"><td class="lead">Works at the root, not the symptoms</td><td data-label="In your words (your notes and your website)">Getting to the root of the not good enough feeling instead of managing the symptoms</td></tr><tr class="ibrow"><td colspan="2"><div class="ib" id="ib-1" data-title="Works at the root, not the symptoms" data-parent="What Makes Your Work Different" data-ans="ians-1"><label><input type="checkbox"> Approve</label><div class="ibc"><label class="ibl" for="ibt-1">Changes (you can leave this empty)</label><textarea id="ibt-1" rows="2"></textarea><div class="ians" id="ians-1"></div></div></div></td></tr><tr class="rc"><td class="lead">A clear process with an end</td><td data-label="In your words (your notes and your website)">This is root-level and has a defined arc, not open-ended talking</td></tr><tr class="ibrow"><td colspan="2"><div class="ib" id="ib-2" data-title="A clear process with an end" data-parent="What Makes Your Work Different" data-ans="ians-2"><label><input type="checkbox"> Approve</label><div class="ibc"><label class="ibl" for="ibt-2">Changes (you can leave this empty)</label><textarea id="ibt-2" rows="2"></textarea><div class="ians" id="ians-2"></div></div></div></td></tr><tr class="rc"><td class="lead">He feels it, not just learns it</td><td data-label="In your words (your notes and your website)">It’s practical and he feels it, not just learns it</td></tr><tr class="ibrow"><td colspan="2"><div class="ib" id="ib-3" data-title="He feels it, not just learns it" data-parent="What Makes Your Work Different" data-ans="ians-3"><label><input type="checkbox"> Approve</label><div class="ibc"><label class="ibl" for="ibt-3">Changes (you can leave this empty)</label><textarea id="ibt-3" rows="2"></textarea><div class="ians" id="ians-3"></div></div></div></td></tr><tr class="rc"><td class="lead">He still does the work, with a guide</td><td data-label="In your words (your notes and your website)">He’s still doing the work. He just has a guide</td></tr><tr class="ibrow"><td colspan="2"><div class="ib" id="ib-4" data-title="He still does the work, with a guide" data-parent="What Makes Your Work Different" data-ans="ians-4"><label><input type="checkbox"> Approve</label><div class="ibc"><label class="ibl" for="ibt-4">Changes (you can leave this empty)</label><textarea id="ibt-4" rows="2"></textarea><div class="ians" id="ians-4"></div></div></div></td></tr><tr class="rc"><td class="lead">You have lived it</td><td data-label="In your words (your notes and your website)">I know what it’s like to feel completely stuck. Years ago, I hit my own point of total despair ... estranged from my daughters.</td></tr><tr class="ibrow"><td colspan="2"><div class="ib" id="ib-5" data-title="You have lived it" data-parent="What Makes Your Work Different" data-ans="ians-5"><label><input type="checkbox"> Approve</label><div class="ibc"><label class="ibl" for="ibt-5">Changes (you can leave this empty)</label><textarea id="ibt-5" rows="2"></textarea><div class="ians" id="ians-5"></div></div></div></td></tr></table></div>
+<div class="card rec bd-leaf-card"><p class="label">What I’d recommend, and why</p><p class="rc">I’d recommend these five, in this order. The first answers why the book alone didn’t change him; the second answers his worry that therapy didn’t work.</p></div><div class="fb" data-title="What Makes Your Work Different" data-ans="ans-3"><label><input type="checkbox"> This looks great</label><p class="q all">Ticking this approves every item above. You can still untick any one and write a change under it.</p><p class="q">Or, if you’d like something changed here, please tell me:</p><textarea placeholder="Your thoughts, in your own words"></textarea></div><div class="answered" id="ans-3"></div>
+  </div>
+</section>
+<section class="band bd-cream-band">
+  <div class="wrap">
+    <h2 class="bd-serif-italic-headings">What Your Brand Is Not</h2>
+<ul class="points bd-peach-dot-list"><li class="rc">Not what Trent expects from therapy or personal development: in your notes, he’s looking for relief and to feel like himself again<div class="ib" id="ib-6" data-title="Not what Trent expects from therapy or personal development: in your notes, he&#x27;s looking for relief and to feel like himself again" data-parent="What Your Brand Is Not" data-ans="ians-6"><label><input type="checkbox"> Approve</label><div class="ibc"><label class="ibl" for="ibt-6">Changes (you can leave this empty)</label><textarea id="ibt-6" rows="2"></textarea><div class="ians" id="ians-6"></div></div></div></li><li class="rc">Not a promise of a cure: promise progress, and start feeling rather than heal or fix<div class="ib" id="ib-7" data-title="Not a promise of a cure: promise progress, and start feeling rather than heal or fix" data-parent="What Your Brand Is Not" data-ans="ians-7"><label><input type="checkbox"> Approve</label><div class="ibc"><label class="ibl" for="ibt-7">Changes (you can leave this empty)</label><textarea id="ibt-7" rows="2"></textarea><div class="ians" id="ians-7"></div></div></div></li><li class="rc">Not built on the Nice Guy label alone: it’s Dr Glover’s idea, so your own method sits underneath it<div class="ib" id="ib-8" data-title="Not built on the Nice Guy label alone: it&#x27;s Dr Glover&#x27;s idea, so your own method sits underneath it" data-parent="What Your Brand Is Not" data-ans="ians-8"><label><input type="checkbox"> Approve</label><div class="ibc"><label class="ibl" for="ibt-8">Changes (you can leave this empty)</label><textarea id="ibt-8" rows="2"></textarea><div class="ians" id="ians-8"></div></div></div></li></ul>
+<div class="card rec bd-leaf-card"><p class="label">What I’d recommend, and why</p><p class="rc">I’d recommend holding to all three in every piece of wording from here on.</p></div><div class="fb" data-title="What Your Brand Is Not" data-ans="ans-4"><label><input type="checkbox"> This looks great</label><p class="q all">Ticking this approves every item above. You can still untick any one and write a change under it.</p><p class="q">Or, if you’d like something changed here, please tell me:</p><textarea placeholder="Your thoughts, in your own words"></textarea></div><div class="answered" id="ans-4"></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 class="bd-serif-italic-headings">Your Words and His Words</h2>
+<p class="rc">Your notes make a strong point: Trent doesn’t use words like healing, emotional wounds or nervous system, and he may not call himself successful. Your website uses some of those words today, which suits the work itself but may not reach him. Here is what the top of your website says now:</p>
+<ul class="points bd-peach-dot-list"><li class="rc">Finally Break Free. Therapy That Works</li><li class="rc">You’re Stuck And You Don’t Know Why</li><li class="rc">Who’s The Zest Quest Process For? Women - Men -Groups</li></ul>
+<div class="card rec bd-leaf-card"><p class="label">What I’d recommend, and why</p><p class="rc">I’d recommend that the next step uses Trent’s own words, such as the guy everyone relies on, while keeping your I Help statement close. I’ll show each change beside what the website says now, so you can choose.</p></div><div class="fb" data-title="Your Words and His Words" data-ans="ans-5"><label><input type="checkbox"> This looks great</label><p class="q">Or, if you’d like something changed here, please tell me:</p><textarea placeholder="Your thoughts, in your own words"></textarea></div><div class="answered" id="ans-5"></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 class="bd-serif-italic-headings">Anything else?</h2>
+    <p>You know your business better than anyone. If there’s anything else you’d like changed, please write it here. If it all looks right, you can leave this empty and approve it just below.</p>
+<div class="fb" data-title="Anything else" data-ans="ans-6"><p class="q">Is there anything else you’d like to change?</p><textarea placeholder="Your thoughts, in your own words"></textarea></div><div class="answered" id="ans-6"></div>
+  </div>
+</section>
+<div class="wrap">
+  <section style="padding-bottom:10px">
+    <h2 class="bd-serif-italic-headings">What happens next</h2>
+    <p>Once you’re happy this sounds like you, I’ll build your message part by part, showing what your website says now beside what I’d recommend, so you can choose each one.</p>
+  </section>
+  <div class="submit">
+    <div class="signoff">
+      <h3>When you’re happy with it</h3>
+      <p class="next">Your approval includes any changes you’ve written above, exactly as you’ve written them. I’ll read through it and come back to you if I have any questions.</p>
+      <button class="btn bd-peach-pill-button" id="send-approve">I approve this, with my answers and changes above</button>
+    </div>
+    <div class="signoff ask">
+      <h3>If you’d like to ask me something first</h3>
+      <textarea id="ask" placeholder="Your question, in your own words"></textarea>
+      <button class="btn alt bd-peach-pill-button" id="send-question">I have a question before I approve</button>
+    </div>
+    <p class="err" id="err"></p>
+  </div>
+  <div class="answered" id="ans-ask"></div>
+  <div class="thanks" id="thanks">
+    <h2 class="bd-serif-italic-headings">Thank you, Nicholas</h2>
+    <p>Thank you for your feedback. I’ll now read through it and come back with any questions, or mark it approved.</p>
+  </div>
+</div>
+<footer class="foot bd-footer-serif-links">
+  <div class="wrap row"><span>Prepared by Adam Norris, Inner Circle Marketing</span></div>
+</footer>
+<script>
+var ENDPOINT = "https://script.google.com/macros/s/AKfycbzPT5Iw3xRfQ5NuGGL5Svc3h6IMMxIoYfvtFlZpdKM3ddMQr9JJW0_CLeRb3vQjvJnz/exec", CLIENT = "Zest Quest", CLIENT_CODE = "zq", SERVICE = 'Brand development', CONTACT = "Nicholas";
+var DOC_TYPE = 'Brand development', DOC_NAME = "Your Brand Brief", TAB = "Brand brief";
+function escH(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+function collect() {
+  var out = [];
+  Array.prototype.forEach.call(document.querySelectorAll('.fb, .ib'), function (fb) {
+    var tick = fb.querySelector('input[type=checkbox]');
+    var text = fb.querySelector('textarea').value.trim();
+    var shown = [];
+    if (fb.classList.contains('ib')) {
+      // an item of a list: its own "Approve" tick and "Changes" line, saved under the item's own wording
+      if (tick.checked) shown.push('<b>Approved.</b>');
+      if (text) shown.push('<b>Your change:</b> ' + escH(text).replace(/\n/g, '<br>'));
+      document.getElementById(fb.getAttribute('data-ans')).innerHTML = shown.join(' ');
+      out.push({ kind: 'item', title: fb.getAttribute('data-title'), section: fb.getAttribute('data-parent'), looks_great: tick.checked, comment: text });
+      return;
+    }
+    if (tick && tick.checked) shown.push('<b>' + escH(tick.parentNode.textContent.trim()) + '.</b>');
+    if (text) shown.push(escH(text).replace(/\n/g, '<br>'));
+    document.getElementById(fb.getAttribute('data-ans')).innerHTML = shown.length ? shown.join(' ') : '<i>No response here.</i>';
+    out.push({ title: fb.getAttribute('data-title'), looks_great: !!(tick && tick.checked), comment: text });
+  });
+  return out;
+}
+var ROUNDS_THREAD = TAB;
+function roundsParts() {
+  var out = [];
+  Array.prototype.forEach.call(document.querySelectorAll('.fb, .ib'), function (fb) {
+    var part = { title: fb.getAttribute('data-title'), area: fb.querySelector('textarea'), tick: fb.querySelector('input[type=checkbox]'), yn: null };
+    if (fb.classList.contains('ib')) { part.tickText = 'Approved.'; part.emptyNote = 'Not ticked, nothing written.'; }
+    out.push(part);
+  });
+  out.push({ title: 'Question before approving', area: document.getElementById('ask'), tick: null, yn: null });
+  return out;
+}
+// Feedback under each item (Adam, 19/11/2026): ticking a part's own tick ticks every item in it; the owner can still
+// untick one and write a change. Unticking the part takes back only the ticks it made. The Changes line grows as it fills.
+Array.prototype.forEach.call(document.querySelectorAll('.ib'), function (ib) {
+  var t = ib.querySelector('input[type=checkbox]'), area = ib.querySelector('textarea'), all = null;
+  Array.prototype.forEach.call(document.querySelectorAll('.fb'), function (fb) {
+    if (fb.getAttribute('data-title') === ib.getAttribute('data-parent')) all = fb.querySelector('input[type=checkbox]');
+  });
+  if (all) all.addEventListener('change', function () {
+    if (all.checked) { if (!t.checked) { t.checked = true; t.setAttribute('data-all', '1'); } }
+    else if (t.getAttribute('data-all')) { t.checked = false; t.removeAttribute('data-all'); }
+  });
+  t.addEventListener('change', function () { t.removeAttribute('data-all'); });
+  area.addEventListener('input', function () { area.style.height = '72px'; area.style.height = Math.max(72, area.scrollHeight + 2) + 'px'; });
+});
+function say(msg) { var e = document.getElementById('err'); e.textContent = msg; e.style.display = 'block'; }
+function submitPage(status, btn) {
+  var ask = document.getElementById('ask').value.trim();
+  document.getElementById('err').style.display = 'none';
+  if (!ENDPOINT) { say("This is Adam’s draft: nothing is sent from this copy."); return; }
+  if (status === 'question' && !ask) { say("Please write your question in the box just above, so I know what you’d like to ask."); return; }
+  var buttons = document.querySelectorAll('.submit .btn'), label = btn.textContent;
+  Array.prototype.forEach.call(buttons, function (b) { b.disabled = true; });
+  btn.textContent = 'Sending…';
+  var items = collect();
+  items.push({ kind: 'question', title: 'Question before approving', yes_no: false, answer: '', comment: ask });
+  items.push({ kind: 'question', title: 'Status', yes_no: false, answer: '', comment: status === 'approved' ? 'Approved' : 'Question before approving' });
+  var shownAsk = document.getElementById('ans-ask');
+  shownAsk.innerHTML = ask ? '<b>Your question:</b> ' + escH(ask).replace(/\n/g, '<br>') : '';
+  shownAsk.style.display = ask ? '' : 'none';
+  document.body.classList.add('done');
+  var payload = { client: CLIENT, client_code: CLIENT_CODE, service: SERVICE, contact: CONTACT, doc_type: DOC_TYPE, doc_name: DOC_NAME, tab: TAB,
+    test: /[?&]test=1/.test(location.search), submitted_at: new Date().toISOString(), sections: items,
+    key: ROUNDS.key, page_url: location.origin + location.pathname };
+  fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) })
+    .then(function () { window.scrollTo({ top: document.getElementById('thanks').offsetTop - 40, behavior: 'smooth' }); })
+    .catch(function () {
+      document.body.classList.remove('done');
+      Array.prototype.forEach.call(buttons, function (b) { b.disabled = false; }); btn.textContent = label;
+      say("Sorry, that didn’t go through. Please try again, or reply to my email with your thoughts.");
+    });
+}
+Array.prototype.forEach.call(document.querySelectorAll('.example'), function (ex) {
+  ex.addEventListener('click', function (e) {
+    e.preventDefault();
+    var n = ex.nextElementSibling;
+    if (n && n.classList.contains('exnote')) { n.classList.add('show'); clearTimeout(n._t); n._t = setTimeout(function () { n.classList.remove('show'); }, 6000); }
+  });
+});
+document.getElementById('send-approve').addEventListener('click', function () { submitPage('approved', this); });
+document.getElementById('send-question').addEventListener('click', function () { submitPage('question', this); });
+// Review rounds for every client approval page (Adam, 16/11/2026).
+// Shared by the page builders (service-enrichment build_feedback_page.py, lead-magnet-planning build_concept_page.py, and
+// any new approval page). It holds no client facts.
+//
+// The same page goes back and forth until Adam marks it approved:
+//   page address alone          the client's first visit (this file does nothing)
+//   page address ?review=<key>  Adam's review page: the client's ticks and comments under each part, a box for his
+//                               question under each part, "Send my questions" and "Mark approved"
+//   page address ?k=<key>       the client's page again: everything said so far under each part, Adam's new questions
+//                               highlighted, a box to answer
+// Nothing is overwritten: each round is added under the part it belongs to, oldest first.
+//
+// The page that includes this file gives it: ENDPOINT, CLIENT_CODE, CONTACT (page globals), ROUNDS_THREAD (the Sheet tab
+// name) and roundsParts(), which returns one entry per part: { title, area (its comment box), tick (checkbox or null),
+// yn (the name of its Yes/No radios, or null) }. Optional: roundsRestore(lastSections) for anything else to put back.
+// Optional on a part (an item of a list with its own tick, 19/11/2026): tickText (what its tick is called in the
+// exchange, for example "Approved.") and emptyNote (what Adam sees when nothing was ticked or written on it).
+// Optional, for a page of review cards (review-cards.js, 17/11/2026); a page without them behaves exactly as before:
+// ROUNDS_TICK_TEXT (what a tick is called in the exchange), roundsStatusLine(status, contact, lastSections) (the line
+// on Adam's banner), roundsClientLine(links) (the line on the client's banner when the page comes back to them) and
+// roundsDecide(body, action) (adds to what Adam's decision sends).
+var ROUNDS = { key: '', role: '', test: /[?&]test=1/.test(location.search), state: null, boxes: [] };
+
+(function () {
+  var m = /[?&](k|review)=([A-Za-z0-9]+)/.exec(location.search);
+  if (!m || !ENDPOINT) return;
+  ROUNDS.key = m[2];
+  var ASK_TITLE = 'Question before approving';
+
+  var css = '.rbanner{position:sticky;top:0;z-index:50;background:var(--dark,var(--navy,#223));color:#fff;padding:12px 18px;font-size:14px;line-height:1.5;text-align:center}' +
+    '.rbanner a{color:#fff;text-decoration:underline;margin:0 6px;white-space:nowrap}' +
+    '.rbanner.ok{background:#1e6b3a}.rbanner.bad{background:#b3261e}' +
+    '.rthread{margin:0 0 12px}' +
+    '.rmsg{border:1px solid var(--line,#dde3e8);border-radius:var(--r-box,8px);padding:10px 12px;margin:0 0 8px;font-size:14px;background:#fff;text-align:left}' +
+    '.rmsg.adam{background:var(--tint,#f3f7f9);margin-left:26px}' +
+    '.rmsg.fresh{border:2px solid #a85a0f;background:#fff7ec}' +
+    '.rwho{display:block;font-size:14px;font-weight:700;color:var(--dark,var(--navy,#223));margin-bottom:2px}' +
+    '.rtag{display:inline-block;margin-left:8px;font-size:14px;font-weight:700;color:#fff;background:#a85a0f;border-radius:99px;padding:0 8px}' +
+    '.rnone{font-size:14px;color:#666;font-style:italic;margin:0 0 10px}' +
+    '.rbar{border:2px solid var(--dark,var(--navy,#223));border-radius:var(--r-box,10px);padding:20px 22px;margin:10px 0 36px;background:#fff;text-align:left}' +
+    '.rbar h3{margin:0 0 6px}.rbar p{margin:0 0 12px;font-size:14px}' +
+    '.rbar textarea{width:100%;min-height:72px;margin:0 0 14px;border:1px solid #767676;border-radius:var(--r-ctl,6px);padding:10px 12px;font:inherit;font-size:16px;resize:vertical}' +
+    '.rbar .rbtns{display:flex;gap:12px;flex-wrap:wrap}' +
+    '.rbar .rmsgline{font-size:14px;margin-top:12px;display:none}' +
+    'body.rlocked .submit, body.radam .submit{display:none}' +
+    'body.rlocked textarea.rhide{display:none}' +
+    // a tick or a choice that can no longer be changed is drawn at full strength, never faded (27/11/2026)
+    '.rro{cursor:default}label:has(> .rro){cursor:default}' +
+    // on a phone, or a short or zoomed screen, the banner sits at the top of the page instead of over it
+    '@media (max-width:600px),(max-height:520px){.rbanner{position:static}}';
+  var st = document.createElement('style');
+  st.textContent = css;
+  document.head.appendChild(st);
+
+  function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  // A stored time ("2026-11-20 14:03", or ISO) shown the Australian way: 20/11/2026, with "at 14:03" when asked for.
+  function day(when, withTime) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?/.exec(String(when || ''));
+    if (!m) return String(when || '').substring(0, 16);
+    return m[3] + '/' + m[2] + '/' + m[1] + (withTime && m[4] ? ' at ' + m[4] + ':' + m[5] : '');
+  }
+  // Read only, without fading (27/11/2026): the tick keeps its full colour, a click or a key changes nothing, and a
+  // screen reader is told it is read only. A tick that is open again is given back.
+  function stop(e) { e.preventDefault(); }
+  function readOnly(el, on) {
+    if (!el) return;
+    el.disabled = false;
+    el.classList.toggle('rro', !!on);
+    if (on) { el.setAttribute('aria-readonly', 'true'); if (!el._rro) { el.addEventListener('click', stop); el._rro = true; } }
+    else { el.removeAttribute('aria-readonly'); if (el._rro) { el.removeEventListener('click', stop); el._rro = false; } }
+  }
+  ROUNDS.readOnly = readOnly;
+  function escBr(t) { return esc(t).replace(/\n/g, '<br>'); }
+  function find(list, title) { for (var i = 0; i < (list || []).length; i++) { if (list[i].title === title) return list[i]; } return null; }
+  function banner(html, kind) {
+    var b = document.getElementById('rbanner');
+    if (!b) { b = document.createElement('div'); b.id = 'rbanner'; document.body.insertBefore(b, document.body.firstChild); }
+    b.className = 'rbanner' + (kind ? ' ' + kind : '');
+    b.innerHTML = html;
+  }
+  function stateUrl() {
+    return ENDPOINT + '?state=1&client=' + encodeURIComponent(CLIENT_CODE) + '&thread=' + encodeURIComponent(ROUNDS_THREAD) +
+           '&key=' + ROUNDS.key + (ROUNDS.test ? '&test=1' : '') + '&_=' + Date.now();
+  }
+  function load() { return fetch(stateUrl()).then(function (r) { return r.json(); }); }
+
+  // Everything said about one part so far, oldest first.
+  function entries(state, title, tickText) {
+    var list = [], lastTick = false;
+    state.rounds.forEach(function (r, i) {
+      if (r.who === 'client' && r.kind === 'submission') {
+        var s = find(r.data.sections, title);
+        if (!s) return;
+        var bits = [];
+        if (s.looks_great && !lastTick) bits.push('<b>' + (tickText ? esc(tickText) : typeof ROUNDS_TICK_TEXT === 'string' ? esc(ROUNDS_TICK_TEXT) : 'Ticked: this looks great.') + '</b>');
+        lastTick = !!s.looks_great;
+        if (s.answer) bits.push('<b>' + esc(s.answer) + '.</b>');
+        if (s.comment) bits.push(escBr(s.comment));
+        // Photos uploaded under this part (photo-upload.js, 30/11/2026): named for both; on Adam's page each opens the file.
+        if (s.photos && s.photos.length) {
+          bits.push('<br><b>' + (s.photos.length === 1 ? '1 photo sent:' : s.photos.length + ' photos sent:') + '</b> ' + s.photos.map(function (f) {
+            return ROUNDS.role === 'adam' && f.id ? '<a href="https://drive.google.com/file/d/' + encodeURIComponent(f.id) + '/view" target="_blank" rel="noopener">' + esc(f.name) + '</a>' : esc(f.name);
+          }).join(', '));
+        }
+        if (bits.length) list.push({ who: 'client', when: r.when, html: bits.join(' '), at: i });
+      } else if (r.who === 'adam' && r.kind === 'questions') {
+        var q = find(r.data.questions, title);
+        if (q && q.text) list.push({ who: 'adam', when: r.when, html: escBr(q.text), at: i });
+      }
+    });
+    return list;
+  }
+  function lastIndex(state, who) {
+    for (var i = state.rounds.length - 1; i >= 0; i--) { if (state.rounds[i].who === who && state.rounds[i].kind !== 'approved') return i; }
+    return -1;
+  }
+  function threadHtml(list, freshAt, contact, emptyNote) {
+    if (!list.length) return emptyNote ? '<p class="rnone">' + esc(emptyNote) + '</p>' : '';
+    return list.map(function (e) {
+      var fresh = e.at === freshAt;
+      return '<div class="rmsg ' + e.who + (fresh ? ' fresh' : '') + '"><span class="rwho">' + esc(e.who === 'adam' ? 'Adam' : contact) + ', ' +
+             esc(day(e.when)) + (fresh ? '<span class="rtag">New</span>' : '') + '</span>' + e.html + '</div>';
+    }).join('');
+  }
+
+  function render(state) {
+    ROUNDS.state = state; ROUNDS.role = state.role;
+    var adam = state.role === 'adam', contact = state.contact || CONTACT;
+    var open = adam ? state.status === 'With Adam' : state.status === 'With client';
+    var freshAt = (open && state.rounds.length > 1) ? lastIndex(state, adam ? 'client' : 'adam') : -1;
+    var lastClient = lastIndex(state, 'client');
+    var last = lastClient >= 0 ? state.rounds[lastClient].data.sections : [];
+    document.body.classList.add(adam ? 'radam' : 'rclient');
+    if (!open) document.body.classList.add('rlocked');
+
+    var asked = [];
+    roundsParts().forEach(function (p, n) {
+      var list = entries(state, p.title, p.tickText);
+      var s = find(last, p.title);
+      if (p.tick) { p.tick.checked = !!(s && s.looks_great); readOnly(p.tick, adam || !open); }
+      if (p.yn) {
+        Array.prototype.forEach.call(document.querySelectorAll('input[name="' + p.yn + '"]'), function (r) {
+          r.checked = !!(s && s.answer === r.value); readOnly(r, adam || !open);
+        });
+      }
+      var waiting = list.length && list[list.length - 1].who === 'adam';
+      var area = p.area;
+      if (adam && p.title === ASK_TITLE) { area = null; ROUNDS.askList = list; }
+      if (!area) return;
+      var holder = document.createElement('div');
+      holder.className = 'rthread';
+      holder.id = 'rpart-' + n;
+      holder.innerHTML = threadHtml(list, freshAt, contact, adam && p.title !== ASK_TITLE ? (p.emptyNote || contact + ' wrote nothing here.') : '');
+      area.parentNode.insertBefore(holder, area);
+      area.value = '';
+      if (!open) { area.classList.add('rhide'); area.disabled = true; return; }
+      if (adam) {
+        area.placeholder = 'Your question or note for ' + contact + ' on this part (leave empty if there is none)';
+      } else if (waiting) {
+        area.placeholder = "Your answer to Adam’s question";
+        area.style.borderColor = '#a85a0f';
+        asked.push('<a href="#rpart-' + n + '">' + esc(p.title.length > 44 ? p.title.substring(0, 42) + '…' : p.title) + '</a>');
+      } else {
+        area.placeholder = "Anything else you’d like to add here (you can leave this empty)";
+      }
+      ROUNDS.boxes.push({ title: p.title, area: area });
+    });
+    if (typeof roundsRestore === 'function') roundsRestore(last, adam || !open);
+
+    if (state.status === 'Approved') {
+      var done = state.rounds[state.rounds.length - 1];
+      banner('Approved ' + esc(day(done.when)) + '. This page is now closed.', 'ok');
+    } else if (adam && open) {
+      var status = find(last, 'Status');
+      banner('Your review: ' + esc(contact) + "’s feedback, sent " + esc(day(state.rounds[lastClient].when, true)) + '. ' +
+             (typeof roundsStatusLine === 'function' ? esc(roundsStatusLine(status ? status.comment : '', contact, last))
+               : (status && status.comment === 'Approved' ? esc(contact) + ' pressed approve.' : esc(contact) + ' has a question before approving.')) +
+             ' Your two buttons are at the bottom of the page.');
+      reviewBar(state, contact, freshAt);
+    } else if (adam) {
+      banner('Your questions are with ' + esc(contact) + '. This page will update when they reply.');
+    } else if (open) {
+      banner(typeof roundsClientLine === 'function' ? roundsClientLine(asked)
+             : 'Adam has ' + (asked.length === 1 ? 'a question' : asked.length + ' questions') + ' for you, highlighted below: ' + asked.join(' '));
+      // once the client sends their reply, the banner stops asking
+      new MutationObserver(function () {
+        if (document.body.classList.contains('done')) banner('Thank you. Your reply is with Adam.');
+      }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    } else {
+      banner('Thank you. Your feedback is with Adam, who will come back with any questions, or mark it approved.');
+    }
+  }
+
+  // Adam's two buttons, in place of the client's.
+  function reviewBar(state, contact, freshAt) {
+    var host = document.querySelector('.submit');
+    if (!host) return;
+    var bar = document.createElement('div');
+    bar.className = 'rbar';
+    var h = '';
+    if (ROUNDS.askList && ROUNDS.askList.length) {
+      h += '<h3>' + esc(contact) + "’s question before approving</h3>" + threadHtml(ROUNDS.askList, freshAt, contact, '') +
+           '<textarea id="rask" placeholder="Your reply to ' + esc(contact) + ' (leave empty if there is none)"></textarea>';
+    }
+    h += '<h3>Your decision</h3><p>Questions go back to ' + esc(contact) + ' under the part each one belongs to, and a draft email is put in your Gmail to check and send. ' +
+         'Mark approved closes this page.</p><div class="rbtns"><button class="btn alt" id="rsend">Send my questions to ' + esc(contact) + '</button>' +
+         '<button class="btn" id="rapprove">Mark approved</button></div><p class="rmsgline" id="rmsg"></p>';
+    bar.innerHTML = h;
+    host.parentNode.insertBefore(bar, host);
+    var rask = document.getElementById('rask');
+    if (rask) ROUNDS.boxes.push({ title: ASK_TITLE, area: rask });
+    document.getElementById('rsend').addEventListener('click', function () { decide('review_questions', this); });
+    document.getElementById('rapprove').addEventListener('click', function () { decide('review_approve', this); });
+  }
+
+  function decide(action, btn) {
+    var msg = document.getElementById('rmsg');
+    function tell(t, bad) { msg.textContent = t; msg.style.display = 'block'; msg.style.color = bad ? '#b3261e' : ''; }
+    var questions = ROUNDS.boxes.map(function (b) { return { title: b.title, text: b.area.value.trim() }; }).filter(function (q) { return q.text; });
+    if (action === 'review_questions' && !questions.length) { tell('Please write a question under at least one part first.', true); return; }
+    if (action === 'review_approve' && questions.length) { tell('You have written a question on this page. Please send it, or clear the box before marking this approved.', true); return; }
+    var buttons = document.querySelectorAll('.rbar .btn'), want = action === 'review_approve' ? 'Approved' : 'With client';
+    Array.prototype.forEach.call(buttons, function (b) { b.disabled = true; });
+    tell('Saving…');
+    var body = { action: action, client_code: CLIENT_CODE, thread: ROUNDS_THREAD, review_key: ROUNDS.key, test: ROUNDS.test, questions: questions };
+    if (typeof roundsDecide === 'function') roundsDecide(body, action);
+    var tries = 0;
+    function check() {
+      load().then(function (s) {
+        if (s && s.ok && s.status === want) { location.reload(); return; }
+        if (++tries < 8) { setTimeout(check, 2500); return; }
+        fail();
+      }).catch(fail);
+    }
+    function fail() {
+      Array.prototype.forEach.call(buttons, function (b) { b.disabled = false; });
+      tell("That did not save. Please try again.", true);
+    }
+    fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })
+      .then(function () { setTimeout(check, 3000); }).catch(fail);
+  }
+
+  banner('Loading…');
+  load().then(function (s) {
+    if (!s || !s.ok) { banner('Sorry, this link could not be opened. Please reply to my email and I will send a new one.', 'bad'); return; }
+    render(s);
+  }).catch(function () { banner('Sorry, this page could not load what has been said so far. Please refresh to try again.', 'bad'); });
+})();
+</script>
+</body>
+</html>
